@@ -198,7 +198,7 @@ ship_names = {
 }
 
 army_names = {
-	"Wex Army" "Army of $PROVINCE$"
+	"Wex Army" "Army $PROVINCE$"
 }
 
 fleet_names = {

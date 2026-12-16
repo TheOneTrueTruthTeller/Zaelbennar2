@@ -146,7 +146,7 @@ ship_names = {
 }
 
 army_names = {
-	"Greedy Grin Army" "Goblin Horde" "Army of $PROVINCE$"
+	"Greedy Grin Army" "Goblin Horde" "Army $PROVINCE$"
 } 
 
 fleet_names = {

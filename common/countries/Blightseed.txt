@@ -239,7 +239,7 @@ ship_names = {
 }
 
 army_names = {
-	"Blightseed Army" "Orcish Horde" "Army of $PROVINCE$"
+	"Blightseed Army" "Orcish Horde" "Army $PROVINCE$"
 } 
 
 fleet_names = {

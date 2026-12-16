@@ -3,7 +3,7 @@
 
 graphical_culture = westerngfx
 
-color = { 41  40  105 }
+color = { 145  70  131 }
 
 
 
@@ -144,7 +144,7 @@ ship_names = {
 }
 
 army_names = {
-	"Spiderwretch Army" "Goblin Horde" "Army of $PROVINCE$"
+	"Spiderwretch Army" "Goblin Horde" "Army $PROVINCE$"
 } 
 
 fleet_names = {
