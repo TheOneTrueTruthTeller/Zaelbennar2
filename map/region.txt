@@ -79,7 +79,6 @@ haraf_region = {
 		taldoud_kaysa_area
 		gommiochand_area
 		drabs_cambann_area
-		cialliande_area
 	}
 }
 
@@ -578,9 +577,6 @@ sarmadfar_region = {
 		eorwestislands_area
 		ardrealt_area
 		saregasach_area
-		gaenosca_area
-		toreiel_area
-		dubpar_area
 	}
 }
 
@@ -634,10 +630,21 @@ gerudian_frontier_region = {
 	areas = {
 		gullmork_area
 		vaengrheim_area
-		jotunsdalr_area
-		feigrvegrholt_area
+		gerudian_area
+		gerudia1_area
 		gifrbygd_area
 		zeindalr_area
+		fh_area_19
+		fh_area_20
+		fh_area_25
+		fh_area_26
+		fh_area_27
+		fh_area_28
+		fh_area_29
+		fh_area_30
+		fh_area_32
+		fh_area_33
+		fh_area_34
 	}
 }
 
@@ -651,8 +658,9 @@ dalr_region = {
 		sidaett_area
 		dalrfjall_area
 		blodfjell_area
-		vestrtaka_area
-		frossinhjart_area
+		allt_area
+		wastes_area
+		fh_area_24
 	}
 }
 
@@ -663,7 +671,7 @@ dalr_region = {
 daravans_folly_region = {
 	areas = {
 		central_dreadmire_area
-		west_dreadmire_area
+		east_dreadmire_area
 		lower_dostanesck_area
 		north_dreadmire_area
 		flooded_coast_area
@@ -721,8 +729,6 @@ west_dameshead_region = {
 
 east_dameshead_region = {
 	areas = {
-		west_damesear_area
-		east_damesear_area
 		eastneck_area
 		damerian_dales_area
 		silverwoods_area
@@ -734,6 +740,18 @@ east_dameshead_region = {
 		wyvernmark_area
 		galeinn_area
 		heartlands_area
+	}
+}
+
+damesear_region = {
+	areas = {
+		west_damesear_area
+		east_damesear_area
+		
+		#CoT Areas
+		central_damesear_area
+		dameisles_area
+		starfall_area
 	}
 }
 
@@ -752,6 +770,8 @@ the_borders_region = {
 		hawkfields_area
 		antir_drop_area
 		highcliff_area
+		ashfields_area
+		embergarden_area
 	}
 }
 
@@ -776,7 +796,6 @@ esmaria_region = {
 		bennonhill_area
 		cann_esmar_area
 		songbarges_area
-		ashfields_area
 	}
 }
 
@@ -829,7 +848,7 @@ alenic_reach_region = {
 	areas = {
 		serpentshead_area
 		northern_greatwoods_area
-		coast_of_vics_area
+		dinesck_area
 		west_chillsbay_area
 		east_chillsbay_area
 		wudhal_area
@@ -883,11 +902,10 @@ inner_castanor_region = {
 		bradescker_area
 		ardent_glade_area
 		oldhaven_area
-		clouded_wood_area
-		sarwood_area
-		nortessord_area
-		esshyl_area
 		coalwoud_area
+		mountainheart_area
+		rampart_area
+		zarakrod_area
 	}
 }
 
@@ -895,8 +913,6 @@ south_castanor_region = {
 	areas = {
 		burnoll_area
 		dostans_way_area
-		marrhold_area
-		oudmerewood_area
 		catelsvord_area
 		devaced_area
 		vernham_area
@@ -905,14 +921,8 @@ south_castanor_region = {
 		clovenwood_area
 		banesfork_area
 		blademarch_area
-		swapstoke_area
-		hornwood_area
-		doewood_area
 		themin_area
 		humacvord_area
-		dryadsdale_area
-		medirleigh_area
-		escerfork_area
 	}
 }
 
@@ -934,6 +944,25 @@ west_castanor_region = {
 		verteben_area
 		merescker_area
 		nortmerewood_area
+		oudmerewood_area
+	}
+}
+
+east_castanor_region = {
+	areas = {
+		escerfork_area
+		medirleigh_area
+		swapstoke_area
+		dryadsdale_area
+		hornwood_area
+		marrhold_area
+		doewood_area
+		sarwood_area
+		esshyl_area
+		nortessord_area
+		clouded_wood_area
+		dwarfhope_area
+		mirewatch_area
 	}
 }
 
@@ -949,6 +978,11 @@ akasik_region = {
 		akasik_mountains_area
 		akarat_area
 		oris_area
+		
+		#sungarden zael
+		ukuzmit_spike_area
+		xhurzmit_spike_area
+		krah_coast_area
 	}
 }
 
@@ -993,6 +1027,7 @@ gol_region = {
 		saqraxat_area
 		kaxatan_area
 		jagab_faru_area
+		eastern_krahway_area
 	}
 }
 
@@ -1007,14 +1042,17 @@ kubaci_region = {
 		kumsdat_area
 		kudhah_area
 		samishesha_area
+		janfanciso_area
 	}
 }
 
 janama_region = {
 	areas = {
 		sitane_kogojida_area
+		mojobaa_kulan_area
 		arojana_area
 		cikela_jigin_area
+		jirad_area
 		farirarge_area
 		biakata_area
 		keneya_pipi_area
@@ -1030,16 +1068,13 @@ dao_nako_region = {
 		dao_nako_coast_area
 		masirijiri_area
 		ninki_nanka_bada_area
-		asanbosam_tu_area
+		asanbosom_tu_area
 		azziza_tu_area
 		dogo_babolo_area
 		narawan_jigin_area
 		negetu_area
 		falenfenw_area
 		kunolo_area
-		janfanciso_area
-		mojobaa_kulan_area
-		jirad_area
 		
 		bernalia_area
 		grahamia_area
@@ -1138,7 +1173,7 @@ fahvanosy_region = {
 		sil_berkhens_land_area
 		bavabetsaro_area
 		pikakely_area
-		sombimofo_area
+		velanynosy_area
 	}
 	monsoon = {
 		00.05.01
@@ -1178,12 +1213,12 @@ katala_raz_region = {
 		katalatslamatakh_area
 		rakshas_area
 		adgur_area
-		karashan_area
+		kapashan_area
 		teranak_area
 		kakhaz_raktata_area
 		yassa_tara_area
 		karach_area
-		zatal_area
+		batal_area
 		gasha_area
 		ishyaga_area
 		peta_ra_thusk_area
@@ -1199,7 +1234,7 @@ odu_kherass_region = {
 		zulbur_area
 		kannepa_area
 		ssippansek_area
-		yosrath_area
+		yospath_area
 		tiki_shalazar_area
 		tiki_ra_shaga_area
 		yok_ra_shaga_area
@@ -1376,6 +1411,7 @@ gazraak_region = {
 		tzilkazin_grum_area
 		pyazada_area
 		kogzalla_area
+		zallirkor_area
 	}
 }
 
@@ -1403,31 +1439,50 @@ bahar_region = {
 		bahar_szel_uak_area
 		birsartenslib_area
 		fajabahar_area
+		
+		#Zael Cannorwake
+		kings_caverns_area
+		edgepass_area
+		reachpass_valley_area
 	}
 }
 
-bulwar_proper_region = {
+near_bulwar_region = { #Zael Sungarden
 	areas = {
-		inner_drolas_area
-		outer_drolas_area
 		lower_brasan_area
 		upper_brasan_area
 		medurubar_area
 		anzabad_area
 		irrliam_area
-		sur_mountains_area
-		garpix_tluukt_area
-		grixekyr_area
 		zansap_area
 		anzarzax_area
 		kumarkand_area
+		idanas_area
+	}
+}
+
+drolokand_region = { # Zael Sungarden
+	areas = {
+		inner_drolas_area
+		outer_drolas_area
+		drolas_tip_area
+		dromaz_area
+		drolas_ridge_area
+		drolas_height_area
+	}
+}
+
+bulwar_proper_region = {
+	areas = {
 		bulwar_area
 		harklum_area
 		south_naza_area
 		traz_buranun_area
 		north_naza_area
 		east_naza_area
-		jixobix_area
+		west_naza_area
+		sareyand_area
+		kutiriq_area
 	}
 }
 
@@ -1444,6 +1499,11 @@ harpy_hills_region = {
 		kharfiraeri_area
 		nansalen_area
 		misharallen_area
+		
+		#Zael Cannorwake
+		north_spike_pass_area
+		south_spike_pass_area
+		harpy_pass_area
 	}
 }
 
@@ -1455,14 +1515,11 @@ far_bulwar_region = {
 		upper_suran_area
 		azka_sur_area
 		grixek_area
-		garpix_zokka_area
-		jikarzax_area
-		sareyand_area
 		xhurgrum_area
-		eastern_krahway_area
 	}
 }
 
+#Sungarden Zael
 far_salahad_region = {
 	areas = {
 		baganash_area
@@ -1470,12 +1527,46 @@ far_salahad_region = {
 		far_east_salahad_area
 		gold_road_area
 		mulenue_area
-		arrtukerr_area
-		keruhar_area
-		saranza_area
 		lerfiror_area
-		zallirkor_area
+		anzahar_area
+		karhushar_area
+		jikarzax_area
+		#Sungarden
+		azka_jikar_area
+	}
+}
+
+harrara_region = {
+	areas = {
+		dry_strip_area
+		saranza_area
+		garpix_zokka_area
+		zezizatl_area
+		vrak_kollok_area
+		garrir_area
+		demons_birth_area
+		ardulib_area
+	}
+}
+
+davharral_region = {
+	areas = {
+		hanaxphet_area
+		xhogrix_area
+		keruhar_area
+		arrtukerr_area
 		dasmatus_area
+		davharral_area
+	}
+}
+
+gnoll_hills_region = {
+	areas = {
+		jixobix_area
+		sur_mountains_area
+		garpix_tluukt_area
+		grixekyr_area
+		ilzin_area
 	}
 }
 
@@ -1494,6 +1585,21 @@ yyl_moista_region = {
 		moitsahdi_area
 		moitsraj_area
 		sochuleag_area
+		fh_area_8
+		fh_area_9 
+		fh_area_10 
+		fh_area_11 
+		fh_area_12 
+		fh_area_13 
+		fh_area_14 
+		fh_area_15 
+		fh_area_16
+		fh_area_35
+		fh_area_36
+		fh_area_37
+		fh_area_38
+		fh_area_39
+		fh_area_40
 	}
 }
 
@@ -1513,14 +1619,13 @@ west_forbidden_plains_region = {
 	areas = {
 		ugheabar_area
 		caubheameas_area
-		codormalul_area
 		naglaibar_area
 		foirakhian_area
 		cahuteaghud_area
-		alrodgaersp_area
 		salrun_goilust_area
 		taegansegh_area
 		adoi_filaenan_area
+		nac_magthaal_area
 	}
 }
 
@@ -1531,23 +1636,29 @@ east_forbidden_plains_region = {
 		aporlaen_area
 		itorlan_area
 		#shaenerlin_area
-		irdu_ageeneas_area
-		godairzumh_area
 		domn_filaenan_area
 		orchekh_area
 		jaratish_area
+		fh_area_53
 	}
 }
 
 serpent_gift_region = {
 	areas = {
-		nac_magthaal_area
 		eamschemb_area
 		egoirnasgh_area
 		itorelgea_area
 		#irgheabomar_area
 		domchashing_area
 		inaer_taizamh_area
+		fh_area_41
+		fh_area_42
+		fh_area_43
+		fh_area_44
+		fh_area_45
+		fh_area_46
+		fh_area_47
+		black_magic_pass_area
 	}
 }
 
@@ -1601,7 +1712,31 @@ nuzurbokh_region = {
 		zuurzoi_area
 		tozgonrek_area
 		zurenkhiin_area
-		ilabomar_area #Ilabomar
+		ilabomar_area
+	}
+}
+#Sungarden Zael
+ogre_plains_region = {
+	areas = {
+		codormalul_area
+		alrodgaersp_area
+		ogre_head_area
+		ogre_body_area
+		ogre_stomach_area
+		ogre_poop_area
+
+	}
+}
+#Frosheart Zael
+plain_of_exiles_region = {
+	areas = {
+		irdu_ageeneas_area
+		godairzumh_area
+		fh_area_48
+		fh_area_49
+		fh_area_50
+		fh_area_51
+		fh_area_52
 	}
 }
 
@@ -1831,6 +1966,10 @@ northern_pass_region = {
 		dwaroval_area
 		hjyrtsikki_area
 		fyllstyn_area
+		fh_area_21
+		fh_area_22
+		fh_area_23
+		fh_area_31
 	}
 }
 
@@ -1874,6 +2013,10 @@ west_dwarovar_region = {
 		azmak_area
 		jorkad_junction_area
 		dwarovrod_21_24_area
+		#Sungarden Zael
+		ogrescrack_area
+		fh_area_17
+		fh_area_18
 	}
 }
 
@@ -1915,12 +2058,14 @@ serpentreach_region = {
 		thievesbane_area
 		shazstundihr_area
 		stunad_skomdihr_area
-		kings_caverns_area
 		arg_ordstun_area
 		argrod_origin_area
 		north_altar_area
 		south_altar_area
 		orlghelovar_area
+		
+		#Sungarden Zael
+		burad_gate_area
 	}
 }
 
@@ -1969,6 +2114,17 @@ jade_mines_region = {
 ###########################################
 #Deepwood
 ###########################################
+#
+
+east_deepwoods_region = {
+	areas = {
+		ciranhofonn_area
+		lebkadu_area
+		sawelahain_area
+		cenag_area
+		volnudu_area
+	}
+}
 
 west_deepwoods_region = {
 	areas = {
@@ -1978,36 +2134,41 @@ west_deepwoods_region = {
 		prehnryn_area
 		drennen_area
 		dennesayrn_area
-		cenag_area
-		ciranhofonn_area
-		volnudu_area
-		lebkadu_area
 		ciranmyna_area
 		faedayr_area
-	}
-}
-
-east_deepwoods_region = {
-	areas = {
-		ayeth_area
-		lonfarch_area
-		coryllann_area
 		fealmyraeth_area
-		scothalar_area
-		scothaear_area
-		criodharka_area
-		yfelorr_area
-		arsydpydru_area
-		ghul_area
-		gozyest_area
-		dywyael_area
-		krazho_area
 	}
 }
 
 deepwoods_portal_region = {
 	areas = {
 		deepwoods_portal_area
+	}
+}
+
+###Zael Deepwoods Cannorwake
+north_valepass_region = {
+	areas = {
+		arsydpydru_area
+		syryuniad_area
+		athian_area
+		scothalar_area
+		scothaear_area
+		krazho_area
+		coryllann_area
+	}
+}
+
+south_valepass_region = {
+	areas = {
+		ayeth_area
+		lonfarch_area
+		criodharka_area
+		yfelorr_area
+		ghul_area
+		gozyest_area
+		dywyael_area
+		vyr_garnynde_area
 	}
 }
 
@@ -2190,7 +2351,8 @@ moduk_region = {
 		dolshob_area
 		kokevdan_area
 		nurboesig_area
-		red_vale_area #Red Vale
+		red_vale_area
+		somyonghon_area
 	}
 }
 
@@ -2319,6 +2481,8 @@ khaashalg_region = {
 	areas = {
 		churgyund_area
 		yulunshoon_area
+		churgyund_area
+		yulunshoon_area
 		rushing_river_area
 		four_peaks_area
 		chunguvho_area
@@ -2375,12 +2539,15 @@ debug_region = {
 	}
 }
 
-#Sea Region
-barrier_islands_region = {
+insyaa_ocean_region = {
 	areas = {
 		barrier_islands_area
+		south_insyaan_sea_area
+		bay_of_insyaa_area
+		insyaa_western_ocean_area 
 	}
 }
+
 
 cotlkae_region = {
 	areas = {
@@ -2392,10 +2559,6 @@ cotlkae_region = {
 		homanaya_area
 		quizatakua_area
 	}
-	monsoon = {
-		00.02.01
-		00.04.30
-	}
 }
 
 insyaan_mushroom_forest_region = {
@@ -2404,9 +2567,20 @@ insyaan_mushroom_forest_region = {
 		puhutua_area
 		taoropari_area
 	}
-	monsoon = {
-		00.01.01
-		00.03.31
+}
+
+yanacotlele_region = {
+	areas = {
+		hapalinaina_area
+		quahopilo_area
+		wachiquilli_area
+		taupotzalpan_area
+		kiaxipalco_area
+		yakautla_area
+		satriaalam_area
+		muatlaqua_area
+		nazule_area
+		pulekohu_area
 	}
 }
 
@@ -2432,29 +2606,6 @@ anakuele_region = {
 		kona_iwiiwi_area
 		kiamokae_area
 	}
-	monsoon = {
-		00.01.01
-		00.03.31
-	}
-}
-
-yanacotlele_region = {
-	areas = {
-		hapalinaina_area
-		quahopilo_area
-		wachiquilli_area
-		taupotzalpan_area
-		kiaxipalco_area
-		yakautla_area
-		satriaalam_area
-		muatlaqua_area
-		nazule_area
-		pulekohu_area
-	}
-	monsoon = {
-		00.02.01
-		00.04.30
-	}
 }
 
 great_plateau_region = {
@@ -2470,6 +2621,23 @@ great_plateau_region = {
 		betrarite_area
 		tekarari_area
 		tekaberi_area
+	}
+}
+
+malogadin_coast_region = {
+	areas = {
+		malogadin_coast_1_area
+		malogadin_coast_2_area
+		malogadin_coast_3_area
+	}
+}
+
+tagaala_mangroves_region = {
+	areas = {
+		uluai_felloai_area
+		votuli_matumanu_area
+		fataulu_telemanu_area
+		manavalagi_area
 	}
 }
 
@@ -2552,18 +2720,6 @@ pirzakuchar_region = {
 	}
 }
 
-wayamokuchar_region = {
-	areas = {
-		south_charkuchar_1_area
-		south_charkuchar_2_area
-		south_charkuchar_3_area
-		south_charkuchar_4_area
-		south_charkuchar_5_area
-		south_charkuchar_6_area
-		south_charkuchar_7_area
-	}
-}
-
 gamunkuchar_region = {
 	areas = {
 		central_charkuchar_1_area
@@ -2576,7 +2732,18 @@ gamunkuchar_region = {
 		central_charkuchar_8_area
 		central_charkuchar_9_area
 		central_charkuchar_10_area
-		central_charkuchar_11_area
+	}
+}
+
+wayamokuchar_region = {
+	areas = {
+		south_charkuchar_1_area
+		south_charkuchar_2_area
+		south_charkuchar_3_area
+		south_charkuchar_4_area
+		south_charkuchar_5_area
+		south_charkuchar_6_area
+		south_charkuchar_7_area
 	}
 }
 
@@ -2731,582 +2898,14 @@ mangrove_coast_region = {
 	}
 }
 
-# Deprecated Stuff to prevent [triggerimplementation.cpp:15371]: Unknown region used in a trigger horn_of_africa_region crashes
-
-########################################
-# EUROPE                               #
-########################################
-
-france_region = {
-	areas = {
-
-	}
-}
-
-scandinavia_region = {
-	areas = {
-
-	}
-}
-
-
-low_countries_region = {
-	areas = {
-
-	}
-
-}
-
-italy_region = {
-	areas = {
-
-	}
-}
-
-
-north_german_region = {
-	areas = { 
-
-	}
-}
-
-
-
-
-south_german_region = {
-	areas = { 
-
-	}
-}
-
-russia_region = {
-	areas = {
-
-	}
-}
-
-
-ural_region = {
-	areas = {
-
-	}
-}
-
-iberia_region = {
-	areas = {
-
-	}
-}
-
-
-
-british_isles_region = {
-	areas = {
-
-	}
-}
-
-baltic_region = {
-	areas = {
-
-	}
-}
-
-poland_region = {
-	areas = {
-		
-	}
-}
-
-ruthenia_region = {
-	areas = {
-
-	}
-}
-
-crimea_region = {
-	areas = {
-
-	}
-}
-
-balkan_region = {
-	areas = {
-
-	}
-}
-
-carpathia_region = {
-	areas = {
-
-	}
-}
-
-egypt_region = {
-	areas = {
-
-	}
-}
-
-maghreb_region = {
-	areas = {
-
-	}
-}
-
-mashriq_region = {
-	areas = {
-
-	}
-}
-
-anatolia_region = {
-	areas = {
-
-	}
-}
-
-persia_region = {
-	areas = {
-
-	}
-}
-
-khorasan_region = {
-	areas = {
-
-	}
-}
-
-
-caucasia_region = {
-	areas = {
-
-	}
-}
-
-arabia_region = {
-	areas = {
-
-	}
-}
-
-niger_region = {
-	areas = {
-
-	}
-}
-
-guinea_region = {
-	areas = {
-
-	}
-}
-
-
-sahel_region = {
-	areas = {
-
-	}
-}
-
-horn_of_africa_region = {
-	areas = {
-
-	}
-}
-
-east_africa_region = {
-	areas = {
-
-	}
-}
-
-central_africa_region = {
-	areas = {
-
-	}
-}
-
-kongo_region = {
-	areas = {
-
-	}
-}
-
-central_asia_region = {
-	areas = {
-
-	}
-}
-
-south_africa_region = {
-	areas = {
-
-	}
-}
-
-west_siberia_region = {
-	areas = {
-
-	}
-}
-
-east_siberia_region = {
-	areas = {
-
-	}
-}
-
-mongolia_region = {
-	areas = {
-
-	}
-}
-
-manchuria_region = {
-	areas = {
-
-	}
-}
-
-korea_region = {
-	areas = {
-
-	}
-}
-
-tibet_region = {
-	areas = {
-
-	}
-}
-
-hindusthan_region = {
-	areas = {
-
-	}
-}
-
-bengal_region = {
-	areas = {
-
-	}
-}
-
-west_india_region = {
-	areas = {
-		
-	}
-}
-
-deccan_region = {
-	areas = {
-
-	}
-}
-
-coromandel_region = {
-	areas = {
-
-	}
-}
-
-
-burma_region = {
-	areas = {
-
-	}
-}
-
-japan_region = {
-	areas = {
-
-	}
-}
-
-australia_region = {
-	areas = {
-
-	}
-}
-
-
-south_china_region = {
-	areas = {
-
-	}
-}
-
-xinan_region = {
-	areas = {
-
-	}
-}
-
-north_china_region = {
-	
-	areas = {
-
-	}
-}
-
-brazil_region = {
-	
-	areas = {
-
-	}
-}
-
-la_plata_region = {
-	areas = {
-
-	}
-}
-
-
-colombia_region = {
-	areas = {
-	
-	}
-}
-
-peru_region = {
-	areas = {
-
-	}
-}
-
-upper_peru_region = {
-	areas = {
-
-	}
-}
-
-malaya_region = {	#Western Indonesia Malaya.
-	areas = {
-
-	}
-}
-
-
-moluccas_region = {
-	areas = {
-
-	}
-}
-
-
-
-indonesia_region = { #Eastern Indonesian/Malayan Islands.
-	areas = {
-
-	}
-}
-
-
-oceanea_region = {
-	areas = {
-
-	}
-}
-
-indo_china_region = {
-	areas = {
-
-	}
-}
-
-canada_region = {
-	areas = {
-
-	}
-}
-
-great_lakes_region = {
-	areas = {
-
-	}
-}
-
-northeast_america_region = {
-	areas = {
-
-	}
-}
-
-southeast_america_region =  {
-	areas = {
-
-	}
-}
-
-mississippi_region = {
-	areas = {
-
-	}
-}
-
-rio_grande_region = {
-	areas = {
-	
-	}
-}
-
-great_plains_region = {
-	areas = {
-
-	}
-}
-
-california_region = {
-	areas = {
-
-	}
-}
-
-cascadia_region = {
-	areas = {
-
-	}
-}
-
-hudson_bay_region = {
-	areas = {
-
-	}
-}
-
-mexico_region = {
-	areas = {
-
-	}
-}
-
-central_america_region = {
-	areas = {
-
-	}
-}
-
-carribeans_region = {
-	areas = {
-
-	}
-}
-
-#Sea Regions
-baltic_sea_region = {
-	areas = {
-
-	}
-}
-
-north_atlantic_region = {
-	areas = {
-
-	}
-}
-
-american_east_coast_region = {
-	areas = {
-
-	}
-}
-
-mediterrenean_region = {
-	areas = {
-
-	}
-}
-
-caribbean_sea_region = {
-	areas = {
-
-	}
-}
-
-
-west_african_sea_region = {
-	areas = {
-
-	}
-}
-
-west_indian_ocean_region = {
-	areas = {
-
-	}
-}
-
-arabian_sea_region = {
-	areas = {
-
-	}
-}
-
-east_indian_ocean_region = {
-	areas = {
-
-	}
-}
-
-south_indian_ocean_region = {
-	areas = {
-
-	}
-}
-
-south_china_sea_region = {
-	areas = {
-
-	}
-}
-
-east_china_sea_region = {
-	areas = {
-
-	}
-}
-
-north_west_pacific_region = {
-	areas = {
-
-	}
-}
-
-south_west_pacific_region = {
-	areas = {
-
-	}
-}
-
-south_east_pacific_region = {
-	areas = {
-
-	}
-}
-
-north_east_pacific_region = {
-	areas = {
-
-	}
-}
-
-pacific_south_america_region = {
-	areas = {
-
-	}
-}
-
-atlantic_south_america_region = {
-	areas = {
-
-	}
-}
-
-south_atlantic_region = {
-	areas = {
-
+frostheart_region_1 = {
+	areas = {
+		fh_area_1
+		fh_area_2
+		fh_area_3
+		fh_area_4
+		fh_area_5
+		fh_area_6
+		fh_area_7
 	}
 }
