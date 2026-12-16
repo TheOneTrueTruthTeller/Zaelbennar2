@@ -1,0 +1,3 @@
+F29 = {
+	change_mana = { amount = 200 }
+}
