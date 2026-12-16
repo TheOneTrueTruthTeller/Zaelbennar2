@@ -1,6 +1,6 @@
 setup_vision_sarhal = yes
 government = monarchy
-add_government_reform = autocracy_reform
+add_government_reform = cot_phoenix_servant
 government_rank = 1
 primary_culture = zanite
 add_accepted_culture = sun_elf
@@ -16,6 +16,7 @@ capital = 591
 }
 
 1425.1.1 = {
+	set_government_power = { mechanic_type = cot_phoenix_servant power_type = cot_phoenix_servile_power value = 30 }
 	monarch = {
 		name = "Serakh II"
 		dynasty = "Remmanu"

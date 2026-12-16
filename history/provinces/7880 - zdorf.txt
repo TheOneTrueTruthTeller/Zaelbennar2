@@ -1,0 +1,19 @@
+
+#No Previous File
+
+culture = frost_troll
+religion = mountain_watchers
+capital = ""
+
+hre = no
+
+base_tax = 3
+base_production = 3
+base_manpower = 1
+
+trade_goods = ivory
+
+owner = W99
+controller = W99
+add_core = W99
+

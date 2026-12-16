@@ -1,0 +1,35 @@
+
+setup_vision_cannor = yes
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1
+primary_culture = reverian
+religion = skaldhyrric_faith
+technology_group = tech_gerudian
+capital = 123
+add_manpower = 30
+add_mil_power = 50
+add_army_tradition = 30
+
+1000.1.1 = { set_estate_privilege = estate_mages_organization_religious }
+1000.1.2 = { set_country_flag = CoT_ideas_rogardhavn }
+1000.1.2 = { set_country_flag = CoT_ideas_tier_2 }
+
+
+1442.6.11 = {
+	monarch = {
+		name = "Thorfid"
+		dynasty = "Reverspawn"
+		birth_date = 1398.1.1
+		adm = 3
+		dip = 4
+		mil = 4
+	}
+}
+
+1444.11.11 = {
+	add_country_modifier = {
+		name = cot_reaver_invasion # religious_unity = 0.5 global_missionary_strength = 0.05 culture_conversion_cost = -0.5 num_accepted_culture = -2
+		duration = 7300 #20 years
+	}
+}

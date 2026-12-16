@@ -1,5 +1,5 @@
 
-#Riga Bight, incl. the city of Riga, and Dünamünde. 2
+#Riga Bight, incl. the city of Riga, and Dï¿½namï¿½nde. 2
 
 owner = A01
 controller = A01
@@ -17,7 +17,7 @@ is_city = yes
 hre = no
 
 
-
+add_devastation = 34
 
 
 

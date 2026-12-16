@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = hill_troll
+religion = goblinic_shamanism
+
+hre = no
+
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+capital = ""
+
+trade_goods = iron
+
+owner = I59
+controller = I59
+add_core = I59

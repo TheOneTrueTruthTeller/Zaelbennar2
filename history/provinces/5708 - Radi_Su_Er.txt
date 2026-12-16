@@ -1,9 +1,9 @@
-owner = L13
-controller = L13
-add_core = L13
+owner = X53
+controller = X53
+add_core = X53
 add_core = L24
-culture = mantimatu
-religion = fangaulan_pantheon
+culture = dunesole_ogre
+religion = genie_cult
 
 hre = no
 

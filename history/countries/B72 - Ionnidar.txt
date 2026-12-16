@@ -7,13 +7,14 @@ primary_culture = high_lorentish
 religion = regent_court
 technology_group = tech_cannorian
 capital = 70 # Ionnidar
+historical_friend = A01
 
 1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
 
 1409.4.23 = {
 	monarch = {
 		name = "Lisbet"
-		dynasty = "síl Ionnidar"
+		dynasty = "sï¿½l Ionnidar"
 		birth_date = 1374.10.22
 		female = yes
 		adm = 2

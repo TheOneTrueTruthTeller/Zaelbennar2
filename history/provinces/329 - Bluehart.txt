@@ -14,7 +14,7 @@ base_production = 8
 base_manpower = 4
 
 trade_goods = glass
-add_devastation = 30
+center_of_trade = 1
 
 capital = ""
 

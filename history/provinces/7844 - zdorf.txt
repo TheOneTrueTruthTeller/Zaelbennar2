@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = common_goblin
+religion = goblinic_shamanism
+capital = ""
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+trade_goods = wool
+
+owner = 
+controller =
+add_core =

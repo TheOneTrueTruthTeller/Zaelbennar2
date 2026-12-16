@@ -1,0 +1,19 @@
+
+# No previous file for Nakhchivan
+culture = far_akasi
+religion = elikhetist
+capital = ""
+
+hre = no
+
+base_tax = 3
+base_production = 2
+base_manpower = 4
+
+trade_goods = gems
+
+owner = U08
+controller = U08
+add_core = U08
+
+center_of_trade = 1

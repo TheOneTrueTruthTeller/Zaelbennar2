@@ -23,4 +23,3 @@ add_historical_friend = N57 #Wapohai
 	add_ruler_personality = entrepreneur_personality
 	add_ruler_personality = righteous_personality
 }
-set_estate_privilege = estate_mages_organization_guilds

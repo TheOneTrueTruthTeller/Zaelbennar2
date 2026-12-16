@@ -1,0 +1,20 @@
+
+# No previous file for Patna
+
+culture = snow_elf
+religion = skaldhyrric_faith
+
+hre = no
+
+base_tax = 2
+base_production = 3
+base_manpower = 2
+
+capital = ""
+
+trade_goods = ivory
+center_of_trade = 1
+
+owner = W82
+controller = W82
+add_core = W82

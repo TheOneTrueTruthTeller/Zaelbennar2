@@ -1,0 +1,28 @@
+
+setup_vision_haless = yes
+government = tribal
+add_government_reform = roaming_horde
+government_rank = 1
+primary_culture = exodus_goblin
+religion = genie_cult #stolen secrets from oni and used forbidden rituals.
+technology_group = tech_exodus_goblin
+capital = 632
+
+1444.1.1 = {
+	monarch = {
+		name = "Gannag 'The Enlightened'"
+		dynasty = "Cliffhanger"
+		birth_date = 1418.1.10
+		adm = 5
+		dip = 0
+		mil = 4
+	}
+	define_powerful_mage = {
+		type = ruler
+		conjuration = 1
+		transmutation = 1
+		necromancy = 1
+	}
+	add_ruler_personality = scholar_personality
+	add_ruler_personality = malevolent_personality
+}

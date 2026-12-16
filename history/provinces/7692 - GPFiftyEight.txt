@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = zanite
+religion = old_bulwari_sun_cult
+
+hre = no
+
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+capital = ""
+
+trade_goods = fish
+
+owner = X07
+controller = X07
+add_core = X07

@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = common_goblin
+religion = goblinic_shamanism
+capital = ""
+
+hre = no
+
+base_tax = 3
+base_production = 2
+base_manpower = 2
+
+trade_goods = fur
+
+owner = X13
+controller = X13
+add_core = X13

@@ -1,0 +1,20 @@
+
+#No Previous File
+
+owner = I42
+controller = X19
+add_claim = X19
+add_core = I32
+add_core = I42
+culture = wood_elf
+religion = fey_court
+capital = ""
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+trade_goods = tropical_wood
+

@@ -1,0 +1,21 @@
+
+#No Previous File
+
+culture = kukatodic
+religion = skaldhyrric_faith
+capital = ""
+
+hre = no
+is_city = yes
+
+base_tax = 1
+base_production = 3
+base_manpower = 3
+
+trade_goods = naval_supplies
+
+owner = X05
+controller = X05
+add_core = X05
+
+fort_15th = yes

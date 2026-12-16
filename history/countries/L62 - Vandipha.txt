@@ -5,6 +5,7 @@ government = monarchy
 add_government_reform = autocracy_reform
 government_rank = 1
 primary_culture = roaming_harimari
+add_accepted_culture = metobesebi
 religion = high_philosophy
 technology_group = tech_west_harimari
 religious_school = starry_eye_school
@@ -47,4 +48,18 @@ fixed_capital = 6592
 		mil = 1
 	}
 	add_queen_personality = craven_personality
+}
+
+1444.11.11 = {
+	every_owned_province = {
+		add_local_autonomy = -50
+	}
+	add_treasury = 200
+	define_general = {
+		shock = 3
+		fire = 2
+		manuever = 2
+		siege = 2
+		name = "Copibani Maximana"
+	}
 }

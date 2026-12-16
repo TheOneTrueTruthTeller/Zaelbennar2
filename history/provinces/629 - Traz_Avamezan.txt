@@ -1,10 +1,11 @@
 
 # No previous file for Demak
-owner = F25
-controller = F25
+owner = W88
+controller = W88
+add_core = W88
 add_core = F25
 add_core = F75
-culture = sun_elf
+culture = exodus_goblin
 religion = bulwari_sun_cult
 
 hre = no
@@ -18,13 +19,6 @@ trade_goods = grain
 capital = ""
 
 is_city = yes
-
-
-
-
-
-
-
 
 
 

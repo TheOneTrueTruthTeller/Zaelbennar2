@@ -1,0 +1,21 @@
+
+# No previous file for Patna
+
+culture = siadunan_harpy
+religion = the_hunt
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 3
+
+capital = ""
+
+trade_goods = wool
+
+owner = X16
+controller = X16
+add_core = X16
+
+fort_15th = yes

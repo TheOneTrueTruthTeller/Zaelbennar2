@@ -1,0 +1,21 @@
+
+# No previous file for Patna
+
+culture = fathide_ogre
+religion = mountain_watchers
+
+hre = no
+
+base_tax = 3
+base_production = 3
+base_manpower = 2
+
+capital = ""
+
+trade_goods = cold_iron
+
+owner = X09
+controller = X09
+add_core = X09
+
+fort_15th = yes

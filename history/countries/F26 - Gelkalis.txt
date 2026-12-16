@@ -1,6 +1,6 @@
 setup_vision_sarhal = yes
 government = monarchy
-add_government_reform = autocracy_reform
+add_government_reform = cot_phoenix_servant
 government_rank = 1
 primary_culture = gelkar
 add_accepted_culture = sun_elf
@@ -19,7 +19,7 @@ capital = 665
 1403.3.12 = {
 	monarch = {
 		name = "Uman I"
-		dynasty = "szal-Gelšibir"
+		dynasty = "szal-Gelï¿½ibir"
 		birth_date = 1388.1.22
 		adm = 3
 		dip = 4
@@ -29,13 +29,14 @@ capital = 665
 	add_ruler_personality = kind_hearted_personality
 	add_ruler_personality = infertile_personality
 	set_ruler_flag = is_uman
+	set_government_power = { mechanic_type = cot_phoenix_servant power_type = cot_phoenix_servile_power value = 30 }
 }
 
 1435.11.11 = {
 	heir = { #Daughter of the king of Lawassar
 		name = "Allaniwiya"
 		monarch_name = "Allaniwiya III"
-		dynasty = "Šawarhassa"
+		dynasty = "ï¿½awarhassa"
 		birth_date = 1428.11.11
 		death_date = 1495.8.16
 		claim = 75

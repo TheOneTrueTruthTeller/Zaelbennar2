@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = inaer_centaur
+religion = irdaeos_worship
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+capital = ""
+
+trade_goods = copper
+
+owner = I61
+controller = I61
+add_core = I61

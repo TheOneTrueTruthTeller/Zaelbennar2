@@ -28,4 +28,3 @@ historical_rival = N09
 	add_ruler_personality = strict_personality
 	add_ruler_personality = drunkard_personality
 }
-set_estate_privilege = estate_mages_organization_guilds

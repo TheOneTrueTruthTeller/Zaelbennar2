@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = fathide_ogre
+religion = mountain_watchers
+
+hre = no
+
+base_tax = 2
+base_production = 3
+base_manpower = 3
+
+capital = ""
+
+trade_goods = furs
+
+owner = X08
+controller = X08
+add_core = X08

@@ -1,8 +1,8 @@
 # No previous file for Nakhchivan
 
-owner = F69
-controller = F69
-add_core = F69
+owner = L10
+controller = L10
+add_core = L10
 culture = windhowler_gnoll
 religion = xhazobkult
 capital = ""

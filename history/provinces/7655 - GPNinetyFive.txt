@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = inaer_centaur
+religion = irdaeos_worship
+
+hre = no
+
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+capital = ""
+
+trade_goods = cotton
+
+owner = I75
+controller = I75
+add_core = I75

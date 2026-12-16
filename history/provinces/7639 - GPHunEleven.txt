@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = fathide_ogre
+religion = mountain_watchers
+
+hre = no
+
+base_tax = 2
+base_production = 1
+base_manpower = 3
+
+capital = ""
+
+trade_goods = salt
+
+owner = W65
+controller = W65
+add_core = W65

@@ -1,10 +1,10 @@
 
 # No previous file for Jaunpur
 
-owner = F21
-controller = F21
-add_core = F21
+owner = F77
+controller = F77
 add_core = F77
+add_core = F21
 culture = kuzarami
 religion = bulwari_sun_cult
 

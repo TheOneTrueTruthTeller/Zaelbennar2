@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = kukatodic
+religion = skaldhyrric_faith
+capital = ""
+
+hre = no
+
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+trade_goods = furs
+
+owner = X01
+controller = X01
+add_core = X01

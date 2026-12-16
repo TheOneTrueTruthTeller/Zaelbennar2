@@ -1,0 +1,20 @@
+
+# No previous file for Patna
+
+culture = brown_orc
+religion = old_dookan
+
+hre = no
+
+base_tax = 3
+base_production = 1
+base_manpower = 1
+
+capital = ""
+
+trade_goods = copper
+
+owner = X14
+controller = X14
+add_core = X14
+add_core = X16

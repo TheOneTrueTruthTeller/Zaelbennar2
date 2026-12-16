@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = forest_goblin
+religion = goblinic_shamanism
+capital = ""
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 2
+
+trade_goods = iron
+
+owner = W97
+controller = W97
+add_core = W97

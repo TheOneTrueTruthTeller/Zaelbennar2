@@ -12,9 +12,9 @@ hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 2
+add_devastation = 47
 
 trade_goods = livestock
-add_devastation = 20
 
 capital = "Vallusna"
 

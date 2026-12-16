@@ -21,4 +21,3 @@ historical_rival = N81
 	}
 	add_ruler_personality = cruel_personality
 }
-set_estate_privilege = estate_mages_organization_guilds

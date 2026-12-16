@@ -1,8 +1,9 @@
 
+setup_vision_cannor = yes
 government = monarchy
 add_government_reform = damerian_monarchy
 government_rank = 1
-primary_culture = west_damerian
+primary_culture = carnetori
 religion = regent_court
 technology_group = tech_cannorian
 capital = 31 # Ilvandet
@@ -13,3 +14,14 @@ capital = 31 # Ilvandet
 	set_country_flag = new_imperial_candidate_gain_magisterium
 }
 set_country_flag = behemoth_is_lencori_related # can learn to build behemoths
+
+1444.1.11 = {
+	monarch = {
+		name = "Taliesin"
+		dynasty = "Carnetoris"
+		birth_date = 1421.1.1
+		adm = 4
+		dip = 3
+		mil = 6
+	}
+}

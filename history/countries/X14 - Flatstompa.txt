@@ -1,0 +1,40 @@
+
+setup_vision_haless = yes
+government = tribal
+
+add_government_reform = brown_orc_horde
+
+government_rank = 1
+
+primary_culture = brown_orc
+
+religion = old_dookan
+
+technology_group = tech_east_orcish
+
+national_focus = ADM
+
+capital = 7658
+
+1000.1.2 = { set_country_flag = CoT_ideas_flatstompa }
+1000.1.2 = { set_country_flag = CoT_ideas_tier_1 }
+
+1421.1.1 = {
+
+	monarch = {
+
+		name = "Terash"
+
+		dynasty = "Flatstompa"
+
+		birth_date = 1410.10.4
+
+		adm = 5
+
+		dip = 2
+
+		mil = 2
+
+	}
+
+}

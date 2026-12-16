@@ -1,5 +1,5 @@
 
-# No previous file for Seinathíl -3
+# No previous file for Seinathï¿½l -3
 owner = A90
 controller = A90
 add_core = A90
@@ -11,6 +11,7 @@ hre = yes
 base_tax = 5
 base_production = 5
 base_manpower = 4
+add_devastation = 11
 
 trade_goods = paper
 

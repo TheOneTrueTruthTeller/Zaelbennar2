@@ -5,11 +5,11 @@ government_rank = 1
 primary_culture = cyazizeta_lizardfolk
 add_accepted_culture = tanizu
 add_accepted_culture = kombedak
-religion = beast_memory
+religion = mystic_accord
 technology_group = tech_lizardfolk
 
-add_adm_tech = 1
-add_dip_tech = 1
+# add_adm_tech = 1
+# add_dip_tech = 1
 add_mil_tech = 1
 
 capital = 5585

@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = frost_troll
+religion = mountain_watchers
+
+hre = no
+
+base_tax = 1
+base_production = 2
+base_manpower = 1
+
+capital = ""
+
+trade_goods = wool
+
+owner = W99
+controller = W99
+add_core = W99

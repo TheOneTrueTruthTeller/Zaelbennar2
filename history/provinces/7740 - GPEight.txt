@@ -1,0 +1,21 @@
+
+# No previous file for Patna
+
+culture = frost_troll
+religion = mountain_watchers
+
+hre = no
+
+base_tax = 3
+base_production = 3
+base_manpower = 3
+
+capital = ""
+
+trade_goods = precursor_relics
+
+owner = W99
+controller = W99
+add_core = W99
+
+center_of_trade = 1

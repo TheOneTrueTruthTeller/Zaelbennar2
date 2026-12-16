@@ -1,12 +1,13 @@
 
 #383 - Tabouk
 
-owner = U06
-controller = U06
+owner = U07
+controller = U07
+add_core = U07
 add_core = U06
 add_core = F57
 culture = khasani
-religion = mother_akasik
+religion = elikhetist
 
 hre = no
 
@@ -19,6 +20,3 @@ trade_goods = iron
 capital = ""
 
 is_city = yes
-
-set_province_flag = akasik_controlled
-

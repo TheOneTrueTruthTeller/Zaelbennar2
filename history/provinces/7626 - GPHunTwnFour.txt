@@ -1,0 +1,20 @@
+
+# No previous file for Patna
+
+culture = black_orc
+religion = old_dookan
+
+hre = no
+is_city = yes
+
+base_tax = 3
+base_production = 1
+base_manpower = 1
+
+capital = ""
+
+trade_goods = wool
+
+owner = W87
+controller = W87
+add_core = W87

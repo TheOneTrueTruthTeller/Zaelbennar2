@@ -5,7 +5,7 @@ add_government_reform = republican_vic_estate
 government_rank = 1
 mercantilism = 25
 primary_culture = blue_reachman
-religion = regent_court
+religion = skaldhyrric_faith
 technology_group = tech_gerudian
 capital = 700
 

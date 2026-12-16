@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = wood_elf
+religion = elven_forebears
+
+hre = no
+
+base_tax = 1
+base_production = 2
+base_manpower = 2
+
+capital = ""
+
+trade_goods = unknown
+
+owner = W85
+controller = W85
+add_core = W85

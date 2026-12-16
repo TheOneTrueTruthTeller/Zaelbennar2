@@ -11,12 +11,12 @@ base_tax = 6
 base_production = 6
 trade_goods = wine
 base_manpower = 5
-capital = "The Twin Madaléin" 
+capital = "The Twin Madalï¿½in" 
 is_city = yes
 fort_15th = yes
 
 
-
+add_devastation = 77
 
 
 

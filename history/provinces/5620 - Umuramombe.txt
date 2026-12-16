@@ -1,8 +1,8 @@
-owner = S43 #Violent Hearted Goose
-controller = S43 #Violent Hearted Goose
-add_core = S43 #Violent Hearted Goose
+native_size = 41
+native_ferocity = 4
+native_hostileness = 8
 culture = tanizu
-religion = beast_memory
+religion = shadow_pact
 capital = ""
 
 hre = no

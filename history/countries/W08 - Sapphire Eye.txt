@@ -1,0 +1,19 @@
+
+# Order of the Sapphire Eye
+
+discover_escann_proper = yes
+government = theocracy
+add_government_reform = secular_order_reform
+government_rank = 1
+primary_culture = castellyrian
+add_accepted_culture = marcher
+religion = regent_court
+technology_group = tech_cannorian
+capital = 822
+
+1444.11.1 = {
+  add_country_modifier = {
+    name = cot_greentide_survivor
+    duration = 18250 #50 years
+  }
+}

@@ -11,11 +11,11 @@ base_tax = 6
 base_production = 5
 trade_goods = wine
 base_manpower = 5
-capital = "Home of the Sorncóst Vintage"
+capital = "Home of the Sorncï¿½st Vintage"
 is_city = yes
 fort_15th = yes 
 
-
+add_devastation = 36
 
 
 

@@ -1,5 +1,5 @@
 
-#Sönderjylland-Slesvig | Tooths End 2
+#Sï¿½nderjylland-Slesvig | Tooths End 2
 
 owner = A04
 controller = A04
@@ -15,7 +15,7 @@ capital = ""
 is_city = yes
 fort_15th = yes
 
-
+add_devastation = 78
 
 
 

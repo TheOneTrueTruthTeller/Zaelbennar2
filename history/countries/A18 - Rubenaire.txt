@@ -8,15 +8,18 @@ religion = regent_court
 technology_group = tech_cannorian
 capital = 108 # Rubenaire
 
+historical_rival = A01
+historical_friend = A15
 
 1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
 
 1422.1.1 = { set_country_flag = lilac_wars_moon_party }
 
 1441.3.3 = {
+	set_country_flag = cot_reaver_startup_flag
 	monarch = {
-		name = "Rión V"
-		dynasty = "síl Rubenaire"
+		name = "RiÃ¡n V"
+		dynasty = "sÃ­l Rubenaire"
 		birth_date = 1424.6.11
 		adm = 4
 		dip = 3

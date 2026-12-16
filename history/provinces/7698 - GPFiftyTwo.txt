@@ -1,0 +1,23 @@
+
+# No previous file for Patna
+
+culture = city_goblin
+religion = old_bulwari_sun_cult
+
+hre = no
+
+base_tax = 5
+base_production = 4
+base_manpower = 6
+
+capital = ""
+
+trade_goods = dyes
+
+center_of_trade = 1
+fort_15th = yes
+
+owner = X12
+controller = X12
+add_core = X12
+add_core = X06

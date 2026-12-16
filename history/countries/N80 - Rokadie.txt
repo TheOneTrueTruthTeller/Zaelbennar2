@@ -51,4 +51,3 @@ historical_friend = N92
 		female = yes
 	}
 }
-set_estate_privilege = estate_mages_organization_guilds

@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = wood_elf
+religion = elven_forebears
+capital = ""
+
+hre = no
+
+base_tax = 3
+base_production = 3
+base_manpower = 4
+
+trade_goods = fur
+
+owner = W85
+controller = W85
+add_core = W85

@@ -1,8 +1,8 @@
-owner = L13
-controller = L13
-add_core = L13
-culture = mantimatu
-religion = elikhetist
+owner = X53
+controller = X53
+add_core = X53
+culture = dunesole_ogre
+religion = genie_cult
 
 hre = no
 

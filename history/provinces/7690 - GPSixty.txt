@@ -1,0 +1,21 @@
+
+# No previous file for Patna
+
+culture = zanite
+religion = old_bulwari_sun_cult
+
+hre = no
+
+base_tax = 6
+base_production = 7
+base_manpower = 4
+
+capital = ""
+
+trade_goods = dyes
+
+center_of_trade = 1
+
+owner = X06
+controller = X06
+add_core = X06

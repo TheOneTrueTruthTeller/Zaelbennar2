@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = desert_elf
+religion = bulwari_sun_cult
+
+hre = no
+
+base_tax = 3
+base_production = 1
+base_manpower = 4
+
+capital = ""
+
+trade_goods = cotton
+
+owner = X11
+controller = X11
+add_core = X11

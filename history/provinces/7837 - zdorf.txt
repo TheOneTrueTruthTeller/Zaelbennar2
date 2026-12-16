@@ -1,0 +1,18 @@
+
+#No Previous File
+
+culture = frost_troll
+religion = mountain_watchers
+capital = ""
+
+hre = no
+
+base_tax = 2
+base_production = 1
+base_manpower = 2
+
+trade_goods = fur
+
+owner = X13
+controller = X13
+add_core = X13

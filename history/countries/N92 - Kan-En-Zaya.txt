@@ -40,4 +40,3 @@ historical_friend = N80
 	}
 	add_heir_personality = free_thinker_personality
 }
-set_estate_privilege = estate_mages_organization_guilds

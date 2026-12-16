@@ -1,0 +1,27 @@
+
+setup_vision_haless = yes
+government = monarchy
+primary_culture = fathide_ogre
+government_rank = 1
+add_government_reform = ogre_kingdom
+religion = mountain_watchers
+technology_group = tech_ogre
+capital = 7653
+
+1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
+
+1000.1.2 = { set_country_flag = CoT_ideas_solidsnek }
+1000.1.2 = { set_country_flag = CoT_ideas_tier_1 }
+
+1382.1.1 = {
+	monarch = {
+		name = "Big Boss" 
+		dynasty = "Solidsnek"
+		adm = 5
+		dip = 5
+		mil = 5
+	}
+	
+	add_ruler_personality = secretive_personality
+	add_ruler_personality = bold_fighter_personality
+}

@@ -1,0 +1,22 @@
+
+#No Previous File
+
+owner = X20
+controller = X20
+add_core = X20
+add_core = B82
+culture = marcher
+religion = regent_court
+capital = ""
+
+hre = no
+
+base_tax = 1
+base_production = 1
+base_manpower = 1
+
+trade_goods = tropical_wood
+
+native_size = 1
+native_ferocity = 7
+native_hostileness = 10

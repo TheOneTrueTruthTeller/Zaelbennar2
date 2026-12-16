@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = zanite
+religion = the_hunt
+
+hre = no
+
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+capital = ""
+
+trade_goods = cloth
+
+owner = X17
+controller = X17
+add_core = X17

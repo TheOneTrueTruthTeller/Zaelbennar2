@@ -12,7 +12,7 @@ capital = 787
 
 1438.3.10 = {
 	monarch = {
-		name = "Reán síl na Arasùil"
+		name = "Reï¿½n sï¿½l na Arasï¿½il"
 		birth_date = 1405.1.20
 		adm = 6
 		dip = 4
@@ -21,4 +21,11 @@ capital = 787
 	
 	add_ruler_personality = midas_touched_personality
 	add_ruler_personality = embezzler_personality
+}
+
+1444.11.1 = {
+  add_country_modifier = {
+    name = cot_greentide_survivor
+    duration = 18250 #50 years
+  }
 }

@@ -1,5 +1,5 @@
 
-# No previous file for Lübeck 2
+# No previous file for Lï¿½beck 2
 owner = A98
 controller = A98
 add_core = A98
@@ -11,6 +11,7 @@ hre = yes
 base_tax = 4
 base_production = 4
 base_manpower = 3
+add_devastation = 24
 
 trade_goods = fish
 

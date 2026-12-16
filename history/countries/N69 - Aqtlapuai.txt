@@ -23,4 +23,3 @@ capital = 6868
 	}
 	add_ruler_personality = reformist_personality
 }
-set_estate_privilege = estate_mages_organization_guilds

@@ -1,4 +1,4 @@
-capital = "Sebuhkay"
+capital = ""
 culture = skyfall_ogre
 religion = infinite_self
 trade_goods = grain

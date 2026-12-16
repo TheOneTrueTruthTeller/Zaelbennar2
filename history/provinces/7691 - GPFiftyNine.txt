@@ -1,0 +1,27 @@
+
+# No previous file for Patna
+
+culture = zanite
+religion = old_bulwari_sun_cult
+
+hre = no
+
+base_tax = 6
+base_production = 5
+base_manpower = 8
+
+capital = ""
+
+trade_goods = gems
+
+center_of_trade = 1
+
+owner = X17
+controller = X17
+add_core = X17
+add_core = X07
+
+add_institution_embracement = {
+    which = feudalism
+    value = 100
+}

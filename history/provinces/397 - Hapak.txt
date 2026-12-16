@@ -1,16 +1,17 @@
 
 #397 - Beni Yas
 
-owner = U06
-controller = U06
+owner = U07
+controller = U07
+add_core = U07
 add_core = U06
 culture = desha
-religion = mother_akasik
+religion = elikhetist
 
 hre = no
 
 base_tax = 3
-base_production = 3
+base_production = 5
 base_manpower = 2
 
 trade_goods = iron
@@ -18,6 +19,3 @@ trade_goods = iron
 capital = ""
 
 is_city = yes
-
-set_province_flag = akasik_controlled
-

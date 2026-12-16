@@ -1,0 +1,19 @@
+
+# No previous file for Patna
+
+culture = zanite
+religion = old_bulwari_sun_cult
+
+hre = no
+
+base_tax = 3
+base_production = 3
+base_manpower = 1
+
+capital = ""
+
+trade_goods = cotton
+
+owner = I85
+controller = I85
+add_core = X06

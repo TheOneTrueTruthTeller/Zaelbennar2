@@ -7,13 +7,14 @@ primary_culture = high_lorentish
 religion = regent_court
 technology_group = tech_cannorian
 capital = 74 # Kyliande
+historical_friend = A01
 
 1000.1.1 = { set_estate_privilege = estate_mages_organization_guilds }
 
 1428.10.9 = {
 	monarch = {
 		name = "Laurenne"
-		dynasty = "síl Kyliande"
+		dynasty = "sï¿½l Kyliande"
 		birth_date = 1413.1.25
 		death_date = 1492.6.8
 		female = yes

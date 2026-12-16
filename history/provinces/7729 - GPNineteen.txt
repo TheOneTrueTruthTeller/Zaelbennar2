@@ -1,0 +1,20 @@
+
+# No previous file for Patna
+
+culture = darkscale_kobold
+religion = kobold_dragon_cult
+
+hre = no
+
+base_tax = 2
+base_production = 2
+base_manpower = 3
+
+capital = ""
+
+trade_goods = serpentbloom
+
+
+owner =
+controller =
+add_core =

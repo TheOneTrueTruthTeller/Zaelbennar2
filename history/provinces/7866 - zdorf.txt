@@ -1,0 +1,21 @@
+
+#No Previous File
+
+culture = kukatodic
+religion = skaldhyrric_faith
+capital = ""
+is_city = yes
+
+
+hre = no
+
+base_tax = 4
+base_production = 3
+base_manpower = 3
+
+trade_goods = gems
+center_of_trade = 1
+
+owner = X05
+controller = X05
+add_core = X05
