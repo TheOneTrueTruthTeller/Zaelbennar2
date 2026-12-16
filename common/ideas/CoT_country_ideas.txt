@@ -1,0 +1,4317 @@
+# To bump ideas, use ideas_bump = yes
+# To check if a tag has CoT ideas assigned, use has_CoT_ideas = no
+
+
+###########################################################
+###################       Lencori       ###################
+###########################################################
+
+
+#Rosica ideas
+W16_ideas = {
+	start = { #LENCORI TRADITIONS
+		cavalry_cost = -0.2 # -0.10/-0.15/-0.20
+		diplomatic_reputation = 2 #1/1.5/2
+	}
+	bonus = { #ROSICA AMBITION
+		cavalry_power = 0.2 # 0.15/0.20
+	}
+
+	trigger = {
+		tag = W16
+	}
+	free = yes		#will be added at load.
+
+	W16_idea_1 = { #Nestled between gnome and elf, ROSICA UNIQUE IDEA 1
+		technology_cost  = -0.1 # -0.05/-0.10
+		monarch_lifespan = 1 # 1 / 2.5
+	}
+	W16_idea_2 = { #VINES AND VINEYARDS, LENCORI CULTURAL IDEA 2
+		global_unrest = -2 # -1/-1.5/-2
+        global_trade_goods_size_modifier = 0.1 # 0.05/0.075/0.10
+	}
+	W16_idea_3 = { #A small conquest, ROSICA UNIQUE IDEA 3
+		province_warscore_cost = -0.20 # -0.10/-0.20
+	}
+	W16_idea_4 = { #Hereditary Hierarchy, LENCORI CULTURAL IDEA 4
+		liberty_desire_from_subject_development = -0.33 # -0.15/-0.25/-0.33
+	}
+	W16_idea_5 = { #New age of cavalry, ROSICA UNIQUE IDEA 5
+		cavalry_fire = 0.25 # 0.35 / 0.50
+		cav_to_inf_ratio = 0.25 # 0.25 / 0.25
+	}
+	W16_idea_6 = { #Noble Officers, LENCORI CULTURAL IDEA 6
+		army_tradition_decay = -0.01 # -0.005 / -0.0075 / -0.01
+        free_leader_pool = 1 #1/2/3
+	}
+	W16_idea_7 = { #New money, ROSICA UNIQUE IDEA 7
+		merchants = 1 # 1
+		trade_steering = 0.2 # 0.1/0.15/0.20
+	}
+}
+
+#Vinlorn ideas 2
+W15_ideas = {
+	start = { #LENCORI TRADITIONS
+		cavalry_cost = -0.2 # -0.10/-0.15/-0.20
+		diplomatic_reputation = 2 #1/1.5/2
+	}
+	bonus = { #VINLORN AMBITION
+		artillery_fire = 0.5 # 0.25 / 0.35 / 0.50
+	}
+
+	trigger = {
+		tag = W15
+	}
+	free = yes		#will be added at load.
+
+	W15_idea_1 = { #Three sisters, VINLORN UNIQUE IDEA 1
+		land_forcelimit_modifier = 0.33
+	}
+	W15_idea_2 = { #VINES AND VINEYARDS, LENCORI CULTURAL IDEA 2
+		global_unrest = -2 # -1/-1.5/-2
+        global_trade_goods_size_modifier = 0.1 # 0.05/0.075/0.10
+	}
+	W15_idea_3 = { #Bloodwine Navy, VINLORN UNIQUE IDEA 3
+		galley_power = 0.2 # 0.15/0.20
+	}
+	W15_idea_4 = { #Hereditary Hierarchy, LENCORI CULTURAL IDEA 4
+		liberty_desire_from_subject_development = -0.33 # -0.15/-0.25/-0.33
+	}
+	W15_idea_5 = { #Royal Cadet Branches, VINLORN UNIQUE IDEA 5
+		prestige = 1 # 0.75 / 1
+	}
+	W15_idea_6 = { #Noble Officers, LENCORI CULTURAL IDEA 6
+		army_tradition_decay = -0.01 # -0.005 / -0.0075 / -0.01
+        free_leader_pool = 1 #1/2/3
+	}
+	W15_idea_7 = { #Decree thrice signed, VINLORN UNIQUE IDEA 7
+		all_power_cost = -0.025 # -0.025/-0.035
+	}
+}
+
+
+###########################################################
+###################       Alenic        ###################
+###########################################################
+
+
+#Esedor ideas 2
+W20_ideas = {
+	start = { #ALENIC TRADITIONS
+		leader_land_manuever = 1 # 1/1/2
+		diplomatic_upkeep = 2 # 1/2/2
+	}
+	bonus = { #ESEDOR AMBITION
+		leader_land_shock = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W20
+	}
+	free = yes		#will be added at load.
+
+	W20_idea_1 = { #Lords of the Eastern Plain, ESEDOR UNIQUE IDEA 1
+		cavalry_power = 0.20 # 0.20 / 0.33
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+	W20_idea_2 = { #Memories of Dragonwake, ALENIC CULTURAL IDEA 2
+		war_exhaustion = -0.05 # -0.05
+        build_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W20_idea_3 = { #Fur Trade, ESEDOR UNIQUE IDEA 3
+		production_efficiency = 0.15 # 0.15 / 0.20
+	}
+	W20_idea_4 = { #Those tribes to our Alen near, and those far., ALENIC CULTURAL IDEA 4
+		manpower_in_own_culture_provinces = 0.25 # 0.10 / 0.15 / 0.20
+	}
+	W20_idea_5 = { #Humble Calculations, ESEDOR UNIQUE IDEA 5
+		interest = -0.5 # -0.25 / -0.35 / -0.50
+		inflation_action_cost = -0.25 # -0.25
+	}
+	W20_idea_6 = { #Austere Rule, ALENIC CULTURAL IDEA 6
+		general_cost = -0.2 # -0.10 / -0.15 / -0.20
+        monarch_admin_power = 1 # 1 / 1 / 1
+	}
+	W20_idea_7 = { #More Than We Sow, ESEDOR UNIQUE IDEA 7
+		raze_power_gain = 0.5 # 0.10 / 0.15 / 0.20
+	}
+}
+
+
+#Drakksgard ideas 1
+W19_ideas = {
+	start = { #ALENIC TRADITIONS
+		leader_land_manuever = 1 # 1/1/2
+		diplomatic_upkeep = 1 # 1/2/2
+	}
+	bonus = { #DRAKKSGARD AMBITION
+		monarch_admin_power = 1 # 1/1/1
+		monarch_diplomatic_power = 1 # 1/1/1
+		monarch_military_power = 1 # 1/1/1
+	}
+
+	trigger = {
+		tag = W19
+	}
+	free = yes		#will be added at load.
+
+	W19_idea_1 = { #Braver than Most!, DRAKKSGARD UNIQUE IDEA 1
+		leader_land_shock = 1 # 1 / 1 / 1
+		shock_damage = 0.1 # 0.05 / 0.075 / 0.10
+	}
+	W19_idea_2 = { #Memories of Dragonwake, ALENIC CULTURAL IDEA 2
+		war_exhaustion = -0.05 # -0.05
+        build_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W19_idea_3 = { #Moor Councils, DRAKKSGARD UNIQUE IDEA 3
+		same_culture_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+	}
+	W19_idea_4 = { #Those tribes to our Alen near, and those far., ALENIC CULTURAL IDEA 4
+		manpower_in_own_culture_provinces = 0.25 # 0.10 / 0.15 / 0.20
+	}
+	W19_idea_5 = { #Memories deeper than the Moors, DRAKKSGARD UNIQUE IDEA 5
+		army_tradition = 1 #  0.5 / 0.75 / 1
+	}
+	W19_idea_6 = { #Austere Rule, ALENIC CULTURAL IDEA 6
+		general_cost = -0.20 # -0.10 / -0.15 / -0.20
+        monarch_admin_power = 1 # 1 / 1 / 1
+	}
+	W19_idea_7 = { #Ancient Clans, DRAKKSGARD UNIQUE IDEA 7
+		prestige_decay = -0.01 # -0.005 / -0.0075 / -0.01
+	}
+}
+
+#Norinidor ideas 2
+W21_ideas = {
+	start = { #ALENIC TRADITIONS
+		leader_land_manuever = 1 # 1/1/2
+		diplomatic_upkeep = 2 # 1/2/2
+	}
+	bonus = { #NORINIDOR AMBITION
+		backrow_artillery_damage = 0.1 # 0.10 / 0.15
+	}
+
+	trigger = {
+		tag = W21
+	}
+	free = yes		#will be added at load.
+
+	W21_idea_1 = { #Magnate Guards, NORINIDOR UNIQUE IDEA 1
+		infantry_power = 0.1 # 0.15 / 0.20
+	}
+	W21_idea_2 = { #Memories of Dragonwake, ALENIC CULTURAL IDEA 2
+		war_exhaustion = -0.05 # -0.05
+        build_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W21_idea_3 = { #Past the Icy Seas, NORINIDOR UNIQUE IDEA 3
+		colonists = 1 # 1 / 2
+	}
+	W21_idea_4 = { #Those tribes to our Alen near, and those far., ALENIC CULTURAL IDEA 4
+		manpower_in_own_culture_provinces = 0.25 # 0.10 / 0.15 / 0.20
+	}
+	W21_idea_5 = { #Flexible Ships, NORINIDOR UNIQUE IDEA 5
+		has_voc_indiamen = yes
+		allowed_voc_indiamen_fraction = 0.15 # 0.15 / 0.20
+	}
+	W21_idea_6 = { #Austere Rule, ALENIC CULTURAL IDEA 6
+		general_cost = -0.2 # -0.10 / -0.15 / -0.20
+        monarch_admin_power = 1 # 1 / 1 / 1
+	}
+	W21_idea_7 = { #Mastering the (cool ship name), NORINIDOR UNIQUE IDEA 7
+		light_ship_hull_size_modifier = 0.33 # 0.33 / 0.50
+	}
+}
+
+W22_ideas = {
+	start = {
+        monarch_admin_power = 1
+		production_efficiency = 0.2
+	}
+	bonus = {
+		discipline = 0.05
+	}
+
+	trigger = {
+		tag = W22
+	}
+	free = yes
+
+	W22_idea_1 = {
+		infantry_power = 0.05
+		shock_damage_received = -0.1
+	}
+	W22_idea_2 = {
+		global_monthly_devastation = -0.1
+		war_exhaustion = -0.03
+	}
+	W22_idea_3 = {
+		trade_range_modifier = 0.25
+	}
+	W22_idea_4 = {
+		manpower_in_own_culture_provinces = 0.25
+	}
+	W22_idea_5 = {
+		has_voc_indiamen = yes
+		allowed_voc_indiamen_fraction = 0.2
+	}
+	W22_idea_6 = {
+		republican_tradition = 0.33
+		legitimacy = 1
+		horde_unity = 1
+		devotion = 1
+	}
+	W22_idea_7 = {
+		defensiveness = 0.1
+		hostile_attrition = 1
+		max_hostile_attrition = 1
+	}
+}
+
+
+###########################################################
+###################      Damerian       ###################
+###########################################################
+
+
+#Garioncost ideas 1
+W12_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.10 # -0.10 / -0.15 / -0.20
+		improve_relation_modifier = 0.25 # 0.25 / 0.33 / 0.50
+	}
+	bonus = { #GARIONCOST AMBITION
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+
+	trigger = {
+		tag = W12
+	}
+	free = yes		#will be added at load.
+
+	W12_idea_1 = { #A Learned Man's City, GARIONCOST UNIQUE IDEA 1
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W12_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.2 # 0.15 / 0.20 / 0.25
+        infantry_shock = 0.2 # 0.15 / 0.20 / 0.25
+	}
+	W12_idea_3 = { #Future Warfare, GARIONCOST UNIQUE IDEA 3
+		artillery_fire = 0.25 # 0.25 / 0.35 / 0.50
+		artillery_power = 0.05 # 0.05
+	}
+	W12_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	W12_idea_5 = { #Second of the Ear, GARIONCOST UNIQUE IDEA 5
+		naval_morale = 0.10 # 0.10 / 0.15 / 0.20
+	}
+	W12_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1 # 1
+        dip_advisor_cost = -0.10 # -0.10 / -0.15 / -0.20
+	}
+	W12_idea_7 = { #Married to the Sea, GARIONCOST UNIQUE IDEA 7
+		naval_forcelimit_modifier = 0.15 # 0.15 / 0.20 / 0.25
+	}
+}
+
+#Orda Dameris ideas 1
+W11_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.10 # -0.10 / -0.15 / -0.20
+		improve_relation_modifier = 0.25 # 0.25 / 0.33 / 0.50
+	}
+	bonus = { #ORDA DAMERIS AMBITION
+		mil_advisor_cost = -0.25 # -0.25 / -0.33 / -0.50
+	}
+
+	trigger = {
+		tag = W11
+	}
+	free = yes		#will be added at load.
+
+	W11_idea_1 = { #Hearts of Steel, ORDA DAMERIS UNIQUE IDEA 1
+		discipline = 0.05 # 0.025 / 0.035 / 0.05
+	}
+	W11_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.25 # 0.15 / 0.20 / 0.25
+        infantry_shock = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W11_idea_3 = { #Funding Our Mission, ORDA DAMERIS UNIQUE IDEA 3
+		trade_steering = 0.20 # 0.10 / 0.15 / 0.20
+		global_tax_modifier = 0.1 # 0.05 / 0.075 / 0.10
+	}
+	W11_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	W11_idea_5 = { #Candidates From the Three Cities, ORDA DAMERIS UNIQUE IDEA 5
+		global_manpower_modifier = 0.2 # 0.10 / 0.15 / 0.20
+	}
+	W11_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1 # 1
+        dip_advisor_cost = -0.10 # -0.10 / -0.15 / -0.20
+	}
+	W11_idea_7 = { #Married to the Sea, ORDA DAMERIS UNIQUE IDEA 7
+		naval_forcelimit_modifier = 0.25 # 0.15 / 0.20 / 0.25
+	}
+}
+
+#Lionor Ideas
+W29_ideas = {
+	start = {
+		global_own_trade_power = 0.1
+		naval_morale = 0.15
+	}
+	bonus = {
+		trade_efficiency = 0.1
+	}
+	trigger = {
+		tag = W29
+	}
+	W29_idea_1 = {
+		fort_maintenance_modifier = -0.25
+		defensiveness = 0.2
+	}
+	W29_idea_2 = {
+		discipline = 0.05
+	}
+	W29_idea_3 = {
+		global_sailors_modifier = 0.2
+		has_marines = yes
+		allowed_marine_fraction = 0.2
+	}
+	W29_idea_4 = {
+		colonists = 1
+		global_colonial_growth = 10
+	}
+	W29_idea_5 = {
+		heavy_ship_power = 0.1
+		leader_naval_manuever = 1
+	}
+	W29_idea_6 = {
+		land_attrition = -0.25
+		fire_damage = 0.1
+		land_maintenance_modifier = -0.25
+		is_marine_modifier = yes
+	}
+	W29_idea_7 = {
+		global_missionary_strength = 0.02
+		manpower_in_true_faith_provinces = 0.2
+	}
+}
+
+#Essdam ideas 2
+W28_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.1 # -0.10 / -0.15 / -0.20
+		improve_relation_modifier = 0.25 # 0.25 / 0.33 / 0.50
+	}
+	bonus = { #ESSDAM AMBITION
+		galley_power = 0.2 # 0.15 / 0.20
+	}
+
+	trigger = {
+		tag = W28
+	}
+	free = yes		#will be added at load.
+
+	W28_idea_1 = { #Bordersman Regiment, ESSDAM UNIQUE IDEA 1
+		regiment_manpower_usage = -0.1 # -0.075 / -0.10
+	}
+	W28_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.25 # 0.15 / 0.20 / 0.25
+        infantry_shock = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W28_idea_3 = { #Land of the Marshal, ESSDAM UNIQUE IDEA 3
+		leader_land_shock = 1 # 1 / 1
+		leader_land_fire = 0 # 0 / 1
+		monarch_military_power = 1 # 1
+	}
+	W28_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	W28_idea_5 = { #Dalesteel Industry, ESSDAM UNIQUE IDEA 5
+		production_efficiency = 0.15 # 0.15 / 0.20
+	}
+	W28_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1 # 1
+        dip_advisor_cost = -0.10 # -0.10 / -0.15 / -0.20
+	}
+	W28_idea_7 = { #Damescross, ESSDAM UNIQUE IDEA 7
+		merchants = 1 # 1 / 2#U
+		placed_merchant_power = 25 # 25 / 50#U
+	}
+}
+
+
+#Damenaire ideas 2
+W27_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.1 # -0.10 / -0.15 / -0.20
+		improve_relation_modifier = 0.25 # 0.25 / 0.33 / 0.50
+	}
+	bonus = { #DAMENAIRE AMBITION
+		all_power_cost = -0.05 # -0.035 / -0.05
+	}
+
+	trigger = {
+		tag = W27
+	}
+	free = yes		#will be added at load.
+
+	W27_idea_1 = { #Cannor's Heart, DAMENAIRE UNIQUE IDEA 1
+		global_manpower_modifier = 0.2 # 0.15 / 0.20
+	}
+	W27_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.25 # 0.15 / 0.20 / 0.25
+        infantry_shock = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W27_idea_3 = { #Urban Folk, DAMENAIRE UNIQUE IDEA 3
+		trade_efficiency = 0.1 # 0.075 / 0.10
+		development_cost = -0.1 # -0.075 / -0.10
+	}
+	W27_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	W27_idea_5 = { #Lovers of Peace, DAMENAIRE UNIQUE IDEA 5
+		adm_advisor_cost = -0.20 # -0.15 / -0.20 / -0.25
+		dip_advisor_cost = -0.20 # -0.15 / -0.20 / -0.25
+	}
+	W27_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1 # 1
+	}
+	W27_idea_7 = { #Married to the Sea, DAMENAIRE UNIQUE IDEA 7
+		naval_forcelimit_modifier = 0.33 # 0.33 / 0.50#U
+	}
+}
+
+
+#Wesdam ideas 3
+W13_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.1
+		improve_relation_modifier = 0.33
+	}
+	bonus = { #WESDAM AMBITION
+		state_governing_cost = -0.15
+	}
+
+	trigger = {
+		tag = W13
+	}
+	free = yes		#will be added at load.
+
+	W13_idea_1 = {
+		land_morale = 0.1
+		naval_morale = 0.1
+	}
+	W13_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.25
+        infantry_shock = 0.25
+	}
+	W13_idea_3 = { #Rallying the People, WESDAM UNIQUE IDEA 3
+		all_estate_loyalty_equilibrium = 0.1
+		global_unrest = -2
+	}
+	W13_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1
+	}
+	W13_idea_5 = { #Between Anbenncóst and Lorentaine, WESDAM UNIQUE IDEA 5
+		diplomatic_reputation = 1
+		defensiveness = 0.1
+	}
+	W13_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1
+	}
+	W13_idea_7 = { #Best of the West, WESDAM UNIQUE IDEA 7
+		prestige = 1
+	}
+}
+
+#Exelaire ideas 3
+W23_ideas = {
+	start = { #DAMERIAN TRADITIONS
+		infantry_cost = -0.10 # -0.10 / -0.15 / -0.20
+		improve_relation_modifier = 0.25 # 0.25 / 0.33 / 0.50
+	}
+	bonus = { #EXELAIRE AMBITION
+		discipline = 0.05 # 0.075#U
+	}
+
+	trigger = {
+		tag = W23
+	}
+	free = yes		#will be added at load.
+
+	W23_idea_1 = { #Mastering Uelos' Realm, EXELAIRE UNIQUE IDEA 1
+		global_sailors_modifier = 1 # 0.50#U
+		allowed_marine_fraction = 0.5 # 0.25#U
+		has_marines = yes # yes#U
+	}
+	W23_idea_2 = { #Finest Footmen Forever Found, DAMERIAN CULTURAL IDEA 2
+		infantry_fire = 0.25 # 0.15 / 0.20 / 0.25
+        infantry_shock = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W23_idea_3 = { #Not So Small, EXELAIRE UNIQUE IDEA 3
+		governing_capacity_modifier = 0.20 # 0.20
+	}
+	W23_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	W23_idea_5 = { #Tridentsmen, EXELAIRE UNIQUE IDEA 5
+		infantry_power = 0.1
+		shock_damage_received = -0.1
+		is_marine_modifier = yes
+	}
+	W23_idea_6 = { #Silver Tongues, DAMERIAN CULTURAL IDEA 6
+		monarch_diplomatic_power = 1 # 1
+        dip_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+	}
+	W23_idea_7 = { #Respected At Last, EXELAIRE UNIQUE IDEA 7
+		diplomatic_reputation = 2 # 2#U
+		diplomatic_upkeep = 2 # 2#U
+	}
+}
+
+#Nottlan ideas 2
+W18_ideas = {
+	start = { #HALFLING TRADITIONS
+		global_trade_power = 0.15 # 0.10 / 0.15 / 0.20
+		land_attrition = -0.15 # -0.10 / -0.15 / -0.20
+	}
+	bonus = { #NOTTLAN AMBITION
+		same_culture_advisor_cost = -0.15 # -0.15 / -0.20
+	}
+
+	trigger = {
+		tag = W18
+	}
+	free = yes		#will be added at load.
+
+	W18_idea_1 = { #Bluefoot ferocity, NOTTLAN UNIQUE IDEA 1
+		morale_damage = 0.2 # 0.15 / 0.20
+	}
+	W18_idea_2 = { #Halfling Spirit, HALFLING CULTURAL IDEA 2
+		recover_army_morale_speed = 0.1 # 0.10 / 0.15 / 0.20
+        land_morale = 0.1 # 0.05 / 0.075 / 0.10
+	}
+	W18_idea_3 = { #Elkwood timber, NOTTLAN UNIQUE IDEA 3
+		build_cost = -0.1 # -0.075 / -0.10
+		build_time = -0.20 # -0.20 / -0.25
+	}
+	W18_idea_4 = { #Cunning Traders, HALFLING CULTURAL IDEA 4
+		merchants = 1 # 1 / 1 / 2
+		burghers_loyalty_modifier = 0.1 # 0.10 / 0.15 / 0.20#U
+	}
+	W18_idea_5 = { #Grey mills, NOTTLAN UNIQUE IDEA 5
+		production_efficiency = 0.1 # 0.075 / 0.10
+		global_trade_goods_size_modifier = 0.1 # 0.075 / 0.10
+	}
+	W18_idea_6 = { #Keepers of prosperity, HALFLING CULTURAL IDEA 6
+		global_monthly_devastation = -0.5 # -0.25 / -0.35 / -0.5#U
+		global_prosperity_growth = 0.5 # 0.25 / 0.35 / 0.5#U
+	}
+	W18_idea_7 = { #Bluefoot supremacy, NOTTLAN UNIQUE IDEA 7
+		development_cost_in_primary_culture = -0.2 # -0.15 / -0.20
+	}
+}
+
+#Sottlan ideas 2
+W17_ideas = {
+	start = { #HALFLING TRADITIONS
+		global_trade_power = 0.15 # 0.10 / 0.15 / 0.20
+		land_attrition = -0.15 # -0.10 / -0.15 / -0.20
+	}
+	bonus = { #SOTTLAN AMBITION
+		manpower_in_own_culture_provinces = 0.25 # 0.25 / 0.33
+	}
+
+	trigger = {
+		tag = W17
+	}
+	free = yes		#will be added at load.
+
+	W17_idea_1 = { #Redfoot courage, SOTTLAN UNIQUE IDEA 1
+		morale_damage_received = -0.2 # -0.15 / -0.20
+	}
+	W17_idea_2 = { #Halfling Spirit, HALFLING CULTURAL IDEA 2
+		recover_army_morale_speed = 0.1 # 0.10 / 0.15 / 0.20
+        land_morale = 0.1 # 0.05 / 0.075 / 0.10
+	}
+	W17_idea_3 = { #Bigwheat graineries, SOTTLAN UNIQUE IDEA 3
+		global_supply_limit_modifier = 1 # 0.75 / 1
+	}
+	W17_idea_4 = { #Cunning Traders, HALFLING CULTURAL IDEA 4
+		merchants = 1 # 1 / 1 / 2
+		burghers_loyalty_modifier = 0.15 # 0.10 / 0.15 / 0.20#U
+	}
+	W17_idea_5 = { #Coppertown mines, SOTTLAN UNIQUE IDEA 5
+		global_regiment_cost = -0.1 # -0.075 / -0.10
+		global_ship_cost = -0.1 # -0.075 / -0.10
+	}
+	W17_idea_6 = { #Keepers of prosperity, HALFLING CULTURAL IDEA 6
+		global_monthly_devastation = -0.5 # -0.25 / -0.35 / -0.5#U
+		global_prosperity_growth = 0.5 # 0.25 / 0.35 / 0.5#U
+	}
+	W17_idea_7 = { #Redfoot supremacy, SOTTLAN UNIQUE IDEA 7
+		development_cost_in_primary_culture = -0.2 # -0.15 / -0.20
+	}
+}
+
+
+###########################################################
+###################       Esmaria       ###################
+###########################################################
+
+
+#Estinipar
+W26_ideas = {
+	start = { #ESMARI TRADITIONS
+		global_trade_goods_size_modifier = 0.1
+		rival_change_cost = -1
+	}
+	bonus = {
+		global_manpower_modifier = 0.2
+	}
+
+	trigger = {
+		tag = W26
+	}
+	free = yes		#will be added at load.
+
+	W26_idea_1 = {
+		movement_speed = 0.2
+	}
+	W26_idea_2 = {
+		diplomatic_reputation = 2
+	}
+	W26_idea_3 = {
+		defensiveness = 0.2
+	}
+	W26_idea_4 = { 
+		development_cost = -0.15
+	}
+	W26_idea_5 = {
+		global_own_trade_power = 0.25
+	}
+	W26_idea_6 = {
+		fire_damage_received = -0.15
+	}
+	W26_idea_7 = {
+		all_estate_loyalty_equilibrium = 0.15
+		all_estate_influence_modifier = -0.05
+	}
+}
+
+
+#Estonaire ideas 2
+W25_ideas = {
+	start = { #ESMARI TRADITIONS
+		global_trade_goods_size_modifier = 0.15 #  0.10 / 0.15 / 0.20
+		rival_change_cost = -1 # -1#U
+	}
+	bonus = { #ESTONAIRE AMBITION
+		merchants = 1 # 1 / 2
+	}
+
+	trigger = {
+		tag = W25
+	}
+	free = yes		#will be added at load.
+
+	W25_idea_1 = { #Rivers and Coasts, ESTONAIRE UNIQUE IDEA 1
+		naval_forcelimit_modifier = 0.20 # 0.20 / 0.25
+	}
+	W25_idea_2 = { #Know Everyone, ESMARI CULTURAL IDEA 2
+		diplomatic_reputation = 2 # 1 / 1.5 / 2
+	}
+	W25_idea_3 = { #Extra Tonnage, ESTONAIRE UNIQUE IDEA 3
+		number_of_cannons = 5 # 5 / 10#U
+		backrow_artillery_damage = 0.10 # 0.10
+	}
+	W25_idea_4 = { #Land of Rivers and Forests, ESMARI CULTURAL IDEA 4
+		leader_land_manuever = 1 # 1 / 1 / 2
+		leader_naval_manuever = 1 # 0 / 1 / 2
+	}
+	W25_idea_5 = { #The Industry Is Behind Us!, ESTONAIRE UNIQUE IDEA 5
+		global_regiment_cost = -0.1 # -0.075 / -0.10
+		global_ship_cost = -0.1 # -0.075 / -0.10
+	}
+	W25_idea_6 = { #Light On Our Feet, ESMARI CULTURAL IDEA 6
+		fire_damage_received = -0.10 # -0.10 / -0.15 / -0.20
+	}
+	W25_idea_7 = { #People of Little Villages, ESTONAIRE UNIQUE IDEA 7
+		land_forcelimit_modifier = 0.20 # 0.20 / 0.25
+	}
+}
+
+#Golden Dominion ideas 3
+W24_ideas = {
+	start = {
+		global_trade_goods_size_modifier = 0.1
+		merchants = 1
+	}
+	bonus = {
+		trade_efficiency = 0.1
+	}
+
+	trigger = {
+		tag = W24
+	}
+	free = yes		#will be added at load.
+
+	W24_idea_1 = { #Embellished Halls, GOLDEN DOMINION UNIQUE IDEA 1
+		monthly_splendor = 2
+		idea_cost = -0.1
+	}
+	W24_idea_2 = {
+		prestige_from_land = 1
+	}
+	W24_idea_3 = {
+		land_morale = 0.2
+	}
+	W24_idea_4 = {
+		leader_land_manuever = 2
+		leader_naval_manuever = 2
+	}
+	W24_idea_5 = {
+		build_cost = -0.1
+	}
+	W24_idea_6 = {
+		iinterest = -0.5
+		gold_depletion_chance_modifier = -0.5
+	}
+	W24_idea_7 = {
+		possible_condottieri = 1
+		global_manpower_modifier = 0.25 # eager to serve
+	}
+}
+
+
+###########################################################
+###################       ORCISH       ####################
+###########################################################
+
+
+#Meradzor ideas 2
+W42_ideas = {
+	start = { #ORCISH TRADITIONS
+		morale_damage = 0.15 # 0.10 / 0.15 / 0.20
+		infantry_shock = 0.35 # 0.25 / 0.35 / 0.50
+	}
+	bonus = { #MERADZOR AMBITION
+		max_absolutism = 10 # 10 / 15
+	}
+
+	trigger = {
+		tag = W42
+	}
+	free = yes		#will be added at load.
+
+	W42_idea_1 = { #Local Designs, MERADZOR UNIQUE IDEA 1
+		infantry_power = 0.1
+	}
+	W42_idea_2 = { #Orcish Nation-Building, ORCISH CULTURAL IDEA 2
+		monthly_reform_progress_modifier = 0.25 # 0.15 / 0.25 / 0.33
+	}
+	W42_idea_3 = { #Orcish Sentiment, MERADZOR UNIQUE IDEA 3
+		culture_conversion_cost = -0.15 # -0.15 / -0.20
+	}
+	W42_idea_4 = { #The Endless Greentide, ORCISH CULTURAL IDEA 4
+		global_manpower_modifier = 0.15 # 0.10 / 0.15 / 0.20
+	}
+	W42_idea_5 = { #Marrhold's Corpse, MERADZOR UNIQUE IDEA 5
+		global_trade_goods_size_modifier = 0.15 # 0.15 / 0.20#U
+		movement_speed = 0.10 # 0.10
+	}
+	W42_idea_6 = { #Vice Grip Administration, ORCISH CULTURAL IDEA 6
+		harsh_treatment_cost = -0.15 # -0.1 / -0.15 / -0.20
+		autonomy_change_time = -0.15 # -0.1 / -0.15 / -0.20
+	}
+	W42_idea_7 = { #Heartsworn MERADZOR UNIQUE IDEA 7
+		land_morale = 0.15 # 0.15 / 0.20
+	}
+}
+
+################## GNOLLS
+
+#kyrzzaar
+W00_ideas = {
+	start = { #ORCISH TRADITIONS
+		ae_impact = -0.1
+		land_forcelimit_modifier = 0.15
+	}
+	bonus = { #KARAKHANBAR AMBITION
+		infantry_shock = 0.25
+	}
+
+	trigger = {
+		tag = W00
+	}
+	free = yes		#will be added at load.
+
+	W00_idea_1 = { #Black Hearth, KARAKHANBAR UNIQUE IDEA 1
+		shock_damage = 0.15
+	}
+	W00_idea_2 = { #Orcish Nation-Building, ORCISH CULTURAL IDEA 2
+		monarch_military_power = 1
+	}
+	W00_idea_3 = { #Blackwood shamans, KARAKHANBAR UNIQUE IDEA 3
+		cb_on_religious_enemies = yes
+		yearly_patriarch_authority = 0.005
+	}
+	W00_idea_4 = { #The Endless Greentide, ORCISH CULTURAL IDEA 4
+		tolerance_own = 1
+		manpower_in_true_faith_provinces = 0.10
+	}
+	W00_idea_5 = { #Cut the woods down, KARAKHANBAR UNIQUE IDEA 5
+		reinforce_speed = 0.1
+	}
+	W00_idea_6 = { #Vice Grip Administration, ORCISH CULTURAL IDEA 6
+		production_efficiency = 0.1
+	}
+	W00_idea_7 = { #Deepwoods wood manufactories KARAKHANBAR UNIQUE IDEA 7
+		raze_power_gain = 0.15
+	}
+}
+
+###########################################################
+##################        Gerudian       ##################
+###########################################################
+
+#Monthavn ideas 2
+W40_ideas = {
+	start = { #GERUDIAN TRADITIONS
+		num_accepted_cultures = 2 # 1 / 2 / 3
+		shock_damage = 0.15 # 0.10 / 0.15 / 0.20
+	}
+	bonus = { #ESCANNI GERUDIAN AMBITION
+		discipline = 0.05 # 0.035/0.05
+	}
+
+	trigger = {
+		tag = W40
+	}
+	free = yes		#will be added at load.
+
+	W40_idea_1 = { #Gerudia's Wall, MONTHAVN UNIQUE IDEA 1
+		defensiveness = 0.25 # 0.25 / 0.33#U
+	}
+	W40_idea_2 = { #Freemen Fervour, GERUDIAN CULTURAL IDEA 2
+		reinforce_cost_modifier = -0.15 # -0.10 / -0.15 / -0.2
+	}
+	W40_idea_3 = { #Valkyries and Skalds, ESCANNI GERUDIAN UNIQUE IDEA 3
+		war_exhaustion = -0.05 # -0.025/-0.035/-0.05
+		stability_cost_modifier = -0.1 # -0.05/-0.10/-0.15
+	}
+	W40_idea_4 = { #Tithes and Tributes, GERUDIAN CULTURAL IDEA 4
+		global_regiment_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W40_idea_5 = { #Ebonsteel Legions, ESCANNI GERUDIAN UNIQUE IDEA 5
+		land_forcelimit_modifier = 0.10 # 0.10 / 0.20
+		amount_of_carolean = 0.10 # 0.10
+	}
+	W40_idea_6 = { #Merchantmen, GERUDIAN CULTURAL IDEA 6
+		global_ship_trade_power = 0.2 # 0.15/0.20/0.25
+	}
+	W40_idea_7 = { #Claims of Castanor ESCANNI GERUDIAN UNIQUE IDEA 7
+		years_of_nationalism = -5 # -5/-10 #U
+		global_missionary_strength = 0.01 # 0.01
+	}
+}
+
+
+#Olavlund ideas 3
+Z16_ideas = {
+	start = { #GERUDIAN TRADITIONS
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		shock_damage = 0.15 # 0.10 / 0.15 / 0.20
+	}
+	bonus = { #OLAVLUND AMBITION
+		heavy_ship_power = 0.20 # 0.20
+	}
+
+	trigger = {
+		tag = Z16
+	}
+	free = yes		#will be added at load.
+
+	Z16_idea_1 = { #Titanic Guard, OLAVLUND UNIQUE IDEA 1
+		infantry_power = 0.20 # 0.33#U
+	}
+	Z16_idea_2 = { #Freemen Fervour, GERUDIAN CULTURAL IDEA 2
+		reinforce_cost_modifier = -0.2 # -0.10 / -0.15 / -0.2
+	}
+	Z16_idea_3 = { #Taming the Frost, OLAVLUND UNIQUE IDEA 3
+		development_cost_modifier = -0.10 # -0.10
+	}
+	Z16_idea_4 = { #Tithes and Tributes, GERUDIAN CULTURAL IDEA 4
+		global_regiment_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	Z16_idea_5 = { #Elkaesal's Guardian, OLAVLUND UNIQUE IDEA 5
+		prestige = 1 # 1.5
+	}
+	Z16_idea_6 = { #Merchantmen, GERUDIAN CULTURAL IDEA 6
+		global_ship_trade_power = 0.2 # 0.15/0.20/0.25
+	}
+	Z16_idea_7 = { #Unending Supply of Timber OLAVLUND UNIQUE IDEA 7
+		build_time = -0.2 # -0.50#U
+	}
+}
+
+
+#Arannor Ideas 3
+W30_ideas = {
+	start = { #RIMMARIC traditions
+		shock_damage_received = -0.10 #-0.10 / -0.15 / -0.20
+		build_cost =-0.10  # -0.05 / -0.075 / -0.10 
+	}
+	bonus ={ #ARANNESE AMBITION
+		same_culture_advisor_cost = -0.20 # -0.15 / -0.20
+	}
+	trigger = {
+		tag = W30
+	}
+	free = yes
+	W30_idea_1 = { #Best of the Borders # ARANNOR UNIQUE IDEA 1
+		discipline = 0.05 # 0.05
+	}
+	W30_idea_2 = { #Edge and Bulwark #RIMMARIC CULTURAL IDEA 2
+		defensiveness = 0.25 # 0.15 / 0.20 / 0.25 #U
+		manpower_recovery_speed = 0.10 #0.10
+	} 
+	W30_idea_3 = {#Beneficial Benevolence # ARANNESE UNIQUE IDEA 3
+		development_cost_in_primary_culture = -0.20 # -0.15 / -0.20
+	}
+	W30_idea_4 = { #Local Markets #RIMMARIC CULTURAL IDEA 4
+		 global_own_trade_power = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W30_idea_5 ={# A New Giant Wakes # ARANNOR UNIQUE IDEA 5
+		monarch_diplomatic_power = 1 # 1 
+	}
+	W30_idea_6 ={ #Steady Skirmishes #RIMMARIC CULTURAL IDEA 6
+		warscore_from_battles_modifier = 0.25 # 0.25
+		war_exhaustion = -0.05 #-0.025 / -0.035 / -0.05
+}
+	W30_idea_7 = { #Merit-based Statecraft #ARANNESE UNIQUE IDEA 7
+ 		governing_capacity_modifier = 0.20 # 0.15 / 0.20
+}
+}
+
+######################################################
+################## SUNGARDEN #########################
+######################################################
+
+
+#Azkaclan 2
+W66_ideas = {
+    start = {
+        infantry_cost = -0.15 # -0.1 / -0.15 / -0.2
+        inflation_reduction = 0.1 # 0.05 / 0.1 / 0.15
+    }
+    bonus = {
+        army_tradition = 1 # 0.75 / 1
+    }
+    trigger = {
+        tag = W66
+    }
+    free = yes
+    W66_idea_1 = {
+        trade_efficiency = 0.15 # 0.15 / 0.20
+    }
+    W66_idea_2 = {
+        idea_cost = -0.05 # -0.05 / -0.075 / -0.1
+		technology_cost = -0.05 # -0.05 / -0.075 / -0.1
+    }
+    W66_idea_3 = {
+        land_morale = 0.15 # 0.15 / 0.20
+    }
+    W66_idea_4 = {
+        land_attrition = -0.2 # -0.15 / -0.20 / -0.25
+    }
+    W66_idea_5 = {
+        global_ship_cost = -0.15 # -0.15 / -0.20
+    }
+    W66_idea_6 = {	
+        fire_damage = 0.15 # 0.1 / 0.15 / 0.20
+    }
+    W66_idea_7 = {
+        global_institution_spread = 0.5 # 0.35 / 0.5
+		embracement_cost = -0.5 # -0.35 / -0.5
+    }
+}
+
+#Akatclan 2
+W67_ideas = {
+    start = {
+        infantry_cost = -0.15 # -0.1 / -0.15 / -0.2
+        inflation_reduction = 0.1 # 0.05 / 0.1 / 0.15
+    }
+    bonus = {
+        yearly_army_professionalism = 0.01 # 0.01 / 0.015
+    }
+    trigger = {
+        tag = W67
+    }
+    free = yes
+    W67_idea_1 = {
+        global_tax_modifier = 0.15 # 0.15 / 0.20
+    }
+    W67_idea_2 = {
+        idea_cost = -0.05 # -0.05 / -0.075 / -0.1
+		technology_cost = -0.05 # -0.05 / -0.075 / -0.1
+    }
+    W67_idea_3 = {
+        discipline = 0.05 # 0.35 / 0.5
+    }
+    W67_idea_4 = {
+        land_attrition = -0.2 # -0.15 / -0.20 / -0.25
+    }
+    W67_idea_5 = {
+        advisor_cost = -0.15 # -0.15 / -0.2
+    }
+    W67_idea_6 = {	
+        fire_damage = 0.15 # 0.1 / 0.15 / 0.20
+    }
+    W67_idea_7 = {
+        monthly_reform_progress_modifier = 0.25 # 0.25 / 0.33
+    }
+}
+
+#Evrantanses 2
+W68_ideas = {
+    start = {
+        diplomatic_reputation = 2 # 1 / 1.5 / 2
+        army_tradition_decay = -0.01 # -0.01 / -0.015 / -0.02
+    }
+    bonus = {
+        monarch_admin_power = 1 # 1 / 2
+    }
+    trigger = {
+        tag = W68
+    }
+    free = yes
+    W68_idea_1 = {
+        administrative_efficiency = 0.05 # 0.075 / 0.1
+		global_autonomy = -0.05 # -0.075 / -0.1
+    }
+    W68_idea_2 = {
+        warscore_cost_vs_other_religion = -0.20 # -0.15 / -0.20 / -0.25
+		global_missionary_strength = 0.02 # 0.01 / 0.015 / 0.02
+    }
+    W68_idea_3 = {
+		manpower_in_accepted_culture_provinces = 0.20 # 0.2 / 0.25
+		num_accepted_cultures = 2 # 2 / 3
+    }
+    W68_idea_4 = {
+        same_culture_advisor_cost = -0.2 # -0.1 / -0.15 / -0.2
+		advisor_pool = 1 # 1 / 2 / 3
+    }
+    W68_idea_5 = {
+        governing_capacity_modifier = 0.20 # 0.2 / 0.25
+    }
+    W68_idea_6 = {	
+        shock_damage = 0.2 # 0.1 / 0.15 / 0.20
+    }
+    W68_idea_7 = {
+        heavy_ship_power = 0.2 # 0.15 / 0.20
+    }
+}
+
+#Surdasar 2
+W69_ideas = {
+    start = {
+        diplomatic_reputation = 2 # 1 / 1.5 / 2
+        army_tradition_decay = -0.01 # -0.01 / -0.015 / -0.02
+    }
+    bonus = {
+        monarch_diplomatic_power = 1 # 1 / 2
+    }
+    trigger = {
+        tag = W69
+    }
+    free = yes
+    W69_idea_1 = {
+        development_cost = -0.15 # -0.125 / -0.15
+    }
+    W69_idea_2 = {
+        warscore_cost_vs_other_religion = -0.20 # -0.15 / -0.20 / -0.25
+		global_missionary_strength = 0.02 # 0.01 / 0.015 / 0.02
+    }
+    W69_idea_3 = {
+		allow_mercenary_drill = yes
+		mercenary_discipline = 0.1 # 0.075 / 0.1
+    }
+    W69_idea_4 = {
+        same_culture_advisor_cost = -0.2 # -0.1 / -0.15 / -0.2
+		advisor_pool = 2 # 1 / 2 / 3
+    }
+    W69_idea_5 = {
+        trade_efficiency = 0.15 # 0.125 / 0.15
+    }
+    W69_idea_6 = {	
+        shock_damage = 0.2 # 0.1 / 0.15 / 0.20
+    }
+    W69_idea_7 = {
+        naval_forcelimit_modifier = 0.2 # 0.2 / 0.25
+		ship_trade_power_modifier = 0.2 # 0.2 / 0.25
+    }
+}
+
+#Nazakand 2
+W70_ideas = {
+    start = {
+        diplomatic_reputation = 2 # 1 / 1.5 / 2
+        army_tradition_decay = -0.01 # -0.01 / -0.015 / -0.02
+    }
+    bonus = {
+        monarch_military_power = 1 # 1 / 2
+    }
+    trigger = {
+        tag = W70
+    }
+    free = yes
+    W70_idea_1 = {
+        global_trade_goods_size_modifier = 0.15 # 0.125 / 0.15
+    }
+    W70_idea_2 = {
+        warscore_cost_vs_other_religion = -0.20 # -0.15 / -0.20 / -0.25
+		global_missionary_strength = 0.02 # 0.01 / 0.015 / 0.02
+    }
+    W70_idea_3 = {
+		manpower_in_own_culture_provinces = 0.25 # 0.20 / 0.25
+    }
+    W70_idea_4 = {
+        same_culture_advisor_cost = -0.2 # -0.1 / -0.15 / -0.2
+		advisor_pool = 2 # 1 / 2 / 3
+    }
+    W70_idea_5 = {
+        build_cost = -0.10 # -0.10 / -0.15
+    }
+    W70_idea_6 = {	
+        shock_damage = 0.2 # 0.1 / 0.15 / 0.20
+    }
+    W70_idea_7 = {
+        yearly_absolutism = 2 # 1.5 / 2
+    }
+}
+
+#Musaskadem 1
+W47_ideas = {
+    start = {
+        idea_cost = -0.1 # -0.05 / -0.075 / -0.1
+		embracement_cost = -0.25 # -0.25 / -0.35 / -0.5
+    }
+    bonus = {
+        governing_capacity_modifier = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    trigger = {
+        tag = W47
+    }
+    free = yes
+    W47_idea_1 = {
+        reverse_relation_with_heathen_religion = 25 # 25
+		religious_unity = 0.1 # 0.1 / 0.15 / 0.2
+    }
+    W47_idea_2 = {
+        trade_steering = 0.2 # 0.15 / 0.20 / 0.25
+    }
+    W47_idea_3 = {
+		monarch_diplomatic_power = 1
+    }
+    W47_idea_4 = {
+        global_trade_power = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    W47_idea_5 = {
+        shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    W47_idea_6 = {	
+        backrow_artillery_damage = 0.2 # 0.10 / 0.125 / 0.15
+    }
+    W47_idea_7 = {
+        global_missionary_strength = 0.02 # 0.01 / 0.02 / 0.03
+    }
+}
+
+#Sad harrara 1
+W52_ideas = {
+    start = {
+        infantry_power = 0.1 # 0.1 / 0.125 / 0.15
+		years_of_nationalism = -5 # -5 / -10 / -15
+    }
+    bonus = {
+        vassal_income = 0.25 # 0.25 / 0.33 / 0.5
+    }
+    trigger = {
+        tag = W52
+    }
+    free = yes
+    W52_idea_1 = {
+        diplomatic_annexation_cost = -0.15 / -0.2 / -0.25
+    }
+    W52_idea_2 = {
+        yearly_corruption = -0.1 # -0.1 / -0.15 / -0.2
+    }
+    W52_idea_3 = {
+		tolerance_heretic = 2
+		manpower_in_accepted_culture_provinces = 0.2 # 0.15 / 0.2 / 0.25
+    }
+    W52_idea_4 = {
+        global_monthly_devastation = -0.25 # -0.25 / -0.35 / -0.5
+    }
+    W52_idea_5 = {
+        leader_land_fire = 1 # 1 / 1 / 2
+    }
+    W52_idea_6 = {	
+        discipline = 0.05 # 0.025 / 0.035 / 0.5
+    }
+    W52_idea_7 = {
+        trade_efficiency = 0.2 # 0.1 / 0.125 / 0.15
+    }
+}
+
+#Saranza 1
+W55_ideas = {
+    start = {
+        warscore_cost_vs_other_religion = -0.25 # -0.15 / -0.2 / -0.25
+		enforce_religion_cost = -0.5 # -0.15 / -0.2 / -0.25
+    }
+    bonus = {
+        leader_land_shock = 1 # 1 / 1 / 2
+    }
+    trigger = {
+        tag = W55
+    }
+    free = yes
+    W55_idea_1 = {
+        monthly_tribal_allegiance = 0.1 # 0.1 / 0.15 / 0.2
+		legitimacy = 1 # 1 / 1.5 / 2
+    }
+    W55_idea_2 = {
+        monthly_reform_progress_modifier = 0.25 # 0.15 / 0.25 / 0.33
+    }
+    W55_idea_3 = {
+		cavalry_cost = -0.25 # -0.15 / -0.2 / -0.25
+    }
+    W55_idea_4 = {
+        establish_order_cost = -0.5 # -0.25 / -0.33 / -0.5
+    }
+    W55_idea_5 = {
+        global_missionary_strength = 0.05 # 0.01 / 0.02 / 0.03
+    }
+    W55_idea_6 = {	
+        governing_capacity_modifier = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    W55_idea_7 = {
+        cavalry_shock = 0.5 # 0.25 / 0.35 / 0.5
+		cav_to_inf_ratio = 0.5
+    }
+}
+
+#Karhusabar 1
+W57_ideas = {
+    start = {
+        warscore_cost_vs_other_religion = -0.25 # -0.15 / -0.2 / -0.25
+		enforce_religion_cost = -0.5 # -0.15 / -0.2 / -0.25
+    }
+    bonus = {
+        movement_speed = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    trigger = {
+        tag = W57
+    }
+    free = yes
+    W57_idea_1 = {
+        monthly_tribal_allegiance = 0.1 # 0.1 / 0.15 / 0.2
+		prestige = 1 # 1 / 1.5 / 2
+    }
+    W57_idea_2 = {
+        monthly_reform_progress_modifier = 0.25 # 0.15 / 0.25 / 0.33
+    }
+    W57_idea_3 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    W57_idea_4 = {
+        establish_order_cost = -0.5 # -0.25 / -0.33 / -0.5
+    }
+    W57_idea_5 = {
+        num_accepted_cultures = 2 # 2 / 3 / 5
+    }
+    W57_idea_6 = {	
+        governing_capacity_modifier = 0.2 # 0.1 / 0.15 / 0.2
+    }
+    W57_idea_7 = {
+        prestige_per_development_from_conversion = 1 # 0.25 / 0.33 / 0.5
+		global_missionary_strength = 0.05
+    }
+}
+
+#Baharses 2
+W71_ideas = {
+    start = {
+        discipline = 0.05 # 0.035 / 0.5
+        diplomatic_reputation = 2 # 1.5 / 2
+    }
+    bonus = {
+        global_trade_power = 0.2 # 0.15 / 0.2
+    }
+    trigger = {
+        tag = W71
+    }
+    free = yes
+    W71_idea_1 = {
+        defensiveness = 0.25 # 0.2 / 0.25
+    }
+    W71_idea_2 = {
+        naval_forcelimit_modifier = 0.25 # 0.2 / 0.25
+    }
+    W71_idea_3 = {
+		fire_damage_received = -0.2 # -0.15 / -0.2
+    }
+    W71_idea_4 = {
+        embargo_efficiency = 0.5 # 0.33 / 0.5
+    }
+    W71_idea_5 = {
+        inflation_reduction = 0.1 # 0.1 / 0.15
+    }
+    W71_idea_6 = {	
+        garrison_size = 0.33 # 0.33 / 0.5
+    }
+    W71_idea_7 = {
+        land_attrition = -0.2 # -0.15 / -0.2
+		reinforce_speed = 0.2 # -0.15 / -0.2
+    }
+}
+
+
+#Serrukur 2
+W72_ideas = {
+    start = {
+        land_forcelimit_modifier = 0.2 # 0.15 / 0.20 / 0.25
+        build_time = -0.2 # -0.15 / -0.20 / -0.25
+    }
+    bonus = {
+        global_prov_trade_power_modifier = 0.2 # 0.2 / 0.25
+    }
+    trigger = {
+        tag = W72
+    }
+    free = yes
+    W72_idea_1 = {
+        global_tax_modifier = 0.1 # 0.1 / 0.15
+		production_efficiency = 0.1 # 0.1 / 0.15
+    }
+    W72_idea_2 = {
+        caravan_power = 0.25 # 0.15 / 0.20 / 0.25
+    }
+    W72_idea_3 = {
+		cavalry_fire = 0.5 # 0.35 / 0.5
+		cav_to_inf_ratio = 0.25
+    }
+    W72_idea_4 = {
+        morale_damage_received = -0.2 # -0.10 / -0.15 / -0.20
+    }
+    W72_idea_5 = {
+        manpower_recovery_speed = 0.2 # 0.15 / 0.2
+    }
+    W72_idea_6 = {	
+        stability_cost_modifier = -0.25 # -0.15 / -0.20 / -0.25
+    }
+    W72_idea_7 = {
+        leader_land_manuever = 2 # 2 / 3
+    }
+}
+
+#Sedunn 2
+W73_ideas = {
+    start = {
+        idea_cost = -0.1 # -0.075 / -0.1
+        embracement_cost = -0.25 # -0.15 / -0.25
+    }
+    bonus = {
+        own_coast_naval_combat_bonus = 1
+    }
+    trigger = {
+        tag = W73
+    }
+    free = yes
+    W73_idea_1 = {
+		merchants = 1 # 1 / 2
+    }
+    W73_idea_2 = {
+        trade_steering = 0.2 # 0.15 / 0.2
+    }
+    W73_idea_3 = {
+		artillery_power = 0.15 # 0.125 / 0.15
+    }
+    W73_idea_4 = {
+        global_trade_power = 0.2 # 0.15 / 0.2
+    }
+    W73_idea_5 = {
+        heavy_ship_power = 0.2 # 0.15 / 0.2
+    }
+    W73_idea_6 = {	
+        backrow_artillery_damage = 0.15 # 0.1 / 0.125 / 0.15
+    }
+    W73_idea_7 = {
+        leader_land_fire = 1 # 1 / 2
+		leader_naval_fire = 1 # 1 / 2
+    }
+}
+
+
+#Barsibar 2
+W74_ideas = {
+    start = {
+        land_forcelimit_modifier = 0.2 # 0.15 / 0.20 / 0.25
+        build_time = -0.2 # -0.15 / -0.20 / -0.25
+    }
+    bonus = {
+        global_supply_limit_modifier = 1 # 0.75 / 1
+    }
+    trigger = {
+		tag = W74
+    }
+    free = yes
+    W74_idea_1 = {
+        global_trade_goods_size_modifier = 0.2 # 0.15 / 0.2
+    }
+    W74_idea_2 = {
+        caravan_power = 0.25 # 0.15 / 0.20 / 0.25
+    }
+    W74_idea_3 = {
+		advisor_pool = 3 # 3 / 5
+    }
+    W74_idea_4 = {
+        development_cost = -0.15 # -0.125 / -0.15
+    }
+    W74_idea_5 = {
+        mercenary_manpower = 0.25 # 0.2 / 0.25
+		mercenary_discipline = 0.1 # 0.075 / 0.1
+    }
+    W74_idea_6 = {	
+        stability_cost_modifier = -0.25 # -0.15 / -0.20 / -0.25
+    }
+    W74_idea_7 = {
+        monthly_splendor = 3 # 3 / 4
+		republican_tradition = 0.25 # 0.35 / 0.5
+		legitimacy = 2
+    }
+}
+
+#Surakel's Chosen W44
+W44_ideas = {
+	start = {
+		naval_forcelimit_modifier = 0.33
+		blockade_efficiency = 0.33
+		capture_ship_chance = 0.33
+		may_perform_slave_raid = yes
+	}
+	
+	bonus = {
+		naval_morale = 0.1
+	}
+	trigger = {
+		tag = W44
+	}
+	free = yes
+	W44_idea_1 = {
+		discipline = 0.05
+		global_heretic_missionary_strength = 0.03
+	}
+	W44_idea_2 = {
+		idea_cost = -0.1
+	}
+	W44_idea_3 = {
+		loot_amount = 1
+		available_province_loot = 2
+	}
+	W44_idea_4 = {
+		manpower_in_true_faith_provinces= 0.25
+	}
+	W44_idea_5 = {
+		merchants = 1
+		trade_efficiency = 0.05
+	}
+	W44_idea_6 = {
+		shock_damage_received = -0.15
+	}
+	W44_idea_7 = {
+		land_morale = 0.1
+	}
+}
+
+
+#Nursuran
+W75_ideas = {
+    start = {
+        tolerance_own = 3 # 3 / 4
+        global_tax_modifier = 0.2 # 0.15 / 0.2
+    }
+    bonus = {
+        envoy_travel_time = -0.33 # -0.33 / -0.5
+    }
+    trigger = {
+        tag = W75
+    }
+    free = yes
+    W75_idea_1 = {
+        build_cost = -0.10 # -0.10 / -0.15
+    }
+    W75_idea_2 = {
+        global_autonomy = -0.1 # -0.075 / -0.1
+    }
+    W75_idea_3 = {
+		infantry_power = 0.1 # 0.1 / 0.15
+		artillery_power = 0.1 # 0.1 / 0.15
+    }
+    W75_idea_4 = {
+        morale_damage_received = -0.2 # -0.10 / -0.15 / -0.20
+    }
+    W75_idea_5 = {
+        autonomy_change_time = -0.5 # -0.5 / -0.75
+		global_unrest = -2 # -1 / -1.5 / -2
+    }
+    W75_idea_6 = {	
+        global_trade_goods_size_modifier = 0.1
+    }
+    W75_idea_7 = {
+        global_own_trade_power = 0.20 # 0.20 / 0.25
+		embargo_efficiency = 1 # 0.75 / 1
+    }
+}
+
+#Masnisam
+W76_ideas = {
+    start = {
+        garrison_size = 0.5
+        enforce_religion_cost = -0.5
+    }
+    bonus = {
+        army_tradition_from_battle = 1 # 0.75 / 1
+    }
+    trigger = {
+        tag = W76
+    }
+    free = yes
+    W76_idea_1 = {
+		land_morale = 0.2
+		global_missionary_strength = 0.01
+    }
+    W76_idea_2 = {
+        caravan_power = 0.1
+		idea_cost = -0.1
+    }
+    W76_idea_3 = {
+		global_allowed_num_of_buildings = 1
+    }
+    W76_idea_4 = {
+        reform_progress_growth = 0.25
+    }
+    W76_idea_5 = {
+        shock_damage = 0.1
+        establish_order_cost = -0.5
+    }
+    W76_idea_6 = {
+        land_maintenance_modifier = -0.05
+    }
+    W76_idea_7 = {
+		trade_efficiency = 0.1
+    }
+}
+
+#Harrites
+W77_ideas = {
+    start = {
+        tolerance_heretic = 2
+		tolerance_heathen = 2
+		tolerance_of_heretics_capacity = 2
+		tolerance_of_heathens_capacity = 2
+    }
+    bonus = {
+        monarch_diplomatic_power = 1
+    }
+    trigger = {
+        tag = W77
+    }
+    free = yes
+    W77_idea_1 = {
+        global_trade_goods_size = 0.2
+		global_trade_goods_size_modifier = 0.05
+    }
+    W77_idea_2 = {
+        technology_cost = -0.05
+    }
+    W77_idea_3 = {
+		global_tax_modifier = 0.2
+    }
+    W77_idea_4 = { #Development of Paradise
+        monthly_splendor = 1
+		#Enables triggered modifier in the city, farmland, and grassland tiles of Harrara and Davharral giving -15% dev cost
+    }
+    W77_idea_5 = {
+        discipline = 0.1
+    }
+    W77_idea_6 = {	
+        vassal_forcelimit_bonus = 0.2
+		vassal_manpower_bonus = 0.2
+		reduced_liberty_desire = 20
+    }
+    W77_idea_7 = {
+        merchants = 1
+		min_autonomy_in_territories = -0.15
+    }
+}
+
+
+#########################################
+############# FROSTHEART ################
+#########################################
+
+
+#Rogardhavn ideas 1
+W78_ideas = {
+	start = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		shock_damage = 0.10 # 0.10 / 0.15 / 0.20
+	}
+	bonus = {
+		monarch_diplomatic_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W78
+	}
+	free = yes		#will be added at load.
+
+	W78_idea_1 = {
+		merc_maintenance_modifier = -0.25 # -0.15 / -0.2 / -0.25
+		mercenary_discipline = 0.05 # 0.05
+	}
+	W78_idea_2 = {
+		reinforce_cost_modifier = -0.10 # -0.10 / -0.15 / -0.2
+	}
+	W78_idea_3 = {
+		trade_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W78_idea_4 = {
+		global_regiment_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W78_idea_5 = {
+		trade_range_modifier = 0.1 # 0.1 / 0.25 / 0.33
+		merchants = 1 # 1
+	}
+	W78_idea_6 = {
+		global_ship_trade_power = 0.25 # 0.15/0.20/0.25
+	}
+	W78_idea_7 = {
+		merc_leader_army_tradition = 1 # 0.50 / 0.75 / 1
+		allow_mercenary_drill = yes
+	}
+}
+
+
+#Reavers host ideas 1
+W79_ideas = {
+	start = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		shock_damage = 0.10 # 0.10 / 0.15 / 0.20
+	}
+	bonus = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W79
+	}
+	free = yes		#will be added at load.
+
+	W79_idea_1 = {
+		morale_damage = 0.2 # 0.15 / 0.2 / 0.25
+	}
+	W79_idea_2 = {
+		reinforce_cost_modifier = -0.10 # -0.10 / -0.15 / -0.2
+	}
+	W79_idea_3 = {
+		available_province_loot = 10 # 1 / 5 / 10
+		loot_amount = 10 # 1 / 5 / 10
+	}
+	W79_idea_4 = {
+		global_regiment_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W79_idea_5 = {
+		movement_speed = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W79_idea_6 = {
+		global_ship_trade_power = 0.25 # 0.15/0.20/0.25
+	}
+	W79_idea_7 = {
+		army_tradition_from_battle = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+#Plattrjik ideas 1
+W80_ideas = {
+	start = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		shock_damage = 0.10 # 0.10 / 0.15 / 0.20
+	}
+	bonus = {
+		monarch_admin_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W80
+	}
+	free = yes		#will be added at load.
+
+	W80_idea_1 = {
+		has_carolean = yes # Ebonsteel
+		amount_of_carolean = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W80_idea_2 = {
+		reinforce_cost_modifier = -0.10 # -0.10 / -0.15 / -0.2
+	}
+	W80_idea_3 = {
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W80_idea_4 = {
+		global_regiment_cost = -0.1 # -0.05 / -0.075 / -0.10
+	}
+	W80_idea_5 = {
+		global_prosperity_growth = 0.25 # 0.25 / 0.35 / 0.5
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+	}
+	W80_idea_6 = {
+		global_ship_trade_power = 0.25 # 0.15/0.20/0.25
+	}
+	W80_idea_7 = {
+		development_cost_in_primary_culture = -0.15 # -0.1 / -0.15 / -0.2
+	}
+}
+
+#Esadmaldor ideas 1
+W81_ideas = {
+	start = {
+		global_tax_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		land_attrition = -0.15 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		movement_speed = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W81
+	}
+	free = yes		#will be added at load.
+
+	W81_idea_1 = {
+		cavalry_shock = 0.5 # 0.25 / 0.35 / 0.5
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+	W81_idea_2 = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		may_recruit_female_generals = yes
+	}
+	W81_idea_3 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	W81_idea_4 = {
+		same_culture_advisor_cost = -0.1 # -0.05 / -0.075 / -0.1
+		same_religion_advisor_cost = -0.1 # -0.05 / -0.075 / -0.1
+		female_advisor_chance = 0.5	
+	}
+	W81_idea_5 = {
+		cavalry_power = 0.1 # 0.1 / 0.15 / 0.2
+		cavalry_flanking = 2 # 2 / 3 / 4
+	}
+	W81_idea_6 = {
+		spy_offence = 0.25 # 0.25 / 0.33 / 0.5
+		diplomats = 1 # 1 / 1 / 2
+	}
+	W81_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Norinibar ideas 1
+W82_ideas = {
+	start = {
+		global_tax_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		land_attrition = -0.15 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		siege_ability = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W82
+	}
+	free = yes		#will be added at load.
+
+	W82_idea_1 = {
+		infantry_fire = 0.15 # 0.15 / 0.2 / 0.25
+		infantry_power = 0.05 # 0.05 / 0.01 / 0.15
+	}
+	W82_idea_2 = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		may_recruit_female_generals = yes
+	}
+	W82_idea_3 = {
+		technology_cost = -0.05 # -0.05 / -0.075 / -0.1
+		innovativeness_gain = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W82_idea_4 = {
+		same_culture_advisor_cost = -0.05 # -0.05 / -0.075 / -0.1
+		same_religion_advisor_cost = -0.05 # -0.05 / -0.075 / -0.1
+		female_advisor_chance = 0.5	
+	}
+	W82_idea_5 = {
+		leader_land_fire = 1 # 1 / 1 / 2
+	}
+	W82_idea_6 = {
+		spy_offence = 0.25 # 0.25 / 0.33 / 0.5
+		diplomats = 1 # 1 / 1 / 2
+	}
+	W82_idea_7 = {
+		fire_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Icewindal ideas 1
+W83_ideas = {
+	start = {
+		global_tax_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		land_attrition = -0.15 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		development_cost_in_primary_culture = -0.15 # -0.1 / -0.15 / -0.2
+	}
+
+	trigger = {
+		tag = W83
+	}
+	free = yes		#will be added at load.
+
+	W83_idea_1 = {
+		fire_damage_received = -0.1 # -0.1 / -0.125 / -0.15
+		shock_damage_received = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	W83_idea_2 = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		may_recruit_female_generals = yes
+	}
+	W83_idea_3 = {
+		hostile_attrition = 1 # 1 / 1.5 / 2
+		max_hostile_attrition = 1 # 1 / 1.5 / 2
+	}
+	W83_idea_4 = {
+		same_culture_advisor_cost = -0.1 # -0.05 / -0.075 / -0.1
+		same_religion_advisor_cost = -0.1 # -0.05 / -0.075 / -0.1
+		female_advisor_chance = 0.5	
+	}
+	W83_idea_5 = {
+		defensiveness = 0.25 # 0.15 / 0.2 / 0.25
+		garrison_damage = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W83_idea_6 = {
+		spy_offence = 0.25 # 0.25 / 0.33 / 0.5
+		diplomats = 1 # 1 / 1 / 2
+	}
+	W83_idea_7 = {
+		global_prosperity_growth = 0.25 # 0.25 / 0.35 / 0.5
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+	}
+}
+
+#Salla Moista ideas 1
+W84_ideas = {
+	start = {
+		hostile_attrition = 1 # 1 / 1.5 / 2
+		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+	}
+
+	trigger = {
+		tag = W84
+	}
+	free = yes		#will be added at load.
+
+	W84_idea_1 = {
+		leader_land_manuever = 1 # 1 / 1 / 2
+		max_general_maneuver = 1 # 0 / 1 / 2
+	}
+	W84_idea_2 = {
+		artillery_shock = 0.5 # 0.25 / 0.35 / 0.5
+	}
+	W84_idea_3 = {
+		mil_advisor_cost = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W84_idea_4 = {
+		global_spy_defence = 0.15 # 0.15 / 0.25 / 0.33
+	}
+	W84_idea_5 = {
+		trade_efficiency = 0.05 # 0.05 / 0.075 / 0.1
+		monarch_diplomatic_power = 1
+	}
+	W84_idea_6 = {
+		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W84_idea_7 = {
+		infantry_shock = 0.5 # 0.25 / 0.35 / 0.5
+	}
+}
+
+#Salla Vytak ideas 1
+W85_ideas = {
+	start = {
+		hostile_attrition = 1 # 1 / 1.5 / 2
+		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+	}
+
+	trigger = {
+		tag = W85
+	}
+	free = yes		#will be added at load.
+
+	W85_idea_1 = {
+		leader_land_manuever = 1 # 1 / 1 / 2
+		max_general_maneuver = 1 # 0 / 1 / 2
+	}
+	W85_idea_2 = {
+		artillery_shock = 0.5 # 0.25 / 0.35 / 0.5
+	}
+	W85_idea_3 = {
+		mil_advisor_cost = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W85_idea_4 = {
+		global_spy_defence = 0.15 # 0.15 / 0.25 / 0.33
+	}
+	W85_idea_5 = {
+		trade_efficiency = 0.05 # 0.05 / 0.075 / 0.1
+		monarch_diplomatic_power = 1
+	}
+	W85_idea_6 = {
+		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W85_idea_7 = {
+		cavalry_shock = 0.5 # 0.25 / 0.35 / 0.5
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+}
+
+#Sabertoof ideas 1
+W86_ideas = {
+	start = {
+		morale_damage = 0.1 # 0.1 / 0.15 / 0.2
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	bonus = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W86
+	}
+	free = yes		#will be added at load.
+
+	W86_idea_1 = {
+		leader_land_shock = 1 # 1 / 1 / 2
+	}
+	W86_idea_2 = {
+		monthly_reform_progress_modifier = 0.25 # 0.15 / 0.25 / 0.33
+	}
+	W86_idea_3 = {
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W86_idea_4 = {
+		global_manpower_modifier = 0.20 # 0.1 / 0.15 / 0.2
+	}
+	W86_idea_5 = {
+		drill_gain_modifier = 1 # 1 / 1.5 / 2
+		drill_decay_modifier = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W86_idea_6 = {
+		harsh_treatment_cost = -0.2 # -0.1 / -0.15 / -0.2
+		autonomy_change_time = -0.2 # -0.1 / -0.15 / -0.2
+	}
+	W86_idea_7 = {
+		prestige_decay = -0.01 # -0.01 / -0.015 / -0.02
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+
+#Deadgaze ideas 1
+W87_ideas = {
+	start = {
+		morale_damage = 0.1 # 0.1 / 0.15 / 0.2
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	bonus = {
+		monarch_diplomatic_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = W87
+	}
+	free = yes		#will be added at load.
+
+	W87_idea_1 = {
+		diplomatic_reputation = 2 # 1 / 1.5 / 2
+	}
+	W87_idea_2 = {
+		monthly_reform_progress_modifier = 0.25 # 0.15 / 0.25 / 0.33
+	}
+	W87_idea_3 = {
+		accept_vassalization_reasons = 50 # 25 / 35 / 50
+		power_projection_from_insults = 1 # 0.5 / 0.75 / 1
+	}
+	W87_idea_4 = {
+		global_manpower_modifier = 0.20 # 0.1 / 0.15 / 0.2
+	}
+	W87_idea_5 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W87_idea_6 = {
+		harsh_treatment_cost = -0.20 # -0.1 / -0.15 / -0.2
+		autonomy_change_time = -0.20 # -0.1 / -0.15 / -0.2
+	}
+	W87_idea_7 = {
+		allow_free_estate_privilege_revocation = yes # yes
+		max_absolutism = 20	# 10 / 15 / 20
+	}
+}
+
+#Gravelmuncher ideas 1
+W88_ideas = {
+	start = {
+		regiment_manpower_usage = -0.1 # -0.05 / -0.075 / -0.1
+		innovativeness_gain = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	bonus = {
+		fire_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W88
+	}
+	free = yes		#will be added at load.
+
+	W88_idea_1 = {
+		build_time = -0.33 # -0.20 / -0.25 / -0.33
+	}
+	W88_idea_2 = {
+		infantry_cost = -0.2 # -0.1 / -0.15 / -0.2
+		special_unit_forcelimit = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W88_idea_3 = {
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.1
+		possible_mil_policy = 1 # 1
+	}
+	W88_idea_4 = {
+		war_taxes_cost_modifier = -0.5 # -0.5 / -0.75 / -1
+		interest = -0.25 # -0.15 / -0.2 / -0.25
+		inflation_reduction = 0.05 # 0.025 / 0.033 / 0.05
+	}
+	W88_idea_5 = {
+		reform_progress_growth = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W88_idea_6 = {
+		garrison_size = 0.25 # 0.25 / 0.33 / 0.5
+		may_refill_garrison = yes
+	}
+	W88_idea_7 = {
+		artificers_loyalty_modifier = 0.1 # 0.1
+		republican_tradition = 0.25 # 0.25 / 0.35 / 0.5
+	}
+}
+
+
+#Sulphursniffer ideas 1
+W89_ideas = {
+	start = {
+		regiment_manpower_usage = -0.1 # -0.05 / -0.075 / -0.1
+		innovativeness_gain = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	bonus = {
+		fire_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W89
+	}
+	free = yes		#will be added at load.
+
+	W89_idea_1 = {
+		infantry_fire = 0.25 # 0.15 / 0.20 / 0.25
+		artillery_fire = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W89_idea_2 = {
+		infantry_cost = -0.2 # -0.1 / -0.15 / -0.2
+		special_unit_forcelimit = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W89_idea_3 = {
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.1
+		possible_mil_policy = 1 # 1
+	}
+	W89_idea_4 = {
+		war_taxes_cost_modifier = -0.5 # -0.5 / -0.75 / -1
+		interest = -0.25 # -0.15 / -0.2 / -0.25
+		inflation_reduction = 0.05 # 0.025 / 0.033 / 0.05
+	}
+	W89_idea_5 = {
+		reform_progress_growth = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W89_idea_6 = {
+		garrison_size = 0.25 # 0.25 / 0.33 / 0.5
+		may_refill_garrison = yes
+	}
+	W89_idea_7 = {
+		artificers_loyalty_modifier = 0.1 # 0.1
+		republican_tradition = 0.25 # 0.25 / 0.35 / 0.5
+	}
+}
+
+#Stucktongue ideas 1
+W90_ideas = {
+	start = {
+		regiment_manpower_usage = -0.1 # -0.05 / -0.075 / -0.1
+		innovativeness_gain = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	bonus = {
+		fire_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W90
+	}
+	free = yes		#will be added at load.
+
+	W90_idea_1 = {
+		military_tactics = 0.25 # 0.20 / 0.25 / 0.33
+	}
+	W90_idea_2 = {
+		infantry_cost = -0.1 # -0.1 / -0.15 / -0.2
+		special_unit_forcelimit = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W90_idea_3 = {
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.1
+		possible_mil_policy = 1 # 1
+	}
+	W90_idea_4 = {
+		war_taxes_cost_modifier = -0.5 # -0.5 / -0.75 / -1
+		interest = -0.25 # -0.15 / -0.2 / -0.25
+		inflation_reduction = 0.05 # 0.025 / 0.033 / 0.05
+	}
+	W90_idea_5 = {
+		reform_progress_growth = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W90_idea_6 = {
+		garrison_size = 0.25 # 0.25 / 0.33 / 0.5
+		may_refill_garrison = yes
+	}
+	W90_idea_7 = {
+		artificers_loyalty_modifier = 0.1 # 0.1
+		republican_tradition = 0.25 # 0.25 / 0.35 / 0.5
+	}
+}
+
+
+#Whitescale ideas 1
+W91_ideas = {
+	start = {
+		fire_damage = 0.1 # 0.1 / 0.15 / 0.2
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		special_unit_forcelimit = 0.25 # 0.25 / 0.33 / 0.5
+	}
+
+	trigger = {
+		tag = W91
+	}
+	free = yes		#will be added at load.
+
+	W91_idea_1 = {
+		fire_damage_received = -0.2 # -0.1 / -0.15 / -0.2
+	}
+	W91_idea_2 = {
+		mil_tech_cost_modifier = -0.2 # -0.1
+		institution_spread_from_true_faith = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	W91_idea_3 = {
+		yearly_innovativeness = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W91_idea_4 = {
+		same_religion_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+	}
+	W91_idea_5 = {
+		inflation_reduction = 0.1 # 0.05 / 0.1 / 0.15
+	}
+	W91_idea_6 = {
+		leader_land_fire = 1 # 1 / 1 / 2
+	}
+	W91_idea_7 = {
+		garrison_damage = 0.25 # 0.15 / 0.2 / 0.25
+		garrison_size = 0.25 # 0.15 / 0.2 / 0.25
+	}
+}
+
+#Greyscale ideas 1
+W92_ideas = {
+	start = {
+		fire_damage = 0.1 # 0.1 / 0.15 / 0.2
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		special_unit_forcelimit = 0.25 # 0.25 / 0.33 / 0.5
+	}
+
+	trigger = {
+		tag = W92
+	}
+	free = yes		#will be added at load.
+
+	W92_idea_1 = {
+		fire_damage_received = -0.1 # -0.05 / -0.075 / -0.1
+		shock_damage_received = -0.1 # -0.05 / -0.075 / -0.1
+	}
+	W92_idea_2 = {
+		mil_tech_cost_modifier = -0.2 # -0.1
+		institution_spread_from_true_faith = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	W92_idea_3 = {
+		yearly_innovativeness = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W92_idea_4 = {
+		same_religion_advisor_cost = -0.2 # -0.10 / -0.15 / -0.20
+	}
+	W92_idea_5 = {
+		inflation_reduction = 0.1 # 0.05 / 0.1 / 0.15
+	}
+	W92_idea_6 = {
+		leader_land_fire = 1 # 1 / 1 / 2
+	}
+	W92_idea_7 = {
+		garrison_damage = 0.25 # 0.15 / 0.2 / 0.25
+		garrison_size = 0.25 # 0.15 / 0.2 / 0.25
+	}
+}
+
+#Ebonscale ideas 1
+W93_ideas = {
+	start = {
+		fire_damage = 0.1 # 0.1 / 0.15 / 0.2
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		special_unit_forcelimit = 0.25 # 0.25 / 0.33 / 0.5
+	}
+
+	trigger = {
+		tag = W93
+	}
+	free = yes		#will be added at load.
+
+	W93_idea_1 = {
+		shock_damage_received = -0.2 # -0.1 / -0.15 / -0.2
+	}
+	W93_idea_2 = {
+		mil_tech_cost_modifier = -0.2 # -0.1
+		institution_spread_from_true_faith = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	W93_idea_3 = {
+		yearly_innovativeness = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	W93_idea_4 = {
+		same_religion_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+	}
+	W93_idea_5 = {
+		inflation_reduction = 0.1 # 0.05 / 0.1 / 0.15
+	}
+	W93_idea_6 = {
+		leader_land_fire = 1 # 1 / 1 / 2
+	}
+	W93_idea_7 = {
+		garrison_damage = 0.25 # 0.15 / 0.2 / 0.25
+		garrison_size = 0.25 # 0.15 / 0.2 / 0.25
+	}
+}
+
+#Treesneaker ideas 1
+W94_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.2 # 0.15 / 0.2 / 0.25
+		years_of_nationalism = -5 # -5 / -10 / -15
+	}
+	bonus = {
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W94
+	}
+	free = yes		#will be added at load.
+
+	W94_idea_1 = {
+		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W94_idea_2 = {
+		reinforce_speed = 0.25 # 0.25 / 0.33 / 0.5
+	reinforce_cost_modifier = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W94_idea_3 = {
+		hostile_attrition = 1 # 1 / 1.5 / 2
+		max_hostile_attrition = 1 # 1 / 1.5 / 2
+	}
+	W94_idea_4 = {
+		caravan_power = 0.15 # 0.15 / 0.2 / 0.25
+	}
+	W94_idea_5 = {
+		production_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W94_idea_6 = {
+		reserves_organisation = 0.15 # 0.15 / 0.2 / 0.25
+	}
+	W94_idea_7 = {
+		diplomats = 1 # 1 / 1 / 2
+		spy_offence = 0.25 # 0.25 / 0.33 / 0.5
+	}
+}
+
+#Ikksterak ideas 1
+W95_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.2 # 0.15 / 0.2 / 0.25
+		years_of_nationalism = -5 # -5 / -10 / -15
+	}
+	bonus = {
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W95
+	}
+	free = yes		#will be added at load.
+
+	W95_idea_1 = {
+		shock_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W95_idea_2 = {
+		reinforce_speed = 0.25 # 0.25 / 0.33 / 0.5
+		reinforce_cost_modifier = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W95_idea_3 = {
+		hostile_attrition = 2 # 1 / 1.5 / 2
+		max_hostile_attrition = 2 # 1 / 1.5 / 2
+	}
+	W95_idea_4 = {
+		caravan_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W95_idea_5 = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W95_idea_6 = {
+		reserves_organisation = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W95_idea_7 = {
+		diplomats = 1 # 1 / 1 / 2
+		spy_offence = 0.5 # 0.25 / 0.33 / 0.5
+	}
+}
+
+#Tungasskins ideas 1
+W96_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.2 # 0.15 / 0.2 / 0.25
+		years_of_nationalism = -5 # -5 / -10 / -15
+	}
+	bonus = {
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W96
+	}
+	free = yes		#will be added at load.
+
+	W96_idea_1 = {
+		land_morale = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W96_idea_2 = {
+		reinforce_speed = 0.25 # 0.25 / 0.33 / 0.5
+		reinforce_cost_modifier = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W96_idea_3 = {
+		hostile_attrition = 2 # 1 / 1.5 / 2
+		max_hostile_attrition = 2 # 1 / 1.5 / 2
+	}
+	W96_idea_4 = {
+		caravan_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W96_idea_5 = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W96_idea_6 = {
+		reserves_organisation = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W96_idea_7 = {
+		diplomats = 1 # 1 / 1 / 2
+		spy_offence = 0.5 # 0.25 / 0.33 / 0.5
+	}
+}
+
+#Sapdrinker ideas 1
+W97_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.2 # 0.15 / 0.2 / 0.25
+		years_of_nationalism = -5 # -5 / -10 / -15
+	}
+	bonus = {
+		global_manpower_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W97
+	}
+	free = yes		#will be added at load.
+
+	W97_idea_1 = {
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	W97_idea_2 = {
+		reinforce_speed = 0.25 # 0.25 / 0.33 / 0.5
+		reinforce_cost_modifier = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	W97_idea_3 = {
+		hostile_attrition = 2 # 1 / 1.5 / 2
+		max_hostile_attrition = 2 # 1 / 1.5 / 2
+	}
+	W97_idea_4 = {
+		caravan_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W97_idea_5 = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W97_idea_6 = {
+		reserves_organisation = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W97_idea_7 = {
+		diplomats = 1 # 1 / 1 / 2
+		spy_offence = 0.5 # 0.25 / 0.33 / 0.5
+	}
+}
+
+#Frostheart ideas 1
+W99_ideas = {
+	start = {
+		shock_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+		siege_ability = 0.10 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		prestige_decay = -0.01 # -0.01 / -0.015 / -0.02
+	}
+
+	trigger = {
+		tag = W99
+	}
+	free = yes		#will be added at load.
+
+	W99_idea_1 = {
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	W99_idea_2 = {
+		global_unrest =  -2 # -1 / -1.5 / -2
+		harsh_treatment_cost = -0.5 # -0.25 / -0.5 / -0.75
+	}
+	W99_idea_3 = {
+		mages_loyalty_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		mages_influence_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W99_idea_4 = {
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+		build_time = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	W99_idea_5 = {
+		all_power_cost = -0.05 # -0.025 / -0.035 / -0.05
+	}
+	W99_idea_6 = {
+		yearly_absolutism = 1 # 1 / 1.5 / 2
+		max_absolutism = 10 # 10 / 15 / 20
+	}
+	W99_idea_7 = {
+		free_policy = 1 # 1
+		possible_policy = 1 # 1 / 2 / 3
+	}
+}
+
+#Sinekmi ideas 1
+X01_ideas = {
+	start = {
+		trade_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X01
+	}
+	free = yes		#will be added at load.
+
+	X01_idea_1 = {
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	X01_idea_2 = {
+		land_morale = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X01_idea_3 = {
+		land_attrition = -0.1 # -0.1 / -0.15 / -0.2
+		global_supply_limit_modifier = 0.5 # 0.5 / 0.75 / 1
+	}
+	X01_idea_4 = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X01_idea_5 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X01_idea_6 = {
+		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X01_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Sunoekmi ideas 1
+X02_ideas = {
+	start = {
+		trade_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X02
+	}
+	free = yes		#will be added at load.
+
+	X02_idea_1 = {
+		cavalry_shock = 0.5 # 0.5 / 0.75 / 1
+	}
+	X02_idea_2 = {
+		land_morale = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X02_idea_3 = {
+		land_attrition = -0.1 # -0.1 / -0.15 / -0.2
+		global_supply_limit_modifier = 0.5 # 0.5 / 0.75 / 1
+	}
+	X02_idea_4 = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X02_idea_5 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X02_idea_6 = {
+		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X02_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Vosaamuo ideas 1
+X03_ideas = {
+	start = {
+		trade_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X03
+	}
+	free = yes		#will be added at load.
+
+	X03_idea_1 = {
+		global_allowed_num_of_buildings = 1 # 1
+		build_time = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	X03_idea_2 = {
+		land_morale = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X03_idea_3 = {
+		land_attrition = -0.1 # -0.1 / -0.15 / -0.2
+		global_supply_limit_modifier = 0.5 # 0.5 / 0.75 / 1
+	}
+	X03_idea_4 = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X03_idea_5 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X03_idea_6 = {
+		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X03_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+
+#Insekimi ideas 1
+X04_ideas = {
+	start = {
+		trade_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X04
+	}
+	free = yes		#will be added at load.
+
+	X04_idea_1 = {
+		merc_independent_from_trade_range = yes
+		mercenary_discipline = 0.1 # 0.5 / 0.75 / 0.1
+	}
+	X04_idea_2 = {
+		land_morale = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X04_idea_3 = {
+		land_attrition = -0.1 # -0.1 / -0.15 / -0.2
+		global_supply_limit_modifier = 0.5 # 0.5 / 0.75 / 1
+	}
+	X04_idea_4 = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X04_idea_5 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X04_idea_6 = {
+		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X04_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Karjakaup ideas 1
+X05_ideas = {
+	start = {
+		trade_efficiency = 0.1 # 0.1 / 0.15 / 0.2
+		global_manpower_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X05
+	}
+	free = yes		#will be added at load.
+
+	X05_idea_1 = {
+		cb_on_religious_enemies = yes # yes
+		warscore_cost_vs_other_religion = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	X05_idea_2 = {
+		land_morale = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X05_idea_3 = {
+		land_attrition = -0.1 # -0.1 / -0.15 / -0.2
+		global_supply_limit_modifier = 0.5 # 0.5 / 0.75 / 1
+	}
+	X05_idea_4 = {
+		num_accepted_cultures = 1 # 1 / 2 / 3
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X05_idea_5 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X05_idea_6 = {
+		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X05_idea_7 = {
+		shock_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Serkalses ideas 1
+X06_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.2 # 0.15 / 0.2 / 0.25
+		build_time = -0.2 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		monarch_admin_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = X06
+	}
+	free = yes		#will be added at load.
+
+	X06_idea_1 = {
+		global_trade_power = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X06_idea_2 = {
+		caravan_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X06_idea_3 = {
+		global_prosperity_growth = 0.25 # 0.25 / 0.35 / 0.5
+		build_cost = -0.1
+	}
+	X06_idea_4 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X06_idea_5 = {
+		land_morale = 0.1 # 0.1 / 0.125 / 0.15
+		morale_damage_received = -0.1 # -0.05 / -0.125 / -0.15
+	}
+	X06_idea_6 = {
+		stability_cost_modifier = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	X06_idea_7 = {
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+#Azka nur ideas 1
+X07_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.15 # 0.15 / 0.2 / 0.25
+		build_time = -0.15 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = X07
+	}
+	free = yes		#will be added at load.
+
+	X07_idea_1 = {
+		defensiveness = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X07_idea_2 = {
+		caravan_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X07_idea_3 = {
+		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	X07_idea_4 = {
+		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	X07_idea_5 = {
+		discipline = 0.05 # 0.025 / 0.035 / 0.05
+	}
+	X07_idea_6 = {
+		stability_cost_modifier = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	X07_idea_7 = {
+		global_tax_modifier = 0.20 # 0.2 / 0.25 / 0.33
+	}
+}
+
+#Solidsnek ideas 1
+X08_ideas = {
+	start = {
+		army_tradition = 1 # 0.5 / 0.75 / 1
+		stability_cost_modifier = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X08
+	}
+	free = yes		#will be added at load.
+
+	X08_idea_1 = {
+		defensiveness = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X08_idea_2 = {
+		fire_damage = 0.1 # 0.05 / 0.075 / 0.1
+		shock_damage = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X08_idea_3 = {
+		global_unrest = -2
+		global_spy_defence = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X08_idea_4 = {
+		legitimacy = 1 # 1 / 1.5 / 2
+		vassal_forcelimit_bonus = 0.5 # 0.5 / 0.75 / 1
+	}
+	X08_idea_5 = {
+		morale_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	X08_idea_6 = {
+		artillery_levels_available_vs_fort =  1 # 1 / 2 / 3
+		artillery_level_modifier = 1 # 1 / 2 / 3
+	}
+	X08_idea_7 = {
+		hostile_attrition = 2 # 1 / 1.5 / 2
+		max_hostile_attrition = 2 # 1 / 1.5 / 2
+	}
+}
+
+#Sumetsilmok ideas 1
+X09_ideas = {
+	start = {
+		army_tradition = 1 # 0.5 / 0.75 / 1
+		stability_cost_modifier = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	bonus = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X09
+	}
+	free = yes		#will be added at load.
+
+	X09_idea_1 = {
+		siege_ability = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X09_idea_2 = {
+		fire_damage = 0.1 # 0.05 / 0.075 / 0.1
+		shock_damage = 0.1 # 0.05 / 0.075 / 0.1
+	}
+	X09_idea_3 = {
+		spy_action_cost_modifier = -0.25 # -0.1 / -0.15 / -0.2
+		spy_offence = 0.25 # 0.25 / 0.33 / 0.5
+	}
+	X09_idea_4 = {
+		legitimacy = 1 # 1 / 1.5 / 2
+		vassal_forcelimit_bonus = 0.5 # 0.5 / 0.75 / 1
+	}
+	X09_idea_5 = {
+		morale_damage = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X09_idea_6 = {
+		artillery_levels_available_vs_fort =  1 # 1 / 2 / 3
+		artillery_level_modifier = 1 # 1 / 2 / 3
+	}
+	X09_idea_7 = {
+		land_attrition = -0.25 # -0.15 / -0.2 / -0.25
+	}
+}
+
+#Salla Ilyeth ideas 1
+X10_ideas = {
+	start = {
+		hostile_attrition = 1 # 1 / 1.5 / 2
+		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+	}
+
+	trigger = {
+		tag = X10
+	}
+	free = yes		#will be added at load.
+
+	X10_idea_1 = {
+		leader_land_manuever = 1 # 1 / 1 / 2
+		max_general_maneuver = 1 # 0 / 1 / 2
+	}
+	X10_idea_2 = {
+		artillery_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	X10_idea_3 = {
+		mil_advisor_cost = -0.25 # -0.25 / -0.33 / -0.5
+	}
+	X10_idea_4 = {
+		global_spy_defence = 0.15 # 0.15 / 0.25 / 0.33
+	}
+	X10_idea_5 = {
+		trade_efficiency = 0.1 # 0.05 / 0.075 / 0.1
+		monarch_diplomatic_power = 1
+	}
+	X10_idea_6 = {
+		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	X10_idea_7 = {
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+		build_time = -0.25 # -0.15 / -0.2 / -0.25
+	}
+}
+
+
+#Bloodied legion ideas 1
+X11_ideas = {
+	start = {
+		diplomatic_reputation = 1 # 1 / 1.5 / 2
+		army_tradition_decay = -0.01 # -0.01 / -0.015 / -0.02
+	}
+	bonus = {
+		cb_on_religious_enemies = yes # yes
+	}
+
+	trigger = {
+		tag = X11
+	}
+	free = yes		#will be added at load.
+
+	X11_idea_1 = {
+		cavalry_power = 0.2 # 0.1 / 0.15 / 0.2
+		cav_to_inf_ratio = 0.25
+	}
+	X11_idea_2 = {
+		warscore_cost_vs_other_religion = -0.25 # -0.15 / -0.2 / -0.25
+		global_missionary_strength = 0.02 # 0.01 / 0.015 / 0.02
+	}
+	X11_idea_3 = {
+		institution_spread_from_true_faith = 0.5 # 0.25 / 0.35 / 0.5
+		mil_tech_cost_modifier = -0.1 # -0.1
+	}
+	X11_idea_4 = {
+		same_culture_advisor_cost = -0.1 # -0.1 / -0.15 / -0.2
+		advisor_pool = 1 # 1 / 2 / 3
+	}
+	X11_idea_5 = {
+		tolerance_own = 3 # 1 / 2 / 3
+		clergy_loyalty_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X11_idea_6 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X11_idea_7 = {
+		morale_damage = 0.1 # 0.1 / 0.15 / 0.2
+		manpower_in_true_faith_provinces = 0.25 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Swiftfinger ideas 1
+X12_ideas = {
+	start = {
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.1
+		manpower_recovery_speed = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		trade_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X12
+	}
+	free = yes		#will be added at load.
+
+	X12_idea_1 = {
+		leader_land_manuever = 1 # 1 / 2 / 2
+		max_general_maneuver = 1 # 1 / 1 / 2
+	}
+	X12_idea_2 = {
+		available_province_loot = 10 # 1 / 5 / 10
+		loot_amount = 10 # 1 / 5 / 10
+	}
+	X12_idea_3 = {
+		diplomats = 1 # 1 / 1 / 2
+		envoy_travel_time = -0.25 # -0.25 / -0.35 / -0.5
+	}
+	X12_idea_4 = {
+		reinforce_speed = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X12_idea_5 = {
+		movement_speed = 0.2 # 0.2 / 0.25 / 0.33
+	}
+	X12_idea_6 = {
+		artificers_loyalty_modifier = 0.1 # 0.05 / 0.075 / 0.1
+		special_unit_forcelimit = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X12_idea_7 = {
+		infantry_power = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_shock = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_fire = 0.1 # 0.05 / 0.075 / 0.1
+		infantry_cost = -0.1 # -0.05 / -0.075 / -0.1
+	}
+}
+
+
+#Dethrida ideas 1
+X13_ideas = {
+	start = {
+		technology_cost = -0.1 # -0.05 / -0.075 / -0.1
+		manpower_recovery_speed = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		fire_damage = 0.2
+	}
+
+	trigger = {
+		tag = X13
+	}
+	free = yes		#will be added at load.
+
+	X13_idea_1 = {
+		cavalry_cost = -0.25 # -0.25 / -0.33 / -0.5
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+	X13_idea_2 = {
+		available_province_loot = 10 # 1 / 5 / 10
+		loot_amount = 10 # 1 / 5 / 10
+	}
+	X13_idea_3 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X13_idea_4 = {
+		reinforce_speed = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X13_idea_5 = {
+		autonomy_change_time = -0.5 # -0.25 / -0.5 / -0.75
+		global_unrest = -2 # -1 / -1.5 / -2
+	}
+	X13_idea_6 = {
+		artificers_loyalty_modifier = 0.1 # 0.05 / 0.075 / 0.1
+		special_unit_forcelimit = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X13_idea_7 = {
+		cavalry_fire = 0.5 # 0.25 / 0.35 / 0.5
+		cavalry_flanking = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+#Flatstompa ideas 1
+X14_ideas = {
+	start = {
+		morale_damage_received = -0.2 # -0.1 / -0.15 / -0.2
+		army_tradition_from_battle = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+
+	trigger = {
+		tag = X14
+	}
+	free = yes		#will be added at load.
+
+	X14_idea_1 = {
+		cavalry_shock = 0.25 # 0.25 / 0.35 / 0.5
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+	X14_idea_2 = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X14_idea_3 = {
+		core_decay_on_your_own = -0.5 # -0.25 / -0.35 / -0.5
+		harsh_treatment_cost = -0.5 # -0.25 / -0.35 / -0.5
+	}
+	X14_idea_4 = {
+		prestige = 1 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	X14_idea_5 = {
+		placed_merchant_power = 20 # 5 / 10 / 15
+		embargo_efficiency = 1 # 0.25 / 0.35 / 0.5
+	}
+	X14_idea_6 = {
+		enable_forced_march = yes
+		leader_land_manuever = 1 # 1 / 1 / 2
+	}
+	X14_idea_7 = {
+		warscore_from_battles_modifier = 0.5 # 0.25 / 0.35 / 0.5
+	}
+}
+
+
+#Headthumpa ideas 1
+X15_ideas = {
+	start = {
+		morale_damage_received = -0.2 # -0.1 / -0.15 / -0.2
+		army_tradition_from_battle = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		governing_capacity_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X15
+	}
+	free = yes		#will be added at load.
+
+	X15_idea_1 = {
+		infantry_shock = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	X15_idea_2 = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X15_idea_3 = {
+		ae_impact = -0.2 # -0.1 / -0.15 / -0.2
+		unjustified_demands = -0.5 # -0.5 / -0.75 / -1
+	}
+	X15_idea_4 = {
+		prestige = 1 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	X15_idea_5 = {
+		global_prov_trade_power_modifier = 0.25 # 0.15 / 0.2 / 0.25
+		mercantilism_cost = -0.25 # -0.15 / -0.2 / -0.25
+	}
+	X15_idea_6 = {
+		enable_forced_march = yes
+		leader_land_manuever = 1 # 1 / 1 / 2
+	}
+	X15_idea_7 = {
+		free_mil_policy = 1 # 1
+		mil_tech_cost_modifier = -0.1 # -0.05 / -0.075 / -0.1
+	}
+}
+
+#Wyvernborn ideas 1
+X16_ideas = {
+	start = {
+		discipline = 0.05 # 0.025 / 0.035 / 0.05
+		administrative_efficiency = 0.05 # 0.05 / 0.075 / 0.1
+	}
+	bonus = {
+		all_power_cost = -0.05 # -0.025 / -0.035 / -0.05
+	}
+
+	trigger = {
+		tag = X16
+	}
+	free = yes		#will be added at load.
+
+	X16_idea_1 = {
+		cavalry_power = 0.2 # 0.1 / 0.15 / 0.2
+		cav_to_inf_ratio = 0.25 # 0.25
+	}
+	X16_idea_2 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X16_idea_3 = {
+		global_autonomy = -0.05 # -0.05
+		autonomy_change_time = -0.5 # -0.25 / -0.5 / -0.75
+	}
+	X16_idea_4 = {
+		leader_cost = -0.1 # -0.1 / -0.15 / -0.2
+		free_leader_pool = 1 # 1 / 2 / 3
+	}
+	X16_idea_5 = {
+		diplomats = 1 # 1 / 1 / 2
+		envoy_travel_time = -0.25 # -0.25 / -0.35 / -0.5
+	}
+	X16_idea_6 = {
+		yearly_army_professionalism = 0.01 # 0.01 / 0.015 / 0.02
+	}
+	X16_idea_7 = {
+		movement_speed = 0.2 # 0.1 / 0.15 / 0.2
+		cavalry_flanking = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+#Fiallanen ideas 1
+X17_ideas = {
+	start = {
+		leader_land_manuever = 1 # 1 / 1 / 2
+		reverse_relation_with_heathen_religion = 50 # 25 / 50 / 75
+	}
+	bonus = {
+		reinforce_speed = 0.25 # 0.15 / 0.2 / 0.25
+	}
+
+	trigger = {
+		tag = X17
+	}
+	free = yes		#will be added at load.
+
+	X17_idea_1 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X17_idea_2 = {
+		vassal_manpower_bonus = 0.5 # 0.1 / 0.15 / 0.2
+		manpower_in_accepted_culture_provinces = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X17_idea_3 = {
+		assault_fort_ability = 0.25 # 0.25 / 0.33 / 0.5
+		assault_fort_cost_modifier = -0.25 # -0.25 / -0.5 / -1
+	}
+	X17_idea_4 = {
+		diplomatic_upkeep = 1 # 1 / 2 / 3
+		diplomatic_reputation = 1 # 1
+	}
+	X17_idea_5 = {
+		global_foreign_trade_power = 0.25 # 0.15 / 0.2 / 0.25
+		trade_range_modifier = 0.25 # 0.25 / 0.35 / 0.5
+	}
+	X17_idea_6 = {
+		yearly_innovativeness = 0.5 # 0.25 / 0.33 / 0.5
+	}
+	X17_idea_7 = {
+		idea_cost = -0.1 # -0.05 / -0.075 / -0.1
+		embracement_cost = -0.5 # -0.25 / -0.35 / -0.5
+	}
+}
+
+#Ashspear ideas 1
+X18_ideas = {
+	start = {
+		years_of_nationalism = -5 # -5 / -10 / -15
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		production_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = X18
+	}
+	free = yes		#will be added at load.
+
+	X18_idea_1 = {
+		infantry_shock = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X18_idea_2 = {
+		available_province_loot = 10 # 1 / 5 / 10
+		loot_amount = 10 # 1 / 5 / 10
+	}
+	X18_idea_3 = {
+		mages_loyalty_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		mages_influence_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X18_idea_4 = {
+		reinforce_speed = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X18_idea_5 = {
+		global_missionary_strength = 0.02 # 0.02 / 0.03 / 0.05
+		same_religion_advisor_cost = -0.15 # -0.1 / -0.15 / -0.2
+	}
+	X18_idea_6 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X18_idea_7 = {
+		global_prosperity_growth = 0.25 # 0.25 / 0.35 / 0.5
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+	}
+}
+
+#Houndborn ideas 1
+X19_ideas = {
+	start = {
+		discipline = 0.05 # 0.025 / 0.035 / 0.05
+		administrative_efficiency = 0.05 # 0.05 / 0.075 / 0.1
+	}
+	bonus = {
+		military_tactics = 0.25 # 0.15 / 0.2 / 0.25
+	}
+
+	trigger = {
+		tag = X19
+	}
+	free = yes		#will be added at load.
+
+	X19_idea_1 = {
+		may_build_supply_depot = yes # yes
+		global_supply_limit_modifier = 1 # 0.5 / 0.75 / 1
+	}
+	X19_idea_2 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X19_idea_3 = {
+		war_exhaustion = -0.05 # -0.02 / -0.03 / -0.05
+		war_exhaustion_cost = -0.5 # -0.5
+	}
+	X19_idea_4 = {
+		leader_cost = -0.2 # -0.1 / -0.15 / -0.2
+		free_leader_pool = 1 # 1 / 2 / 3
+	}
+	X19_idea_5 = {
+		may_return_manpower_on_disband = yes # yes
+		global_manpower_modifier = 0.15 # 0.1 / 0.125 / 0.15
+	}
+	X19_idea_6 = {
+		yearly_army_professionalism = 0.01 # 0.01 / 0.015 / 0.02
+	}
+	X19_idea_7 = {
+		enable_forced_march = yes # yes
+		force_march_free = yes # yes
+	}
+}
+
+#Sootmarch ideas 1
+X20_ideas = {
+	start = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		development_cost_in_primary_culture = -0.15 # -0.10 / -0.15 / -0.2
+	}
+
+	trigger = {
+		tag = X20
+	}
+	free = yes		#will be added at load.
+
+	X20_idea_1 = {
+		production_efficiency = 0.2 # 0.15 / 0.2 / 0.25
+	}
+	X20_idea_2 = {
+		prestige = 1 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	X20_idea_3 = {
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+		build_time = -0.25 # -0.15 / -0.2 / -0.25 #
+	}
+	X20_idea_4 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X20_idea_5 = {
+		same_culture_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+	}
+	X20_idea_6 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	X20_idea_7 = {
+		fire_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Feyblades ideas 1
+X21_ideas = {
+	start = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		all_power_cost = -0.05 # -0.025 / -0.035 / -0.05
+	}
+
+	trigger = {
+		tag = X21
+	}
+	free = yes		#will be added at load.
+
+	X21_idea_1 = {
+		warscore_cost_vs_other_religion = -0.25 # -0.20 / -0.25 / -0.33
+	}
+	X21_idea_2 = {
+		prestige = 1 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	X21_idea_3 = {
+		mages_loyalty_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		mages_influence_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	X21_idea_4 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X21_idea_5 = {
+		same_religion_advisor_cost = -0.20 # -0.10 / -0.15 / -0.20
+		tolerance_own = 5 # 5 / 10 / 20
+	}
+	X21_idea_6 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	X21_idea_7 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Urionmar ideas 1
+X22_ideas = {
+	start = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		free_policy = 1 # 1 / 2 / 3
+	}
+
+	trigger = {
+		tag = X22
+	}
+	free = yes		#will be added at load.
+
+	X22_idea_1 = {
+		monarch_lifespan = 1 # 1 / 2.5 / 5
+	}
+	X22_idea_2 = {
+		prestige = 2 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	X22_idea_3 = {
+		defensiveness = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	X22_idea_4 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	X22_idea_5 = {
+		discipline = 0.05 # 0.025 / 0.035 / 0.05
+	}
+	X22_idea_6 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	X22_idea_7 = {
+		production_efficiency = 0.20 # 0.1 / 0.15 / 0.2
+	}
+}
+
+#Gnollzakazar ideas 1
+W43_ideas = {
+	start = {
+		years_of_nationalism = -5 # -5 / -10 / -15
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	bonus = {
+		coast_raid_range = 1 # 1 / 2 / 3
+	}
+
+	trigger = {
+		tag = W43
+	}
+	free = yes		#will be added at load.
+
+	W43_idea_1 = {
+		naval_forcelimit_modifier = 0.20 # 0.15 / 0.2 / 0.25
+		naval_maintenance_modifier = -0.20 # -0.15 / -0.2 / -0.25
+	}
+	W43_idea_2 = {
+		available_province_loot = 10 # 1 / 5 / 10
+		loot_amount = 10 # 1 / 5 / 10
+	}
+	W43_idea_3 = {
+		dip_advisor_cost = -0.1 # -0.1 / -0.15 / -0.2
+		admiral_cost = -0.1 # -0.1 / -0.15 / -0.2
+		dip_tech_cost_modifier = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W43_idea_4 = {
+		reinforce_speed = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W43_idea_5 = {
+		prestige_from_naval = 1 # 0.5 / 0.75 / 1
+		prestige = 1 # 1 / 1.5 / 2
+	}
+	W43_idea_6 = {
+		shock_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W43_idea_7 = {
+		landing_penalty = -2 # -2
+		regiment_disembark_speed = 1 # 0.5 / 0.75 / 1
+	}
+}
+
+#Camdrean company 1
+W05_ideas = {
+	start = {
+		shock_damage_received = -0.10 # -0.10 / -0.15 / -0.20
+		build_cost =-0.1  # -0.05 / -0.075 / -0.10 
+	}
+	bonus ={
+		global_autonomy = -0.05 # -0.05 / -0.075 / -0.1
+	}
+	trigger = {
+		tag = W05
+	}
+	free = yes
+	W05_idea_1 = { 
+		core_creation = -0.1 # -0.1 / -0.15 / -0.2
+		ae_impact = -0.1 # -0.1 / -0.15 / -0.2
+	}
+	W05_idea_2 = {
+		defensiveness = 0.25 # 0.15 / 0.20 / 0.25 #U
+		manpower_recovery_speed = 0.20 #0.10
+	} 
+	W05_idea_3 = {
+		vampires_loyalty_modifier = 0.1 # 0.1 / 0.15 / 0.2
+		vampires_influence_modifier = 0.1 # 0.1 / 0.15 / 0.2
+	}
+	W05_idea_4 = {
+		global_own_trade_power = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W05_idea_5 ={
+		prestige = 1 # 1 / 1.5 / 2
+		monthly_splendor = 2 # 2 / 3 / 4
+	}
+	W05_idea_6 ={
+		warscore_from_battles_modifier = 0.25 # 0.25
+		war_exhaustion = -0.05 #-0.025 / -0.035 / -0.05
+	}
+	W05_idea_7 = {
+	 	leader_land_shock = 1 # 1 / 1 / 2
+		may_recruit_female_generals = yes
+	}
+}
+
+#Eoridcois ideas 2
+W32_ideas = {
+	start = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		allow_free_estate_privilege_revocation = yes
+	}
+
+	trigger = {
+		tag = W32
+	}
+	free = yes		#will be added at load.
+
+	W32_idea_1 = {
+		governing_capacity_modifier = 0.10 # 0.10 / 0.15
+		global_trade_goods_size_modifier = 0.10 # 0.10 / 0.15
+	}
+	W32_idea_2 = {
+		prestige = 2 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	W32_idea_3 = {
+		vampires_loyalty_modifier = 0.2 # 0.15 / 0.2
+		yearly_absolutism = 2 # 1.5 / 2
+		max_absolutism_effect = 0.25 # 0.25 / 0.33
+	}
+	W32_idea_4 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W32_idea_5 = {
+		global_missionary_strength = 0.02 # 0.015 / 0.02
+		same_religion_advisor_cost = -0.2 # -0.15 / -0.2
+	}
+	W32_idea_6 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	W32_idea_7 = {
+		infantry_power = 0.1 # 0.1 / 0.15
+		infantry_cost = -0.1 # -0.1 / -0.15
+	}
+}
+
+#Castonath ideas 1
+W07_ideas = {
+	start = {
+		leader_land_shock = 1 # 1 / 1 / 2
+		army_tradition = 1 # 0.5 / 0.75 / 1
+	}
+	bonus = {
+		siege_ability = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W07
+	}
+	free = yes		#will be added at load.
+
+	W07_idea_1 = {
+		development_cost_modifier = -0.1 # -0.1 / -0.125 / -0.15
+	}
+	W07_idea_2 = {
+		prestige = 1 # 1 / 1.5 / 2
+		prestige_from_land = 1 # 0.5 / 0.75 / 1
+	}
+	W07_idea_3 = {
+		infantry_power = 0.20 # 0.10 / 0.15 / 0.20
+	}
+	W07_idea_4 = {
+		global_tax_modifier = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W07_idea_5 = {
+		global_own_trade_power = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W07_idea_6 = {
+		monarch_military_power = 1 # 1 / 1 / 2
+	}
+	W07_idea_7 = {
+		build_cost = -0.1 # -0.05 / -0.075 / -0.1
+		build_time = -0.25 # -0.15 / -0.2 / -0.25
+	}
+}
+
+#Highhold ideas 2
+W41_ideas = {
+	start = {
+		morale_damage_received = -0.2 # -0.10 / -0.15 / -0.20
+		production_efficiency = 0.2 # 0.10 / 0.15 / 0.20
+	}
+	bonus = {
+		trade_efficiency = 0.2 # 0.1 / 0.15 / 0.2
+	}
+
+	trigger = {
+		tag = W41
+	}
+	free = yes		#will be added at load.
+
+	W41_idea_1 = {
+		defensiveness = 0.25 # 0.15 / 0.2 / 0.25
+	}
+	W41_idea_2 = {
+		mercantilism_cost = -0.5 # -0.25 / -0.33 / -0.5
+		embargo_efficiency = 0.5 # -0.25 / -0.33 / -0.5
+	}
+	W41_idea_3 = {
+		garrison_damage = 0.5 # 0.25 / 0.35 / 0.5
+		artillery_fire = 0.5 # 0.25 / 0.35 / 0.5
+	}
+	W41_idea_4 = {
+		expand_infrastructure_cost_modifier = -0.5 # -0.25 / -0.33 / -0.5
+		centralize_state_cost = -0.5 # -0.25 / -0.33 / -0.5
+	}
+	W41_idea_5 = {
+		manpower_in_own_culture_provinces = 0.25 # 0.15 / 0.20 / 0.25
+	}
+	W41_idea_6 = {
+		fire_damage = 0.2 # 0.1 / 0.15 / 0.2
+	}
+	W41_idea_7 = {
+		hostile_attrition = 2 # 1 / 1.5 / 2
+		max_hostile_attrition = 2 # 1 / 1.5 / 2
+	}
+}
+
+#Vaenrheim Ideas
+W38_ideas = {
+	start = {
+		infantry_power = 0.1
+		same_religion_advisor_cost = -0.33
+	}
+	bonus = {
+		movement_speed = 0.15
+	}
+
+	trigger = {
+		tag = W38
+	}
+	free = yes		#will be added at load.
+
+	W38_idea_1 = {
+		manpower_in_true_faith_provinces = 0.2
+	}
+	W38_idea_2 = {
+		global_own_trade_power = 0.33
+	}
+	W38_idea_3 = {
+		defensiveness = 0.25 # 10% offsets harpy mil, 15% actual bonus
+	}
+	W38_idea_4 = {
+		land_morale = 0.05
+		global_tax_modifier = 0.15
+	}
+	W38_idea_5 = {
+		monthly_splendor = 1
+	}
+	W38_idea_6 = {
+		fort_maintenance_modifier = -0.33
+	}
+	W38_idea_7 = {
+		abjuration_experience_mod = 0.25
+		infantry_fire = 0.25
+	}
+}
+
+### CROWSHARVEST FORMABLES
+
+#Krahaak
+X34_ideas = {
+	start = {
+		discipline = 0.05
+		land_morale = 0.1
+	}
+	bonus = {
+		max_absolutism = 20
+	}
+	trigger = {
+		tag = X34
+	}
+	free = yes		#will be added at load.
+
+	X34_idea_1 = {
+		global_tax_modifier = 0.2
+	}
+	X34_idea_2 = {
+		caravan_power = 0.1
+	}
+	X34_idea_3 = {
+		governing_capacity_modifier = 0.33
+	}
+	X34_idea_4 = {
+		monarch_power_tribute = 1
+		liberty_desire_from_subject_development = -0.5
+	}
+	X34_idea_5 = {
+		global_manpower_modifier = 0.2
+	}
+	X34_idea_6 = {
+		build_time = -0.2
+	}
+	X34_idea_7 = {
+		trade_efficiency = 0.1
+		global_own_trade_power = 0.1
+	}
+}
+
+#Gennijkal
+X35_ideas = {
+	start = {
+		land_forcelimit_modifier = 0.25
+		mages_loyalty_modifier = 0.1
+	}
+	bonus = {
+		defensiveness = 0.25
+	}
+	trigger = {
+		tag = X35
+	}
+	free = yes		#will be added at load.
+
+	X35_idea_1 = {
+		tolerance_of_heathens_capacity = 1
+		tolerance_heathen = 3
+	}
+	X35_idea_2 = {
+		shock_damage = 0.15
+	}
+	X35_idea_3 = {
+		diplomatic_reputation = 1
+		num_accepted_cultures = 2
+	}
+	X35_idea_4 = {
+		global_monthly_devastation = -0.1
+	}
+	X35_idea_5 = {
+		global_trade_goods_size_modifier = 0.1
+	}
+	X35_idea_6 = {
+		adm_advisor_cost = -0.15
+	}
+	X35_idea_7 = {
+		shock_damage_received = -0.075
+		fire_damage_received = -0.075
+	}
+}
+
+#Nobencestir
+X36_ideas = {
+    start = {
+        defensiveness = 0.25
+        interest = -0.5
+    }
+    bonus = {
+        allowed_rajput_fraction = 0.2
+    }
+    trigger = {
+        tag = X36
+    }
+    free = yes
+
+    X36_idea_1 = {
+        technology_cost = -0.05
+    }
+    X36_idea_2 = {
+        global_institution_spread = 0.33
+        ship_trade_power_modifier = 0.15
+    }
+    X36_idea_3 = {
+        merchants = 1
+    }
+    X36_idea_4 = {
+        land_forcelimit_modifier = 0.15
+    }
+    X36_idea_5 = {
+        backrow_artillery_damage = 0.1
+    }
+    X36_idea_6 = {
+        possible_adm_policy = 1
+        production_efficiency = 0.2
+    }
+    X36_idea_7 = {
+        infantry_shock = -0.5
+        shock_damage_received = -0.25
+        is_rajput_modifier = yes
+    }
+}
+
+#Kranešem
+X37_ideas = {
+    start = {
+        land_morale = 0.2
+		stability_cost_modifier = -0.25
+    }
+    bonus = {
+        garrison_size = 0.5
+    }
+    trigger = {
+        tag = X37
+    }
+    free = yes
+
+    X37_idea_1 = {
+		tolerance_heathen = 2
+		tolerance_of_heathens_capacity = 2
+    }
+    X37_idea_2 = {
+        reduced_liberty_desire = 50
+    }
+    X37_idea_3 = {
+        naval_morale = 0.1
+		trade_steering = 0.1
+    }
+    X37_idea_4 = {
+        global_trade_goods_size_modifier = 0.15
+    }
+    X37_idea_5 = {
+        infantry_fire = 0.25
+		cavalry_shock = 0.5
+    }
+    X37_idea_6 = {
+        all_estate_loyalty_equilibrium = 0.1
+    }
+    X37_idea_7 = {
+        vassal_forcelimit_bonus = 0.25
+		vassal_manpower_bonus = 0.5
+    }
+}
+
+
+#Dala-Karozuir
+X54_ideas = {
+	start = {
+		shock_damage = 0.2
+		global_missionary_strength = 0.02
+	}
+	bonus = {
+		mages_ruler_experience_mod = 0.25
+	}
+
+	trigger = {
+		tag = X54
+	}
+	free = yes
+
+	X54_the_varamhar_academy = { #The university in Ulmis Idiqlat, specialized in mages. Exclusive to Sun Elves
+		advisor_pool = 2
+		advisor_cost = -0.15
+	}
+	X54_white_phoenix_guard = { #A force trained to swiftly respond to harpy raids
+		movement_speed = 0.2
+	}
+	X54_obligatory_internships = { #All mages of the Academy are obligated to do an internship with the government
+		all_power_cost = -0.025
+		mages_mana_regen = 0.1
+	}
+	X54_jaherian_sunlight = { #The name of Bulwari wine, the highest quality is produced in Varamhar
+		prestige = 2
+	}
+	X54_the_weakest_akalate = { #As the weakest of the Akalates in the fertile Suran plain, Varamhar has had to rely on plotting and subterfuge moreso than any other sun elf
+		spy_offence = 0.25
+		max_absolutism = 10
+	}
+	X54_bazaar_cities = { #Harpy raids have historically been a nightmare for merchants travelling through Bulwar, especially close to the hills. The construction of roofed cities to protect against harpy raids has given Varamhar a reputation of reliance among merchants, they feel safe to store their wares and trade here
+		global_own_trade_power = 0.2
+	}
+	X54_wallbreakers = { #The battlemages of Varamhar have focused their efforts on large scale spells and rituals, especially useful against targets that do not move, such as walls
+		siege_ability = 0.15
+		evocation_experience_mod = 0.2
+	}
+}
+
+#Gharmargma
+X53_ideas = {
+	start = {
+		shock_damage = 0.1
+		mages_estate_experience_mod = 0.15
+	}
+	bonus = {
+		global_trade_goods_size_modifier = 0.1
+	}
+
+	trigger = {
+		tag = X53
+	}
+	free = yes
+
+	X53_founding_outposts = { #quick to found new cities and settlements, nomadic heritage
+		center_of_trade_upgrade_cost = -0.33
+		colony_development_boost = 1
+	}
+	X53_college_of_chains = { #our mages focus on binding, warding, and control above all else. We must control everything, including ourselves.
+		mages_mana_regen = 0.1
+		discipline = 0.05
+	}
+	X53_the_caravan_feasts = { #We are ogres, and we can eat anything in our travels. Thats why our caravans are so effective.
+		land_attrition = -0.1
+		caravan_power = 0.1
+	}
+	X53_contracts_of_stone = { #debt and contracts are made in the stone of the Dao, impossible to break
+		global_unrest = -2
+	}
+	X53_bazaar_cities = { #our cities are built upon the foundations of trade and commerce. Allowing us to use investments far easier.
+		centralize_state_cost = -0.25
+		build_time = -0.1
+	}
+	X53_defiance_of_ogrekind = { #we bow to none, not khet, the gnolls, or the jinn!
+		enemy_core_creation = 0.25
+	}
+	X53_the_last_ogres = { #We are the last known ogre empire. All of our kin across Sarhal flock to us
+		prestige = 1
+		global_manpower_modifier = 0.10
+	}
+}
+
+#Erubas
+X51_ideas = {
+	start = {
+		advisor_cost = -0.1
+		defensiveness = 0.1
+	}
+	bonus = {
+		development_cost_in_primary_culture = -0.05
+	}
+
+	trigger = {
+		tag = X51
+	}
+	free = yes
+
+	X51_first_bargain = { #strength from jinn
+		infantry_power = 0.1
+	}
+	X51_walled_workshops = { #our workshops churn out military supplies for our survival
+		production_efficiency = 0.10
+		war_taxes_cost_modifier = -0.5
+	}
+	X51_home_for_monsters = { #we accept our monstrous heritage
+		monstrous_tribes_influence_modifier = 0.1
+		monstrous_tribes_loyalty_modifier = 0.15
+		mages_loyalty_modifier = 0.2
+	}
+	X51_from_the_dark = { #we came from and continue to inhabit the dark mountains above. Can function well in low light
+		leader_land_manuever = 1
+	}
+	X51_insular_society = { #our customs and ways are impossible to decipher
+		global_spy_defence = 0.15
+	}
+	X51_modernization = { #we adapt and modernize quickly, our people will do anything to live
+		technology_cost = -0.1
+	}
+	X51_from_an_unlikely_place = { #our alliance with the jinn gives us the confidence and safety to do as we please! nothing can stop us
+		land_morale = 0.1
+	}
+}
+
+#Garnettoof
+W37_ideas = {
+	start = {
+		land_morale = 0.1
+		tolerance_own = 2
+	}
+	bonus = {
+		no_stability_loss_on_monarch_death = yes
+		stability_cost_modifier = -0.33
+	}
+
+	trigger = {
+		tag = W37
+	}
+	free = yes
+
+	W37_the_largest_faithful = { #OSC largest faithful
+		missionaries = 2
+		global_missionary_strength = 0.03
+	}
+	W37_flesh_renewed = { #trolls notoriously hard to put down, as is our faith. In both we rise.
+		manpower_recovery_speed = 0.15
+	}
+	W37_raise_temples = { #we shall populate bulwar with temples to the true faith
+		build_cost = -0.10
+	}
+	W37_congregations_small_and_big = { #all OSC people shall be safe under our banner
+		num_accepted_cultures = 2 
+	}
+	W37_feed_the_faithful = { #no true believer shall suffer from hunger or thirst again
+		production_efficiency = 0.15
+	}
+	W37_the_northern_pilgrimage = { #we shall offer our lands to be used for any pilgrims travelling through the north of Bulwar. Must keep roads for this
+		movement_speed = 0.15
+	}
+	W37_spread_the_faith = { #take the fight to them! spread the faith! 
+		morale_damage_received = -0.1
+	}
+}
+
+######
+#Thalaxotika
+######
+X55 = {
+	start = {
+		heavy_ship_power = 0.1
+		discipline = 0.05
+	}
+	bonus = {
+		backrow_artillery_damage = 0.1
+	}
+	trigger = {
+		tag = X55
+	}
+	free = yes
+
+	X55_1_a = {
+		core_creation = -0.1
+		colonists = 1
+	}
+	X55_2_a = {
+		global_manpower_modifier = 0.2
+	}
+	X55_3_a = {
+		ship_trade_power_modifier = 0.15
+	}
+	X55_4_a = {
+		defensiveness = 0.25
+		build_cost = -0.05
+	}
+	X55_5_a = {
+		prestige_decay = -0.01
+	}
+	X55_6_a = {
+		trade_efficiency = 0.1
+	}
+	X55_7_a = {
+		naval_forcelimit_modifier = 0.33
+	}
+}
+
+### Vrak Krollok ###
+W51_ideas = {
+	start = {
+		global_heathen_missionary_strength = 0.03
+		build_cost = -0.1
+	}
+	bonus = {
+		artillery_power = 0.1
+	}
+	trigger = {
+		tag = W51
+	}
+	free = yes
+
+	W51_ideas_1 = {
+		tolerance_own = 3
+		missionaries = 1
+	}
+	W51_ideas_2 = {
+		morale_damage_received = -0.1
+	}
+	W51_ideas_3 = {
+		num_accepted_cultures = 3
+		relation_with_accepted_culture = 25
+	}
+	W51_ideas_4 = {
+		production_efficiency = 0.1
+	}
+	W51_ideas_5 = {
+		manpower_in_accepted_culture_provinces = 0.2
+	}
+	W51_ideas_6 = {
+		same_religion_advisor_cost = -0.15
+	}
+	W51_ideas_7 = {
+		max_absolutism = 20
+		global_autonomy = -0.05
+	}
+}
+
+### Vrak Dromak ###
+W46_ideas = {
+    start = {
+        build_cost = -0.2
+        build_time = -0.2
+    }
+    bonus = {
+        mages_mana_regen = 0.1
+    }
+
+    trigger = {
+            tag = W46 #Vrak Dromaz
+    }
+    free = yes
+    W46_freedom_through_taxation = {
+        global_tax_modifier = 0.15
+    }
+    W46_a_balance_of_faiths = {
+        diplomatic_reputation = 1
+    }
+    W46_neither_djinn_nor_sun = {
+        church_power_modifier = 0.2
+    }
+    W46_pilot_and_the_diver = {
+        mages_loyalty_modifier = 0.1
+        mages_influence_modifier = 0.1
+        adventurers_loyalty_modifier = 0.1
+        adventurers_influence_modifier = 0.1
+    }
+    W46_glass_cannon = {
+        artillery_power = 0.10
+        artillery_cost = -0.10
+    }
+    W46_dwarfkind_first = {
+        development_cost_in_primary_culture = -0.15
+    }
+    W46_sunscreen = {
+        defensiveness = 0.15
+    }
+}
+
+### Vrak Brasan ###
+X56 = {
+	start = {
+		allowed_marine_fraction = 0.33
+		defensiveness = 0.15
+	}
+	
+	bonus = {
+		discipline = 0.05
+	}
+	
+	trigger = {
+		tag = X56 
+	}
+	
+	free = yes
+	
+	X56_marsh_mariners = {
+		sailors_recovery_speed = 0.20
+		global_sailors_modifier = 0.15
+	}
+	
+	X56_bastions_of_the_delta = {
+		fort_maintenance_modifier = -0.15
+	}
+	
+	X56_salt_and_silt_monopoly = {
+		production_efficiency = 0.10
+	}
+	
+	X56_swamp_ambushers = {
+		fire_damage = 0.05
+		shock_damage_received = -0.10
+		is_marine_modifier = yes
+	}
+	
+	X56_delta_trade_hubs = {
+		global_trade_power = 0.10
+	}
+	
+	X56_waterlogged_garrisons = {
+		garrison_size = 0.20
+	}
+	
+	X56_marsh_assaults = {
+		assault_fort_ability = 0.25
+	}
+}
+
+### Vrak Drolail ###
+X57 = {
+	start = {
+		naval_maintenance_modifier = -0.15
+		sea_repair = yes
+	}
+	
+	bonus = {
+		own_coast_naval_combat_bonus = 1
+	}
+	
+	trigger = {
+		tag = X57
+	}
+	
+	free = yes
+	
+	X57_island_men = {
+		sailors_recovery_speed = 0.20
+	}
+	X57_ship_timber_monopoly = {
+		heavy_ship_cost = -0.10
+		light_ship_cost = -0.10
+	}
+	X57_wayfinders_of_the_deep = {
+		naval_morale = 0.15
+	}
+	X57_trade_fleets = {
+		global_ship_trade_power = 0.20
+	}
+	X57_maritime_conscription = {
+		global_ship_recruit_speed = -0.15
+	}
+	X57_prestigious_admirals = {
+		prestige_decay = -0.01
+		admiral_cost = -0.15
+	}
+	X57_more_trade = {
+		trade_efficiency = 0.10
+	}
+}
+
+### Ravenborn ###
+X58_ideas = {
+	start = {
+		discipline = 0.05
+		global_manpower_modifier = 0.15	
+	}
+	
+	bonus = {
+		governing_capacity_modifier = 0.25
+	}
+	
+	trigger = {
+		#tag = X58
+		tag = Z47
+		has_country_flag = zel_idea_swap_flag
+	}
+	
+	free = yes
+	
+	X58_ideas_1 = {
+		core_creation = -0.15
+	}
+
+	X58_ideas_2 = {
+		global_missionary_strength = 0.02
+		culture_conversion_cost = -0.15
+	}
+	X58_ideas_3 = {
+		infantry_power = 0.1
+		infantry_cost = -0.1
+	}
+	X58_ideas_4 = {
+		global_unrest = -2
+	}
+	X58_ideas_5 = {
+		production_efficiency = 0.2
+	}
+	X58_ideas_6 = {
+		fire_damage_received = -0.1
+	}
+	X58_ideas_7 = {
+		land_forcelimit_modifier = 0.25
+	}
+}
