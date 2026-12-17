@@ -146,21 +146,13 @@ RSP_trollshaunt_krakens_kiss_prepared = {
 }
 
 RSP_trollshaunt_dreaded_mist = {
-<<<<<<< HEAD
 	siege_ability = 0.3
-=======
-	siege_ability = 0.15
->>>>>>> origin/main
 	local_assault_fort_ability = 0.5
 	trade_goods_size = 0.02
 }
 
 RSP_trollshaunt_lesser_dreaded_mist = {
-<<<<<<< HEAD
 	siege_ability = 0.15
-=======
-	siege_ability = 1
->>>>>>> origin/main
 	trade_goods_size = 0.01
 }
 
