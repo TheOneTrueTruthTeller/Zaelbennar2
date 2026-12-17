@@ -25453,7 +25453,7 @@ Y63_gates_of_the_sky = {
 	local_garrison_size = 0.15
 	local_hostile_attrition = 1
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 Y63_focal_point_modifier = {
@@ -28810,7 +28810,7 @@ bosancovac_docks_district = {
 bosancovac_garrison_district = {
 	local_garrison_size = 0.25
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 bosancovac_warehouse_district = {
@@ -28830,7 +28830,7 @@ bosancovac_clockwork_city = {
 	naval_forcelimit = 2
 	local_garrison_size = 0.25
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	province_trade_power_modifier = 0.25
 	local_production_efficiency = 0.25
 	local_institution_spread = 0.25
@@ -33607,7 +33607,7 @@ A75_city_of_gisden = {
 	global_tax_modifier = 0.20
 	allowed_num_of_buildings = 3
 	local_defensiveness = 0.33
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 A75_gisdenese_heartlands = {
@@ -36121,7 +36121,7 @@ khadisrapur_pirvandi_estate = {
 	envoy_travel_time = -0.25
 }
 trade_escort_missions_mod = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_development_cost = -0.05
 	regiment_recruit_speed = -0.25
 }
@@ -36170,7 +36170,7 @@ khadisrapur_highlands_relocation = {
 	local_fort_maintenance_modifier = 0.25
 	local_defensiveness = 0.1
 	defensiveness = 0.1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 khadisrapur_heroes_guildhouse = {
 	possible_mil_policy = 1
@@ -36186,7 +36186,7 @@ khadisrapur_eradicate_tyranny = {
 	reduced_liberty_desire = 15
 }
 khadisrapur_never_again_mod = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 khadisrapur_redeemed = {
 	prestige_decay = -0.01
@@ -41701,7 +41701,7 @@ zena_nyanza_market_level_four = {
 	province_trade_power_modifier = 0.45
 	ship_recruit_speed = -0.2
 	local_governing_cost = -0.1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_build_time = -0.1
 	global_colonial_growth = 15
 	picture = "zena_nyanza_market"
@@ -42116,7 +42116,7 @@ zena_kobold_traps_lvl_4 = {
 	local_fort_maintenance_modifier = -0.5
 	local_defensiveness = 0.6
 	local_hostile_attrition = 2
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	province_trade_power_value = 5
 	local_governing_cost_increase = 10
 }
@@ -42581,7 +42581,7 @@ B27_werewolf_bound = {
 }
 B27_werewolf_convocation = {
 	missionaries = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 B27_home_of_the_pious = {
 	tribal_development_growth = 0.2
@@ -43491,7 +43491,7 @@ hyti_dreamer_mod = {
 	yearly_innovativeness = 0.1
 }
 hyti_bonker_mod = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 hyti_warmongering_mod = {
 	global_manpower_modifier = 0.2

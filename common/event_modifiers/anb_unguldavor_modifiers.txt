@@ -79,7 +79,7 @@ ung_white_sheep = {
 
 ung_cleared_forest = {
 	local_development_cost = -0.05
-	local_defender_dice_roll_bonus = -1
+	local_garrison_size = 0.15
 }
 
 ung_hunt_for_riches = {

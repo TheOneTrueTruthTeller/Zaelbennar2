@@ -679,7 +679,7 @@ coral_reef = {
 }
 
 vine_island = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 rock_island = {
@@ -1876,7 +1876,7 @@ nesterin_the_gaunt_modifier = {
 }
 
 iacobb_creekwhistle_modifier_1 = {
-	infantry_fire = 0.3
+	infantry_power = 0.05
 }
 
 iacobb_creekwhistle_modifier_2 = {
@@ -3178,7 +3178,7 @@ irkorzik_sandstorm_summoning = {
 irkorzik_sandstorm_summoning_buff = {
 	local_defensiveness = 0.1
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 irkorzik_sandstorm_wall = {
@@ -3189,7 +3189,7 @@ irkorzik_sandstorm_wall = {
 irkorzik_sandstorm_wall_buff = {
 	local_defensiveness = 0.2
 	local_hostile_attrition = 2
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 irkorzik_trial_reward_medium = {

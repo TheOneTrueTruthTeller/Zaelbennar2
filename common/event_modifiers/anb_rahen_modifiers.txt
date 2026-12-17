@@ -1509,7 +1509,7 @@ lion_command_kuens_influence = {
 wolf_command_no_move = {
 	local_hostile_movement_speed = -0.75
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_fort_maintenance_modifier = -0.1
 }
 estate_gerunanin_neighbor_reporting_program_scaling = {
