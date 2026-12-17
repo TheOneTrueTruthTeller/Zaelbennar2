@@ -2221,7 +2221,7 @@ land_investments_reform = {
 		dwarovar_orc_culture_primary = no
 	}
 	modifiers = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -3413,7 +3413,7 @@ wood_elf_clan_inward_focus = {
 		primary_culture = wood_elf
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	effect = {
 		custom_tooltip = wood_elf_clan_inward_focus_tt
@@ -3772,7 +3772,7 @@ paintbrushes_for_everyone = {
 		culture = ashhana_lizardfolk
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	custom_attributes = {
 		paintbrushes_for_everyone_ability = yes
@@ -3986,7 +3986,7 @@ mteibhar_grand_confederation = {
 	modifiers = {
 		stability_cost_modifier = -0.2
 		reform_progress_growth = 0.15
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	potential = {
 		tag = G63

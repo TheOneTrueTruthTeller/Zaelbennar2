@@ -196,35 +196,35 @@ orc_recruits = {
 #Base
 surface_mine0 = {
 	trade_goods_size = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 
 #First Upgrade
 surface_mine1 = {
 	trade_goods_size = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 
 #Second Upgrade
 surface_mine2 = {
 	trade_goods_size = 0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 
 #Third Upgrade
 surface_mine3 = {
 	trade_goods_size = 1.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 
 #Fourth Upgrade (Wexkeep)
 surface_mine4 = {
 	trade_goods_size = 2.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_hostile_attrition = 2
 	local_defensiveness = 0.2
 	picture = "surface_mine0_icon"
@@ -233,14 +233,14 @@ surface_mine4 = {
 #Fifth Upgrade (Silent Repose)
 surface_mine5 = {
 	trade_goods_size = 0.6
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 
 #Sixth Upgrade (Silent Repose)
 surface_mine6 = {
 	trade_goods_size = 2.3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_hostile_attrition = 2
 	local_defensiveness = 0.2
 	picture = "surface_mine0_icon"
@@ -249,7 +249,7 @@ surface_mine6 = {
 #Early Surface Mine (Silverforge Hall)
 surface_mine7 = {
 	trade_goods_size = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "surface_mine0_icon"
 }
 

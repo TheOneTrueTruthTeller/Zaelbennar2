@@ -891,7 +891,7 @@ cannorian = {
 						type = ADM
 						cost = 50
 
-						development_cost = -0.1
+						development_cost = -0.05
 					}
 					support_the_merchants = {
 						type = DIP
@@ -1367,7 +1367,7 @@ khetist = {
 						type = ADM
 						cost = 50
 
-						development_cost = -0.1
+						development_cost = -0.05
 					}
 					support_the_merchants = {
 						type = DIP
@@ -4976,7 +4976,7 @@ ynnic = {
 		}
 		country = {
 			reduced_liberty_desire = 10
-			development_cost = -0.1
+			development_cost = -0.05
 		}
 		country_as_secondary = {
 			cavalry_power = 0.15
@@ -5222,11 +5222,11 @@ devandi = {
 		allowed_conversion = {
 		}
 		country = {
-			development_cost = -0.1
+			development_cost = -0.05
 			defensiveness = 0.15
 		}
 		country_as_secondary = {
-			development_cost = -0.1
+			development_cost = -0.05
 			defensiveness = 0.15
 		}
 
@@ -5328,7 +5328,7 @@ fey_religion = {
 		}
 		country_as_secondary = {
 			hostile_attrition = 1
-			development_cost = -0.1
+			development_cost = -0.05
 		}
 
 		on_convert = {
@@ -6248,7 +6248,7 @@ raheni = {
 
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			global_manpower_modifier = 0.1
-			development_cost = -0.1
+			development_cost = -0.05
 			monthly_piety = -0.001
 		}
 		orange_sash_school = {
@@ -8094,7 +8094,7 @@ triunic_lake = {
 		}
 
 		province = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 		on_convert = {
 			change_religion = enuuk_followers
@@ -10694,7 +10694,7 @@ utubodi_religion = {
 		}
 		country_as_secondary = {
 			no_stability_loss_on_monarch_death = yes
-			development_cost = -0.05
+			development_cost = -0.025
 		}
 		on_convert = {
 			change_religion = infinite_self

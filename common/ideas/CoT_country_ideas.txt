@@ -468,7 +468,7 @@ W27_ideas = {
 	}
 	W27_idea_3 = { #Urban Folk, DAMENAIRE UNIQUE IDEA 3
 		trade_efficiency = 0.1 # 0.075 / 0.10
-		development_cost = -0.1 # -0.075 / -0.10
+		development_cost = -0.05 # -0.075 / -0.10
 	}
 	W27_idea_4 = { #Anben, Anbennar, DAMERIAN CULTURAL IDEA 4
 		monarch_lifespan = 1 # 1 / 2.5 / 5
@@ -689,7 +689,7 @@ W26_ideas = {
 		defensiveness = 0.2
 	}
 	W26_idea_4 = { 
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	W26_idea_5 = {
 		global_own_trade_power = 0.25
@@ -1132,7 +1132,7 @@ W69_ideas = {
     }
     free = yes
     W69_idea_1 = {
-        development_cost = -0.15 # -0.125 / -0.15
+        development_cost = -0.075 # -0.125 / -0.15
     }
     W69_idea_2 = {
         warscore_cost_vs_other_religion = -0.20 # -0.15 / -0.20 / -0.25
@@ -1483,7 +1483,7 @@ W74_ideas = {
 		advisor_pool = 3 # 3 / 5
     }
     W74_idea_4 = {
-        development_cost = -0.15 # -0.125 / -0.15
+        development_cost = -0.075 # -0.125 / -0.15
     }
     W74_idea_5 = {
         mercenary_manpower = 0.25 # 0.2 / 0.25
@@ -1931,7 +1931,7 @@ W84_ideas = {
 		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
 	}
 	bonus = {
-		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 
 	trigger = {
@@ -1971,7 +1971,7 @@ W85_ideas = {
 		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
 	}
 	bonus = {
-		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 
 	trigger = {
@@ -2582,7 +2582,7 @@ X01_ideas = {
 		advisor_pool = 1 # 1 / 2 / 3
 	}
 	X01_idea_5 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X01_idea_6 = {
 		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
@@ -2623,7 +2623,7 @@ X02_ideas = {
 		advisor_pool = 1 # 1 / 2 / 3
 	}
 	X02_idea_5 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X02_idea_6 = {
 		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
@@ -2665,7 +2665,7 @@ X03_ideas = {
 		advisor_pool = 1 # 1 / 2 / 3
 	}
 	X03_idea_5 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X03_idea_6 = {
 		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
@@ -2708,7 +2708,7 @@ X04_ideas = {
 		advisor_pool = 1 # 1 / 2 / 3
 	}
 	X04_idea_5 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X04_idea_6 = {
 		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
@@ -2750,7 +2750,7 @@ X05_ideas = {
 		advisor_pool = 1 # 1 / 2 / 3
 	}
 	X05_idea_5 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X05_idea_6 = {
 		global_trade_power = 0.1 # 0.1 / 0.15 / 0.2
@@ -2786,7 +2786,7 @@ X06_ideas = {
 		build_cost = -0.1
 	}
 	X06_idea_4 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X06_idea_5 = {
 		land_morale = 0.1 # 0.1 / 0.125 / 0.15
@@ -2825,7 +2825,7 @@ X07_ideas = {
 		fire_damage_received = -0.1 # -0.1 / -0.15 / -0.2
 	}
 	X07_idea_4 = {
-		development_cost = -0.1 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 	X07_idea_5 = {
 		discipline = 0.05 # 0.025 / 0.035 / 0.05
@@ -2930,7 +2930,7 @@ X10_ideas = {
 		movement_speed = 0.1 # 0.1 / 0.15 / 0.2
 	}
 	bonus = {
-		development_cost = -0.10 # -0.1 / -0.125 / -0.15
+		development_cost = -0.05 # -0.1 / -0.125 / -0.15
 	}
 
 	trigger = {

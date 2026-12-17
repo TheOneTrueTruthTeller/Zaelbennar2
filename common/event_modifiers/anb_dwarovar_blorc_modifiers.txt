@@ -18,7 +18,7 @@ black_orc_trophy_dur_vazhatun = {
 	technology_cost = -0.025
 }
 black_orc_trophy_orlazam_az_dihr = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 black_orc_trophy_mithradhum = {
 	shock_damage_received = -0.025

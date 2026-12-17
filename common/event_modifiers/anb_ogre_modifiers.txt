@@ -31,7 +31,7 @@ skurkokli_siege_engineers_2 = {
 }
 
 skurkokli_new_ogrehome = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 skurkokli_ogre_capacity = {
@@ -379,7 +379,7 @@ plains_kelaktar = {
 }
 
 ogre_expanding = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_tax_modifier = -0.05
 }
 
@@ -450,7 +450,7 @@ empowered_slavers = {
 }
 
 land_of_plenty = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 centralized_ogre = {
@@ -485,7 +485,7 @@ warlord_army = {
 
 united_mengotsa = {
 	land_morale = 0.15
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 the_ogre_steppes = {
@@ -554,7 +554,7 @@ ecocap_mission_3 = {
 
 ogrehome = {
 	local_manpower_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 drums_of_ogre = {
@@ -562,7 +562,7 @@ drums_of_ogre = {
 }
 
 rising_clan = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 ogrish_hulks = {
@@ -574,21 +574,21 @@ ogrish_hulks = {
 hulkyard_level_1 = {
 	naval_forcelimit_modifier = 0.1
 	ship_recruit_speed = -0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	ship_durability = 0.05
 }
 
 hulkyard_level_2 = {
 	naval_forcelimit_modifier = 0.2
 	ship_recruit_speed = -0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	ship_durability = 0.1
 }
 
 hulkyard_level_3 = {
 	naval_forcelimit_modifier = 0.3
 	ship_recruit_speed = -0.25
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	ship_durability = 0.15
 }
 

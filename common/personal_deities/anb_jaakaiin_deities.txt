@@ -48,7 +48,7 @@ the_rain = {
 
 	sprite = 95
 
-    development_cost = -0.1
+    development_cost = -0.05
     potential = {
         religion = jaakaiin
         NOT = {
@@ -60,7 +60,7 @@ the_rain_upgraded = {
 
 	sprite = 95
 
-    development_cost = -0.1
+    development_cost = -0.05
     morale_damage = 0.05
     potential = {
         religion = jaakaiin

@@ -1344,7 +1344,7 @@ venerator_purging_greens = {
 	}
 	picture = "diplomatic_reputation"
 	diplomatic_reputation = 2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 
 	on_activation = {
 	}
@@ -1387,7 +1387,7 @@ venerator_crusade = {
 	war_exhaustion = -0.1
 	warscore_cost_vs_other_religion = -0.1
 	devotion = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 
 	on_activation = {
 	}
@@ -1416,7 +1416,7 @@ venerator_blessed = {
 	picture = "free_mil_policy"
 	free_mil_policy = 1
 	possible_mil_policy = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 
 	on_activation = {
 	}
@@ -1451,7 +1451,7 @@ venerator_greenless = {
 	picture = "build_time"
 	build_time = -0.1
 	yearly_corruption = -0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 
 	on_activation = {
 	}
@@ -1673,7 +1673,7 @@ krak_ice_hold_triggered_modifier = {
 	trigger = {
 		is_prosperous = no
 	}
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size_modifier = 0.25
 	local_autonomy = -0.05
 
@@ -1739,8 +1739,8 @@ elikhand_rohibon = {
 	trigger = {
 		is_capital = yes
 	}
-	development_cost = -0.05
-	local_development_cost = -0.05
+	development_cost = -0.025
+	local_development_cost = -0.025
 
 	on_activation = {
 	}
@@ -2236,7 +2236,7 @@ black_the_black_mark_damescrown = {
 
 	picture = "bd_black_mark"
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	trade_efficiency = 0.2
@@ -2263,7 +2263,7 @@ black_the_black_mark_vertesk = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	discipline = 0.025
@@ -2290,7 +2290,7 @@ black_the_black_mark_arca_corvur = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	defensiveness = 0.2
@@ -2317,7 +2317,7 @@ black_the_black_mark_gablaine = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	global_tax_modifier = 0.2
@@ -2363,7 +2363,7 @@ black_the_black_mark_eborthil = {
 
 	picture = "bd_black_mark"
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	naval_morale = 0.1
@@ -2419,7 +2419,7 @@ black_the_black_mark_nathalaire = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	spy_offence = 0.2
@@ -2446,7 +2446,7 @@ black_the_black_mark_tellum = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	global_spy_defence = 0.2
@@ -2474,7 +2474,7 @@ black_the_black_mark_brasan = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	ship_durability = 0.1
@@ -2501,7 +2501,7 @@ black_the_black_mark_bulwar = {
 	picture = "bd_black_mark"
 
 
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 	local_manpower_modifier = 0.5
 	land_morale = 0.1
@@ -3504,7 +3504,7 @@ tiltaghar_deal_dwarves_1_modifier = {
 			}
 		}
     }
-	development_cost = -0.025
+	development_cost = -0.0125
 
     #Province scope
     on_activation = {
@@ -3534,7 +3534,7 @@ tiltaghar_deal_dwarves_2_modifier = {
 			}
 		}
     }
-	development_cost = -0.05
+	development_cost = -0.025
 
     #Province scope
     on_activation = {
@@ -3564,7 +3564,7 @@ tiltaghar_deal_dwarves_3_modifier = {
 			}
 		}
     }
-	development_cost = -0.1
+	development_cost = -0.05
 
     #Province scope
     on_activation = {
@@ -3594,7 +3594,7 @@ tiltaghar_deal_dwarves_4_modifier = {
 			}
 		}
     }
-	development_cost = -0.15
+	development_cost = -0.075
 
     #Province scope
     on_activation = {
@@ -4343,7 +4343,7 @@ G52_nakyra_capital_2 = {
 			capital_scope = { province_id = 2497 }
 		}
 	}
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	local_defensiveness = 0.15
 	local_tax_modifier = 0.5
 
@@ -4367,7 +4367,7 @@ greedy_grin_peace_time_1 = {
 		}
 	}
 	global_trade_goods_size_modifier = 0.05
-	development_cost = -0.05
+	development_cost = -0.025
 	reinforce_speed = -0.50
 	recover_army_morale_speed = -0.10
 
@@ -4419,7 +4419,7 @@ greedy_grin_peace_time_2 = {
 		}
 	}
 	global_trade_goods_size_modifier = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 	reinforce_speed = -0.25
 	recover_army_morale_speed = -0.05
 
@@ -4518,7 +4518,7 @@ command_wolf_management = {
 		owner = { primary_culture = wolf_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 
@@ -4539,7 +4539,7 @@ command_boar_management = {
 		owner = { primary_culture = boar_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 
@@ -4560,7 +4560,7 @@ command_lion_management = {
 		owner = { primary_culture = lion_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 
@@ -4581,7 +4581,7 @@ command_dragon_management = {
 		owner = { primary_culture = dragon_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 
@@ -4602,7 +4602,7 @@ command_elephant_management = {
 		owner = { primary_culture = elephant_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 
@@ -4623,7 +4623,7 @@ command_tiger_management = {
 		owner = { primary_culture = tiger_command }
 	}
 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = 0.5
 

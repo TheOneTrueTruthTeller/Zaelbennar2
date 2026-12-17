@@ -572,7 +572,7 @@ shadowroot_matriarch_purified = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.4 #(terrain costs +80%)
+			local_development_cost = -0.2 #(terrain costs +80%)
 			local_build_cost = -0.1 #(stacks with tropical woods -20%)	
 		}
 		
@@ -604,7 +604,7 @@ shadowroot_matriarch_purified = {
 
 		}
 		region_modifier = {
-			local_development_cost = -0.40 #terrain costs +80%
+			local_development_cost = -0.20 #terrain costs +80%
 			local_build_cost = -0.1 #stacks with tropical wood -20%, roughly 33% is T-wood
 			trade_value_modifier = 0.1
 		}
@@ -635,7 +635,7 @@ shadowroot_matriarch_purified = {
 
 		}
 		region_modifier = {
-			local_development_cost = -0.65 #terrain costs +80%
+			local_development_cost = -0.325 #terrain costs +80%
 			local_build_cost = -0.25 #stacks with tropical wood -20%, roughly 33% is T-wood
 			trade_value_modifier = 0.25
 		}
@@ -826,7 +826,7 @@ lizardfolk_port = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 		}
 		
 		region_modifier = {
@@ -859,7 +859,7 @@ lizardfolk_port = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 		}
 		region_modifier = {
 			
@@ -911,7 +911,7 @@ lizardfolk_port = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 		}
 		region_modifier = {
 		}
@@ -1653,7 +1653,7 @@ kuiika_gamyi = {
 		province_modifiers = {}
 
 		area_modifier = {
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 		}
 
 		country_modifiers = {
@@ -1675,7 +1675,7 @@ kuiika_gamyi = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 		}
 
 		country_modifiers = {
@@ -1697,7 +1697,7 @@ kuiika_gamyi = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.20
+			local_development_cost = -0.10
 		}
 
 		country_modifiers = {
@@ -2608,7 +2608,7 @@ hawatli_wizti_tali = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 		}
 
 		area_modifier = {
@@ -2645,7 +2645,7 @@ hawatli_wizti_tali = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 			local_manpower_modifier = 0.15
 		}
 		region_modifier = {
@@ -2680,7 +2680,7 @@ hawatli_wizti_tali = {
 		}
 
 		region_modifier = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 			local_manpower_modifier = 0.15
 		}
 
@@ -4702,7 +4702,7 @@ kuvunika_citadel = {
 		cost_to_upgrade = { factor = 1000 }
 
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_defensiveness = 0.25
 		}
 
@@ -4724,7 +4724,7 @@ kuvunika_citadel = {
 		cost_to_upgrade = { factor = 2500 }
 
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_defensiveness = 0.25
 			supply_limit = 0.5
 			fort_level = 2
@@ -4749,7 +4749,7 @@ kuvunika_citadel = {
 		cost_to_upgrade = { factor = 5000 }
 
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_defensiveness = 0.25
 			supply_limit = 1
 			fort_level = 2
@@ -6069,7 +6069,7 @@ izmeri_the_black_stone_city = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_governing_cost = -0.1
 			local_governing_cost_increase = -0.05
 			province_trade_power_value = 5
@@ -6100,7 +6100,7 @@ izmeri_the_black_stone_city = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 			local_governing_cost = -0.15
 			local_governing_cost_increase = -0.1
 			province_trade_power_value = 10
@@ -6146,7 +6146,7 @@ izmeri_the_black_stone_city = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			local_governing_cost = -0.25
 			local_governing_cost_increase = -0.15
 			province_trade_power_value = 15
@@ -6160,7 +6160,7 @@ izmeri_the_black_stone_city = {
 		
 		country_modifiers = {
 			expand_infrastructure_cost_modifier = -0.2
-			development_cost = -0.05
+			development_cost = -0.025
 		}
 
 		on_upgraded = {
@@ -6781,7 +6781,7 @@ palace_of_the_sealed_tree = {
 			factor = 1000
 		}
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_fort_maintenance_modifier = -0.30
 			local_defensiveness = 0.25
 		}
@@ -6802,7 +6802,7 @@ palace_of_the_sealed_tree = {
 			factor = 2500
 		}
 		province_modifiers = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 			local_fort_maintenance_modifier = -0.60
 			local_defensiveness = 0.25
 		}
@@ -6826,7 +6826,7 @@ palace_of_the_sealed_tree = {
 			local_fort_maintenance_modifier = -0.90
 		}
 		area_modifier = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 			local_defensiveness = 0.25
 		}
 		country_modifiers = {

@@ -346,7 +346,7 @@ mteibhar_construct_new_settlements = {
 	}
 
 	modifier = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	chance = {

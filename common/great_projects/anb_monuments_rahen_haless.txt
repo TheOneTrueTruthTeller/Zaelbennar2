@@ -1271,7 +1271,7 @@ godswall = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 		}
 
 		area_modifier = {
@@ -1301,7 +1301,7 @@ godswall = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 			allowed_num_of_manufactories = 1
 		}
 
@@ -1340,7 +1340,7 @@ godswall = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			allowed_num_of_manufactories = 1
 		}
 
@@ -1472,7 +1472,7 @@ sarisung_city = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			trade_goods_size_modifier = 0.1
 			local_tax_modifier = 0.1
 			local_production_efficiency = 0.1
@@ -1507,7 +1507,7 @@ sarisung_city = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 			local_tax_modifier = 0.1
 			local_production_efficiency = 0.1
 			local_manpower_modifier = 0.1
@@ -1543,7 +1543,7 @@ sarisung_city = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.3
+			local_development_cost = -0.15
 			local_tax_modifier = 0.25
 			local_production_efficiency = 0.25
 			local_manpower_modifier = 0.25
@@ -3121,7 +3121,7 @@ jiangliubao = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			local_tax_modifier = 0.1
 			local_defensiveness = 0.25
 			local_fort_maintenance_modifier = -0.5
@@ -3155,7 +3155,7 @@ jiangliubao = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.3
+			local_development_cost = -0.15
 		}
 
 		area_modifier = {
@@ -3195,7 +3195,7 @@ jiangliubao = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.35
+			local_development_cost = -0.175
 		}
 
 		area_modifier = {
@@ -3837,7 +3837,7 @@ takta_lupulan = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 		}
 
 		area_modifier = {
@@ -3872,7 +3872,7 @@ takta_lupulan = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 		}
 
 		region_modifier = {
@@ -3905,7 +3905,7 @@ takta_lupulan = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.35
+			local_development_cost = -0.175
 		}
 
 		region_modifier = {

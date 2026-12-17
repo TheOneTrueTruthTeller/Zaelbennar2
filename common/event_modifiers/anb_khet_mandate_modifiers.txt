@@ -14,13 +14,13 @@ mend_broken_reform_modifier = {
 
 five_cities_reform_modifier = {
 	trade_goods_size_modifier = 0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	statewide_governing_cost = -0.2
 }
 
 feed_land_reform_modifier = {
 	local_manpower_modifier = 0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 exploit_land_reform_modifier = {
@@ -38,7 +38,7 @@ knowledge_decree_modifier = {
 }
 
 prosperity_decree_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_prosperity_growth = 0.75
 	local_build_time = -0.2
 }
@@ -454,7 +454,7 @@ mandate_mt_land_sea = {
 
 #Used in: 62
 mandate_flooding_sorrow = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 #Used in: 63
@@ -476,7 +476,7 @@ mandate_outraged_populace = {
 
 #Used in: 70
 mandate_anchovies = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_value_modifier = 0.25
 }
 

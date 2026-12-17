@@ -27,11 +27,11 @@ Z35_crimson_forge_upgrade = {
 }
 
 Z35_noble_slaveowners = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 Z35_noble_slaveowners_2 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 Z35_the_unprofitable_trade = {
@@ -119,7 +119,7 @@ Z35_knights_rosande_modifier = {
 }
 
 Z35_city_of_flowers = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.20
 	monthly_splendor = 1
 	local_tax_modifier = 0.20

@@ -5,7 +5,7 @@ anbennar_call_for_reforms = { #call for reforms
 	}
 	province = { #all empire provinces
 		local_build_cost = -0.05
-		local_development_cost = -0.05
+		local_development_cost = -0.025
 	}
 	emperor = { #for emperor
 		imperial_authority_value = 0.05

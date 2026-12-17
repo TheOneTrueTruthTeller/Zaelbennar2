@@ -461,7 +461,7 @@ endless_ocean_root_temples_chronicled = {
 	}
 	modifier = {
 		tolerance_own = 2
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15

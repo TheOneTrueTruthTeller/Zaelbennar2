@@ -208,7 +208,7 @@ A03_ideas = {
 		improve_relation_modifier = 0.20
 	}
 	A03_sculpting_the_forest = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A03_legacy_of_ioriel = {
 		prestige = 1
@@ -289,7 +289,7 @@ A05_ideas = {
 	}
 
 	A05_reaping_the_harvests = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A05_gnomish_intelligensia = {
 		technology_cost = -0.05
@@ -457,7 +457,7 @@ A12_ideas = {
 		build_time = -0.1
     }
 	A12_the_hivestacks = { #Beepeck's fast construction method of casting new floors of buildings as cement hexagons
-        development_cost = -0.1
+        development_cost = -0.05
     }
 	A12_legacy_of_the_beefoots = { # The cutthroat Beefoot halfling's culture gives them a reputation in EoA for both trade and admin
         num_accepted_cultures = 1
@@ -543,7 +543,7 @@ A14_ideas = {
 		prestige_decay = -0.005
 	}
 	A14_the_rose_in_blossom = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 
@@ -923,7 +923,7 @@ A25_ideas = {
 	}
 
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -1350,7 +1350,7 @@ A38_ideas = {
 		defensiveness = 0.15
 	}
 	A38_revitalization_of_urban_design = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A38_heart_of_the_empire = {
 		diplomatic_reputation = 1
@@ -1634,7 +1634,7 @@ A48_ideas = {
 		war_exhaustion = -0.03	# The Long War, originally used to describe the war against the Milcori, is now the term used by the Sugambrian people to describe their life of constant struggle against the dangers - and often inhabitants - of the Borders. Whether it be against gnollish raiders from the Khenak, pirates from the Divenhal, or undead from the labyrinths of old Milcorissia, Sugamber still fights the Long War.
 	}
 	A48_rhinns_mound = {
-		development_cost = -0.1
+		development_cost = -0.05
 		adventurers_loyalty_modifier = 0.1 # The city of Rhinmond (Rhinn's Mound) is one of the oldest and most well-developed Alenic settlements in the Borders, dating to the days of the fledgling First Wexonard Kingdom when it was founded by the legendary Rhinn the Progenitor. It is also home to one of the most popular haunts for adventurers in the Borders - the ever-shifting, ever-changing Milcori Labyrinth of Rhinmond.
 	}
 	A48_lockcastle_fair = {
@@ -1776,7 +1776,7 @@ A59_ideas = {
 		production_efficiency = 0.1
 	}
 	A59_strengthen_the_karnvord_river_trade = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -1884,7 +1884,7 @@ A72_ideas = {
 		global_manpower_modifier = 0.1
 	}
 	A72_the_grand_city_of_arannen = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A72_the_guns_of_arannen = {
 		artillery_cost = -0.1
@@ -1918,7 +1918,7 @@ A79_ideas = {
 	free = yes
 
 	A79_reconstitute_reconstruct_repatriate = {
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	A79_all_small_artillerists = {
 		backrow_artillery_damage = 0.15
@@ -2063,7 +2063,7 @@ A92_ideas = {
 	}
 	A92_garden_of_the_empire = {
 		prestige = 0.5
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 
@@ -2128,7 +2128,7 @@ B02_ideas = {
 		land_morale = 0.1
 	}
 	B02_bluetusk_reforms = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	B02_heroes_of_the_greentide = {
 		prestige_decay = -0.01
@@ -2407,7 +2407,7 @@ F23_ideas = {
 	}
 	F23_steam_power = { #Steam Power
 		innovativeness_gain = 0.5
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 
@@ -2428,7 +2428,7 @@ F24_ideas = {
 	free = yes		#will be added at load.
 
 	F24_brasa_abadazar = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	F24_eternal_home = { 
         hostile_attrition = 1
@@ -2525,7 +2525,7 @@ F38_ideas = {
 		global_missionary_strength = 0.03
 	}
 	F38_empire_of_palaces_and_temples = {
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost = -0.1
 	}
 	F38_from_ashes_the_phoenix_legion_rises = {
@@ -2548,7 +2548,7 @@ F38_ideas = {
 Z07_ideas = {
 	start = {
 		fort_maintenance_modifier = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	bonus = {
@@ -2630,7 +2630,7 @@ A62_ideas = {
 A35_ideas = {
 	start = {
 		technology_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		defensiveness = 0.1
@@ -2692,7 +2692,7 @@ A81_ideas = {
 		improve_relation_modifier = 0.2
 	}
 	A81_giberd_civil_engineering_academy = {
-		development_cost = -0.1
+		development_cost = -0.05
 		build_time = -0.15
 	}
 	A81_golden_giberdi = {
@@ -2750,7 +2750,7 @@ A93_ideas = {
 A94_ideas = {
 	start = {
 		diplomats = 1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		legitimacy = 1
@@ -2805,7 +2805,7 @@ A95_ideas = {
 		diplomats = 1
 	}
 	A95_mastery_of_the_riverways = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A95_defenders_of_the_lake = {
 		land_forcelimit_modifier = 0.15
@@ -2922,7 +2922,7 @@ Z09_ideas = {
 		advisor_cost = -0.1
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = Z09
@@ -3037,7 +3037,7 @@ Z11_ideas = {
 Z13_ideas = {
 	start = {
 		may_perform_slave_raid = yes
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	bonus = {
 		global_ship_trade_power = 0.2
@@ -3491,7 +3491,7 @@ Z24_ideas = {
 # Dinesck
 Z25_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		defensiveness = 0.2 # It's flag is a fancy looking fort
 	}
 
@@ -3788,7 +3788,7 @@ Z35_ideas = {
 	free = yes
 
 	Z35_grape_corvee = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	Z35_knights_rosande = {
 		cavalry_power = 0.15
@@ -3840,7 +3840,7 @@ Z36_ideas = {
 		global_tax_modifier = 0.1
 	}
 	Z36_castanorian_city_revival = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z36_dwarven_artificers_guild = {
 		mil_tech_cost_modifier = -0.1
@@ -4043,7 +4043,7 @@ Z53_ideas = {
 		diplomatic_reputation = 1
 	}
 	Z53_pacification_of_the_beast = {
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	Z53_defensive_mentality = {
 		defensiveness = 0.2
@@ -4164,7 +4164,7 @@ J32_ideas = {
 		infantry_power = 0.1
 	}
 	J32_sinking_swamps = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	J32_layered_defences = {
 		fort_maintenance_modifier = -0.15
@@ -4406,7 +4406,7 @@ B35_ideas = {
 		land_forcelimit_modifier = 0.15
 	}
 	B35_army_retirement_package = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	B35_march_of_the_5th_legion_of_valour = {
 		fire_damage_received = -0.15
@@ -4548,7 +4548,7 @@ B42_ideas = {
 		global_spy_defence = 0.2
 	}
 	B42_bountiful_new_lands = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	old_ways_forest_goblins_the_other_goblins = {
 		idea_cost = -0.1
@@ -4590,7 +4590,7 @@ B42_1984_ideas = {
 		global_spy_defence = 0.2
 	}
 	B42_bountiful_new_lands = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	old_ways_forest_goblins_the_other_goblins = {
 		idea_cost = -0.1
@@ -4757,7 +4757,7 @@ B49_ideas = {
 		global_missionary_strength = 0.02
 	}
 	B49_rebuilding_the_homestead_act = {
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	B49_mercantile_espionage = {
 		spy_offence = 0.20
@@ -5005,7 +5005,7 @@ B66_ideas = {
 		production_efficiency = 0.10
 	}
 	B66_the_riverlands = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	B66_never_to_fall_again = {
 		land_morale = 0.10
@@ -5032,7 +5032,7 @@ Z38_ideas = {
 		stability_cost_modifier = -0.15
 	}
 	Z38_dragonheight_undercities = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z38_centralize_the_dragon_cult = {
 		tolerance_own = 1.0
@@ -5097,7 +5097,7 @@ Z39_ideas = {
 #Nathalaire
 A74_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		privateer_efficiency = 0.20
 	}
 	bonus = {
@@ -5269,7 +5269,7 @@ G04_ideas = {
 	free = yes # will be added at load
 
 	G04_forest_huts = { # "They build stuff in the trees, like Ewok
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G04_blood_monsters = { # Our bretheren are trained in fighting Cheshoshi, we fight Bloodfeeders who are scarier, so our braves are better (they're not)
 		shock_damage_received = -0.1
@@ -5321,7 +5321,7 @@ G05_ideas = {
 		innovativeness_gain = 0.25
 	}
 	G05_sella_irrigation = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G05_festival_of_imarel = {
 		inflation_reduction = 0.1
@@ -5503,7 +5503,7 @@ U52_ideas = {
 		naval_morale = 0.1
 	}
 	U52_the_realm_of_the_fog = {
-		development_cost = -0.05
+		development_cost = -0.025
 		hostile_attrition = 1
 	}
 	U52_the_bride_of_lencenor = {
@@ -5631,7 +5631,7 @@ G42_ideas = {
 		infantry_power = 0.1
 	}
 	G42_taming_of_the_wetlands = { # They drain the wetlands somewhat
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	G42_ynnsmouth_settlement = { # Ynnsmouth Grew to be one of the most important ports in Trollsbay, being used to import and export goods the Ynn and beyond
 		global_trade_power = 0.1
@@ -5666,7 +5666,7 @@ G52_ideas = {
 		manpower_in_true_faith_provinces = 0.20
 	}
 	G52_revive_the_eisphorath = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G52_the_amytoli = {
 		fort_maintenance_modifier = -0.15
@@ -5723,7 +5723,7 @@ G00_ideas = {
 
 G63_ideas = {
 	start = {
-		development_cost = -0.10 #New ideas always welcome
+		development_cost = -0.05 #New ideas always welcome
 		ae_impact = -0.1 #We wish to consolidate the Mteibhar peoples.
 	}
 	
@@ -5770,7 +5770,7 @@ G63_ideas = {
 H22_ideas = {
 	start = {
 		colonists = 1
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	bonus = {
 		global_trade_power = 0.1
@@ -6021,7 +6021,7 @@ Z44_ideas = {
 #Tellum
 A86_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		diplomats = 1
 	}
 	bonus = {
@@ -6259,7 +6259,7 @@ F47_ideas = {
 		merc_maintenance_modifier = -0.15
 	}
 	F47_isolation_entrenched = {
-		development_cost = -0.05
+		development_cost = -0.025
 		reform_progress_growth = 0.1
 	}
 	F47_the_great_gate_batteries = {
@@ -6303,7 +6303,7 @@ H67_ideas = {
 		own_coast_naval_combat_bonus = 1
 	}
 	H67_western_garden = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 }
 
@@ -6372,7 +6372,7 @@ A16_ideas = {
 		global_unrest = -2
 	}	
 	A16_urban_centres_of_lencenor = { # Urban Centers of Lencenor. Wineport was founded as a fortified trading outpost of the Damerian Republic. Thanks to good relations with the surrounding Lencori tribe (particularly the Sormanni and Cingeti) it became a bustling city and a center of commerce. After the fall of the Republic, the city saw many extensions, be it under Lorenan or when the elves arrived.
-		development_cost = -0.05
+		development_cost = -0.025
 		production_efficiency = 0.05 
 	}
 	A16_the_rubenairey_oath = { # The Rubenairey Oath. The Rubenairey Oath is an oath that merchants and Wine Watchers  serving the League swear. The name of the oath comes from the deep red color of uniforms of Wine Watchers (reminiscent of the color of the famous Rubenaire Red), which were bought for exorbitant prices from Redglades.
@@ -6500,7 +6500,7 @@ I02_ideas = {
 		core_creation = -0.15
 	}
 	I02_expansion_of_midjurdr_kralt = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	I02_as_unyielding_as_quartz = {
 		war_exhaustion = -0.03
@@ -6654,7 +6654,7 @@ I06_ideas = {
 		leader_land_manuever = 2
 	}
 	I06_industrial_beginnings = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	I06_network_connections = {
 		merchants = 1
@@ -7011,7 +7011,7 @@ I15_ideas = {
 	}
 	I15_the_great_banjeay_seal_of_approval = {
 		global_unrest = -1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	I15_the_work_curse = {		 
 		build_time = -0.1
@@ -7040,7 +7040,7 @@ I16_ideas = {
 	free = yes
 
 	I16_krakdhum_gheled = {
-		development_cost = -0.05
+		development_cost = -0.025
 		prestige = 1
 	}
 	I16_hearts_of_fire = {
@@ -7272,7 +7272,7 @@ I22_ideas = {
 	free = yes
 
 	I22_eastern_capital_of_the_empire = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	I22_pride_of_the_jade_mines = {
 		stability_cost_modifier = -0.15
@@ -7396,7 +7396,7 @@ I24_ideas = {
 		vassal_forcelimit_bonus = 0.5
 	}
 	I24_hearth_and_hold = {
-		development_cost = -0.2
+		development_cost = -0.1
 	}
 	I24_udreks_legacy = {
 		diplomatic_reputation = 1
@@ -8551,7 +8551,7 @@ Z54_ideas = {
 		harsh_treatment_cost = -0.2
 	}
 	Z54_reforge_deepwoods = {		# Reforge Deepwoods - After defeating fey and their pet emerald orcs, pure orcs started slowly cut down Deepwoods, building their cities from wood and stone there.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z54_forest_roads = {			# To enhance communications among settlements, orcs started building roads inside deepwoods
 		movement_speed = 0.15
@@ -8632,7 +8632,7 @@ Z87_ideas = {
 		yearly_corruption = -0.1
 	}
 	Z87_to_each_according_to_their_need = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z87_faerie_ring_councils = {
 		free_adm_policy = 1
@@ -8803,7 +8803,7 @@ B31_ideas = {
 		global_unrest = -2
 	}
 	B31_wealth_of_castanor = {		# Inner Castanor is rather wealthy
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -8951,7 +8951,7 @@ R39_ideas = {
         heir_chance = 0.5
     }
     R39_we_built_this_city = { #they built sramaya into the metropolis it became
-        development_cost = -0.10
+        development_cost = -0.05
     }
     R39_custodian_of_the_great_river = { # same as bhuvauri will be, caused the owned the same land lmao.
         global_trade_power = 0.15
@@ -9127,7 +9127,7 @@ R20_ideas = {
 #Keyattordha
 R23_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		garrison_size = 0.25
 	}
 	bonus = {
@@ -9531,7 +9531,7 @@ R05_ideas = {
 		army_tradition = 0.5
 	}
 	R05_dedications = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R05_oracle_agents = {
 		spy_offence = 0.25
@@ -9876,7 +9876,7 @@ R75_ideas = {
 		shock_damage_received = -0.1
 	}
 	R75_three_lives_of_sarisung = {
-		development_cost = -0.05
+		development_cost = -0.025
 		legitimacy = 0.5
 	}
 	R75_neverending_contest = {
@@ -10104,7 +10104,7 @@ R11_ideas = {
 		production_efficiency = 0.10
 	}
 	R11_a_four_season_realm = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R11_the_godswall_tower = {
 		adventurers_loyalty_modifier = 0.10
@@ -10137,7 +10137,7 @@ R12_ideas = {
 		global_religious_conversion_resistance = +0.5
 	}
 	R12_dance_of_the_harvest_moon = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R12_siege_of_nakara = {
 		defensiveness = 0.15
@@ -10210,7 +10210,7 @@ G97_ideas = {
 		horde_unity = 1
 	}
 	G97_port_cities_of_tor_nayyi = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G97_bateman_process = {
 		artillery_power = 0.1
@@ -10262,7 +10262,7 @@ F52_ideas = {
 		land_morale = 0.1
 	}
 	F52_the_flooding_of_the_suran = {
-		development_cost = -0.2
+		development_cost = -0.1
 	}
 	F52_the_magi_of_bulwar = {
 		all_power_cost = -0.025
@@ -10302,7 +10302,7 @@ Z57_ideas = {
 		advisor_cost = -0.1
 	}
 	Z57_restore_surani_irrigation_systems = {	# Gnolls, Sun Elves and our recent invasion devastated the Suran Valley. However, with peace restores in Bulwar we can focus on developing it.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -10419,7 +10419,7 @@ A57_ideas = {
 		leader_land_manuever = 1
 	}
 	A57_bordercliff_charter = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A57_black_and_white_plaid = {
 		diplomatic_reputation = 1
@@ -10538,7 +10538,7 @@ A78_ideas = {
 		global_colonial_growth = 15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -10645,7 +10645,7 @@ Z45_ideas = {
 		num_accepted_cultures = 2
 	}
 	Z45_wudhal_privileges = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z45_union_of_flame_and_throne = {
 		tolerance_heathen = 2
@@ -10693,7 +10693,7 @@ Z23_ideas = {
 		spy_offence = 0.20
 	}
 	Z23_a_new_dawn = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 }
 
@@ -10833,7 +10833,7 @@ B36_ideas = {
 		war_exhaustion = -0.03
 	}
 	B36_the_hold_of_the_griffon_king = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	B36_griffon_riders_of_cannor = {
 		cavalry_power = 0.20
@@ -10872,7 +10872,7 @@ G90_ideas = {
 		advisor_pool = 1
 	}
 	G90_basalt_pillars = { # Island has basalt pillars, dwarves at home in environment and build a quasi-hold in the stone
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G90_protected_harbour = { # Asraport harbor has unique system. trade done by pully system that brings goods out of ships onto the cliffside harbor
 		global_prov_trade_power_modifier = 0.1
@@ -10909,7 +10909,7 @@ H76_ideas = {
 	free = yes
 
 	H76_great_clast_shafts_of_arg_ordstun = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H76_formation_of_the_gromdhal_lapidary_guild = {
 		inflation_reduction = 0.05
@@ -11097,7 +11097,7 @@ Y44_ideas = {
 		global_unrest = -2 #The landscape of Shanyutian, filled with picturesque flocks of waterfowl flying around, worn down mountains tiredly reaching for the skies, and tightly packed rice paddies irridescent in the sun and sparkling with the mottled coats of masses of eels, is said to be among the the prettiest places under heaven
 	}
 	bonus = {
-		development_cost = -0.1 #Masters at shaping wetlands and rivers alike to their benefit
+		development_cost = -0.05 #Masters at shaping wetlands and rivers alike to their benefit
 	}
 
 	trigger = {
@@ -11160,7 +11160,7 @@ Y52_ideas = {
 	}
 	Y52_fighting_the_floods = { #Semphrerong sits in wetlands that are frequently flooded by the Kharunyana. Its people have often tried to train the marshes that surround their city, but after several decades the river would again wash away the levies during some particularly heavy monsoons.
 		build_cost = -0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	Y52_cling_to_the_successful = { #Due to the chaos around Semphrerong, their people cling to any leader who is remotely successful. And so the republic is used to frequent re-elections when times are good, or even when times are hard
 		reelection_cost = -0.15
@@ -11495,7 +11495,7 @@ H47_ideas = {
 		war_exhaustion = -0.03
 	}
 	J01_amber_phoenix = {
-		development_cost = -0.05
+		development_cost = -0.025
 		build_time = -0.1
 	}
 	J01_northern_universities = {
@@ -11718,7 +11718,7 @@ H47_ideas = {
 		cav_to_inf_ratio = 0.3
 	}
 	J07_city_of_refugees = {
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost = -0.05
 	}
 	J07_the_stained_castle = {
@@ -11768,7 +11768,7 @@ H47_ideas = {
 		prestige = 1
 	}
 	J08_rallypoint_square = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 
@@ -11802,7 +11802,7 @@ H47_ideas = {
 		fire_damage = 0.05
 	}
 	J09_westfort = {
-		development_cost = -0.05
+		development_cost = -0.025
 		defensiveness = 0.05
 	}
 	J09_westfort_academy = {
@@ -11852,7 +11852,7 @@ H47_ideas = {
  Qarshtuluu_ideas = {
 	start = {
 		prestige = 1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		global_tax_modifier = 0.1
@@ -11911,7 +11911,7 @@ H47_ideas = {
 	}
 	J13_a_rising_power = {
 		global_tax_modifier = 0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	J13_children_of_ash_and_glass = {
 		idea_cost = -0.05
@@ -12033,7 +12033,7 @@ H47_ideas = {
 		shock_damage = 0.1
 	}
 	J16_the_sprawl = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	J16_land_of_the_free = {
 		legitimacy = 1
@@ -12129,7 +12129,7 @@ H47_ideas = {
  J19_ideas = {
 	start = {
 		candidate_random_bonus = 1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	bonus = {
 		diplomatic_reputation = 1
@@ -12187,7 +12187,7 @@ H47_ideas = {
 		global_trade_power = 0.1
 	}
 	J20_rising_from_the_ashes = {
-		development_cost = -0.075
+		development_cost = -0.0375
 	}
 	J20_tower_of_freedom = {
 		diplomatic_upkeep = 1
@@ -12293,7 +12293,7 @@ H47_ideas = {
 	free = yes		#will be added at load.
 
 	J23_abundant_fertilizer = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	J23_he_of_the_horizon = {
 		build_cost = -0.1
@@ -12331,7 +12331,7 @@ H47_ideas = {
 
 	J24_rebuilding_the_west_end = {
 		build_cost = -0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	J24_zabyostlaric_trade_ship = {
 		ship_power_propagation = 0.2
@@ -12496,7 +12496,7 @@ H47_ideas = {
 		global_unrest = -1
 	}
 	J28_rebuilding_the_vineyards = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	J28_the_lords_militia = {
 		discipline = 0.025
@@ -12603,7 +12603,7 @@ H47_ideas = {
 		land_maintenance_modifier = -0.1
 	}
 	J31_new_blood = {
-		development_cost = -0.075
+		development_cost = -0.0375
 	}
 	J31_between_a_rock_and_a_hard_place = {
 		diplomatic_reputation = 1
@@ -12761,7 +12761,7 @@ H47_ideas = {
 		stability_cost_modifier = -0.2
 	}
 	J52_civilize_nuzurbokh = {
-		development_cost = -0.1
+		development_cost = -0.05
 		global_institution_spread = 0.1
 	}
 	J52_workshops_enuuk = {
@@ -13400,7 +13400,7 @@ J53_ideas = {
 		prestige = 1
 	}
 	I91_building_an_empire = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	I91_new_centaurs_legion = {
 		discipline = 0.03
@@ -14383,7 +14383,7 @@ G33_ideas = {
 		global_own_trade_power = 0.15
 	}
 	G33_the_bridge_town = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G33_the_paddleboard_knights = {
 		merc_maintenance_modifier = -0.2
@@ -14632,7 +14632,7 @@ G38_ideas = {
 		envoy_travel_time = -0.15
 	}
 	G38_tyerna_krarh = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G38_home_of_the_exiled_poet = {
 		idea_cost = -0.1
@@ -14679,7 +14679,7 @@ G35_ideas = {
 		reduced_liberty_desire = 10
 	}
 	G35_great_fire_of_arverynn = { #Drozmagog once set Arverynn on fire but it was rebuilt
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G35_imperial_functionaries = { #Functionaries from the Ynnic Empire still help with Arverynn's administration
 		governing_capacity_modifier = 0.1
@@ -14917,7 +14917,7 @@ H27_ideas = {
 	}
 	H27_great_works_of_imperial_architecture = {
 		build_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H27_champion_of_the_ynn = {
 		army_tradition_decay = -0.01
@@ -15023,7 +15023,7 @@ G43_ideas = {
 G45_ideas = {
 	start = {
 		stability_cost_modifier = -0.10 # communal identity
-		development_cost = -0.1 # Replacing tribal_development_growth
+		development_cost = -0.05 # Replacing tribal_development_growth
 	}
 
 	bonus = {
@@ -15084,7 +15084,7 @@ H55_ideas = {
 	}
 	H55_settling_in = { #Settling into their new homes after being driven from Cannor by war
 		colonists = 1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	H55_pipers_puff = { #New strain of tobacco made from mixing Cannorian and Ynnic strains
 		global_trade_goods_size_modifier = 0.1
@@ -15124,7 +15124,7 @@ H45_ideas = {
 		global_missionary_strength = 0.02
 	}
 	H45_the_begga_community_of_selocshana = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H45_begga_circles = {
 		global_autonomy = -0.025
@@ -15178,7 +15178,7 @@ H35_ideas = {
 		manpower_recovery_speed = 0.05
 	}
 	H35_the_call_of_corin = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H35_all_men_are_equal_under_corin = {
 		legitimacy = 1
@@ -15219,7 +15219,7 @@ F56_ideas = {
 	}
 	F56_the_garden_fortress = {
 		defensiveness = 0.1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	F56_chainbreaker_tactics = {
 		galley_power = 0.1
@@ -15402,7 +15402,7 @@ H65_ideas = {
 #Tiru Moine
 H49_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		global_tax_modifier = 0.1
 	}
 	bonus = {
@@ -15539,7 +15539,7 @@ G96_ideas = {
 		stability_cost_modifier = -0.10
 	}
 	G96_urban_villages = { #There are not many villages more small urban cities
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	G96_new_green_farming = { #Bring orcs so that halflings will not be serfs
 		production_efficiency = 0.10
@@ -15585,7 +15585,7 @@ G91_ideas = {
 		mercenary_manpower= 0.10
 	}
 	G91_a_rising_metropolis = {
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	G91_the_isobelin_stock_exchange = {
 		global_trade_power = 0.20
@@ -15837,7 +15837,7 @@ H84_ideas = {
 	}
 	H84_idea_6 = {
 		production_efficiency = 0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	H84_idea_7 = {
 		candidate_random_bonus = 1
@@ -16030,7 +16030,7 @@ U11_ideas = {
 		#allowed_marine_fraction = 0.1 - this should be done via missions
 	}
 	U11_victims_of_the_orcs = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	U11_trade_not_war = {
 		global_trade_power = 0.1
@@ -16137,7 +16137,7 @@ H93_ideas = {
 		land_forcelimit_modifier = 0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -16182,7 +16182,7 @@ H88_ideas = {
 		land_forcelimit_modifier = 0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -16227,7 +16227,7 @@ H92_ideas = {
 		land_forcelimit_modifier = 0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -16274,7 +16274,7 @@ H74_ideas = {
 		nobles_loyalty_modifier = 0.1
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -16324,7 +16324,7 @@ I98_ideas = {
 	free = yes
 
 	I98_explosive_construction = {
-		development_cost = -0.1
+		development_cost = -0.05
 		build_time = -0.05
 	}
 	I98_blazing_the_trail = {
@@ -16367,7 +16367,7 @@ I99_ideas = {
 	free = yes
 
 	I99_jazhobedin = {
-		development_cost = -0.15 #massive shanty towns, Jazhobedin "great towns"
+		development_cost = -0.075 #massive shanty towns, Jazhobedin "great towns"
 	}
 	I99_courage_of_the_horde = { #courage of the horde
 		land_morale = 0.1
@@ -16801,7 +16801,7 @@ Y30_ideas = { #Aoshan
 #Anjiang ideas (Safe River)
 Y04_ideas = { #The highest population city of Yanszin (the heart of the Yan). They produce much of the food within the League. At the same time they are the most religious. High Philosophy gained much of a foothold within this land and it is often a central point of discission within daily life and the old high god temples form a central place in society even moreso than in many other cities of Yanshen.
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		global_tax_modifier = 0.1
 	}
 	bonus = {
@@ -17287,7 +17287,7 @@ Y98_ideas = { #Bird Rider Yanshen, big, beefy, expansionist empire, NotQing
 Y19_ideas = { #The greatest city of Yanshen and site of the largest high gods temple found
 	start = {
 		idea_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		trade_efficiency = 0.1
@@ -17348,7 +17348,7 @@ Y63_ideas = {
 		production_efficiency = 0.1
 	}
 	Y63_bring_the_lost_home = { #A call for the dwarves scattered throughout Haless in small communities to come to Verkal Ozovar
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	Y63_scions_of_gronstunad = { #Gronstunad was the greatest hold in the east, and Verkal Ozovar is its heir
 		prestige = 1
@@ -17575,7 +17575,7 @@ Y23_ideas = {
 Y05_ideas = {
 	start = {
 		female_advisor_chance = 0.4
-		development_cost = -0.1
+		development_cost = -0.05
 		global_manpower_modifier = 0.1
 	}
 
@@ -18111,7 +18111,7 @@ Y18_ideas = {
 	free = yes
 
 	Y18_the_auspicious_daughter = { #Founded by settlers from ancient Tianlou, grew to become the kingdom of Zishubi
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Y18_lizicheng = { #The old palace of Zishubi, converted into a house of knowledge
 		technology_cost = -0.05
@@ -18263,7 +18263,7 @@ U06_ideas = {
 #Khasa
 F57_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		land_morale = 0.1
 	}
 	bonus = {
@@ -18530,7 +18530,7 @@ Y55_ideas = {
 	}
 
 	Y55_the_hermit_civilization = { #The majority of citizens in Khabtei Teleni live their entire lives inside of the massive 12-sided forts that are dotted along the river, and inside these forts the people have developed large self sufficient cities. The people know that there is limited space in these fortresses, and use every single inch to its maximum potential.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Y55_memories_of_the_aphich_war = { #the name of the civil war(meaning noble war) that raged in the nation for 20 years after the collapse of Jaher's empire, where the nobility was fed up with the weak king's inability to lead and sieged the capital for 2 decades. Finally, after one of the generals made a deal with the nobility, they entered the capital and imprisoned the royal family before setting up a republic where every term a qualified leader was elected to help the people, and this republic persists to this day.
 		candidate_random_bonus = 1
@@ -18788,7 +18788,7 @@ Y45_ideas = {
 		leader_land_shock = 1
 	}
 	Y45_peasant_alchemy = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Y45_the_art_of_ruling = { #masters of Jinhumiao are different from other masters in that the ones who lead are more administrative leaders instead of being a powerful fighter
 		adm_tech_cost_modifier = -0.05
@@ -18956,7 +18956,7 @@ H01_ideas = {
 		global_trade_goods_size_modifier = 0.1
 	}
 	H01_grand_conservatory = { #spring lasts all year under this grand complex, collection of plants from across the world brought here. useful plants then introduced to farms
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H01_first_among_ruinborn = { #same as original
 		legitimacy = 1
@@ -18990,7 +18990,7 @@ H04_ideas = {
 		cavalry_power = 0.2
 	}
 	H04_fields_of_elders = { #dead buried in the fields around the precursor relics, fields abloom with numerous flowers
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H04_manaron_court_of_nobles = { #nobility of Eordand plot to overthrow status quo of seasonal clerics in famous building named after Manaron Goldtree
 		global_unrest = -1
@@ -19035,7 +19035,7 @@ H05_ideas = {
 		merchants = 1
 	}
 	H05_metereological_society = { #study and control of the weather allows for predictable and favorable conditions
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H05_gateway_to_glorelthir = { #port for Cannorians or other traders entering Eordand venturing north, many down for luck sailors
 		mercenary_cost = -0.1
@@ -19392,7 +19392,7 @@ H59_ideas = {
 		prestige = 1
 	}
 	H59_anbenncoster_influence = { #Chipped Tooth Company was based in Anbenncost and many half-orcs were born there. Half-orcs built their cities in a similar style.
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost = -0.1
 	}
 	H59_common_bilingualism = { #half-orcs were the first settlers to become fluent in ynnic language as many of them lived among ruinborn as mercenaries
@@ -19535,7 +19535,7 @@ A55_ideas = {
 A61_ideas = {
 	start = {
 		diplomatic_reputation = 2
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		global_tax_modifier = 0.1
@@ -19681,7 +19681,7 @@ A82_ideas = {
 		leader_naval_fire = 2
 	}
 	A82_rise_of_napesbay = { #Napesbay growing into a major port for colonial trade
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -19704,7 +19704,7 @@ A42_ideas = {
 		global_tax_modifier = 0.05
 	}
 	A42_founding_silvelar = { #people in a small hilly town find silver, other surrounding towns find silver, they gradually merge into one larger urban city. Comes to succeed the feudal lords and become a free city, surpassing the county.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A42_silver_spires_of_the_silver_moon = { #big temple to the dame famous for its ?silver? spires. Had an elf priest build it up from a simple temple to a grand cathedral for over 3 hundred years
 		build_cost = -0.1
@@ -19766,7 +19766,7 @@ F27_ideas = {
 #Bulwar
 F39_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		recover_army_morale_speed = 0.10
 	}
 	bonus = {
@@ -19829,7 +19829,7 @@ U20_ideas = {
 		caravan_power = 0.2
 	}
 	U20_the_erlian_natu = { #Lots of empty lands following the fight against Zokka
-		development_cost = -0.1
+		development_cost = -0.05
 		global_manpower_modifier = 0.05
 	}
 	U20_the_sun_shield = { #The legitimacy from the new Human akalate came from their renewed efforts to fight back the heathens and heretics of the Salahad
@@ -19858,7 +19858,7 @@ F30_ideas = {
 		cavalry_shock = 0.25
 	}
 	F30_dryland_farming = { #kumarkand means farmland, as such they know a thing or two about farming, and especially farming in dry climates
-		development_cost = -0.05
+		development_cost = -0.025
 		global_manpower_modifier = 0.1
 	}
 	F30_kumarkandi_draft_horse = { #a favored workhorse in bulwar that?s endlessly stubborn and tough
@@ -20065,7 +20065,7 @@ R42_ideas = {
 		improve_relation_modifier = 0.2
 	}
 	R42_the_uses_of_dung = { # The Tudhinai do not waste any of their animals' excrement, rather, it is extremely valuable as fertiziler to help their arid land support some crops, and as a fuel-source to keep fires going against the night's chill
-		development_cost = -0.05
+		development_cost = -0.025
 		global_supply_limit_modifier = 0.20
 	}
 	R42_the_beef_eaters_brigade = { # One of the more peculiar sights in the Ruin Kingdoms' valiant, doomed, defense against the Command was a single brigade of Tudhinai, who had come to join the war effort for unclear reasons. They were distnctive for the copious amounts of beef jerky they had brought with them from their homeland, and their unexpectedly-fierce fighting spirit
@@ -20364,7 +20364,7 @@ F36_ideas = {
 		land_forcelimit_modifier = 0.2
 	}
 	bonus = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -20483,7 +20483,7 @@ H61_ideas = {
 		global_institution_spread = 0.2
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -20562,7 +20562,7 @@ U19_ideas = {
 		recover_army_morale_speed = 0.15
 	}
 	bonus = {
-		development_cost = -0.10 
+		development_cost = -0.05 
 	}
 
 	trigger = {
@@ -20596,7 +20596,7 @@ U19_ideas = {
 #Baharkand
 baharkand_ideas = {
 	start = {
-		development_cost = -0.10		 
+		development_cost = -0.05		 
 		inflation_reduction = 0.10 		
 	}
 	bonus = {
@@ -20682,7 +20682,7 @@ Y86_ideas = {
 		advisor_pool = 2
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = Y86
@@ -20775,7 +20775,7 @@ Z63_ideas = {
 		global_trade_goods_size_modifier = 0.10
 	}
 	Z63_settling_the_dust = { #Building up Thidinkai after centuries of feuding warlords
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z63_power_in_unity = { #While ferociously independent disunited, as a united front the Kai are even more terrifying
 		land_morale = 0.1
@@ -20866,7 +20866,7 @@ Z65_ideas = {
 		global_unrest = -2
 	}
 	Z65_growth_of_the_yanhe = { #Population boom causing the cities along the Yanhe to swiftly rise in population
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z65_yuanmaoyi_guilds = { #Government liscenced merchant guilds
 		trade_efficiency = 0.15
@@ -21046,7 +21046,7 @@ Y46_ideas = {
 		general_cost = -0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = Y46
@@ -21179,7 +21179,7 @@ H13_ideas = {
 		leader_siege = 1
 	}
 	H13_permafrost_to_harvest = { #this once frozen and desolate land has been thawed, a beacon of warmth and harvest festivals
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H13_intraeordand_settlements_ordinance = { #cannorians may settle in our lands but must renounce their country of origin
 		num_accepted_cultures = 1
@@ -21761,7 +21761,7 @@ R61_ideas = {
 		mercenary_discipline = 0.05
 	}
 	R61_sharupalas_palace = { #Unique palace developed around High Temple
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R61_mountain_climbing_and_desert_running = { #the land outside of Rayavhashapal is kinda shit, and so our adventurers are trained to survive the rough wilderness of the Paravimvata Mountains and the Marutha Desert
 		drill_gain_modifier = 0.5
@@ -21883,7 +21883,7 @@ R68_ideas = {
 	free = yes
 
 	R68_now_we_rebuild = { #rebuilding and restoring vimdatrong after conquest of it
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R68_volume_from_talent = { #most skilled artisans of the hobgobs
 		global_trade_goods_size_modifier = 0.1
@@ -22009,7 +22009,7 @@ A63_ideas = {
 		mercenary_discipline = 0.05
 	}
 	A63_calfhands_law = { #fire burns town, leads to zoning & safety laws
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A63_the_battlebull = { #bull used for cavalry
 		cavalry_shock = 0.25
@@ -22046,7 +22046,7 @@ H51_ideas = {
 	}
 	H51_new_home_for_new_people = {
 		global_colonial_growth = 20
-		development_cost = -0.05	
+		development_cost = -0.025	
 	}
 	H51_muroga_the_hunter = {
 		may_recruit_female_generals = yes
@@ -22530,7 +22530,7 @@ F81_ideas = {
 	free = yes
 
 	F81_western_migrations = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	F81_the_odd_hunt = {						
 		advisor_cost = -0.1
@@ -22742,7 +22742,7 @@ H73_ideas = {
 		global_supply_limit_modifier = 0.25 #To cook a drake, one often skewers it and roasts its chunks over a fire, proving tremendously difficult do to their size and the strength of their muscles. To overcome this, Skewered Drake have become masters at sharpening and crafting massive skewers to cook them and other beasts they come across upon. In fact, many orcs of the clan now carry these skewers around with them at all times when out traversing the Serpentspine, in numbers they are able to make camp with them by repurposing these skewers as palisades wherever they go.
 	}
 	H73_tools_of_the_trade = { #Tools of the Trade
-		development_cost = -0.1 #The toughness of a drake's scales can not be understated, it is no wonder then that they would make such excellent tools. A drake's diamond-hard scales can be fashioned into a multitude of things, such as armor, but most importantly into pickaxes, hammers, and shovels. These tools are capable of mining tough ores and rocks, and should these tools ever chip or break there will always be more scales in short time.
+		development_cost = -0.05 #The toughness of a drake's scales can not be understated, it is no wonder then that they would make such excellent tools. A drake's diamond-hard scales can be fashioned into a multitude of things, such as armor, but most importantly into pickaxes, hammers, and shovels. These tools are capable of mining tough ores and rocks, and should these tools ever chip or break there will always be more scales in short time.
 	}
 	H73_fight_night = { #Fight Night
 		global_tax_modifier = 0.1 #A regular sporting event held by the chieftains of the Skewered Drake, these so called 'Fight Nights' are where they pit two drakes up against each other in a battle to the death. To add to the fervor of the event, orcs are allowed to bet on the winner in the hopes of making quick coin. In the end, no matter who wins the fight or bets, the chieftain gets a cut of the pool and clan gets that much richer from it.
@@ -22872,7 +22872,7 @@ F50_ideas = {
 		caravan_power = 0.1
 	}
 	F50_hanging_cities_of_the_salahad = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -23171,7 +23171,7 @@ veykoda_ideas = { #veykodan tag if released as a client state or some other way,
 		war_exhaustion = -0.02
 	}
 	veykoda_new_towns = { #Veykodan lifestyle is shifting from the traditional tribal life to a more settled life in towns and cities, which are now springing up across the land
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	veykoda_the_settled_soul = { #veykodan religious beliefs speak of a dual soul in every person, while the old veykodans prefer the savage side of their soul, the veykodans who forged their new state see the value of the settled soul
 		global_trade_goods_size_modifier = 0.10
@@ -23181,7 +23181,7 @@ veykoda_ideas = { #veykodan tag if released as a client state or some other way,
 U22_ideas = { #veykodan formable
 	start = {
 		tolerance_own = 2 # proud of their traditions, and ynnics are adopting them now
-		development_cost = -0.10 #truly settled now
+		development_cost = -0.05 #truly settled now
 	}
 	bonus = {
 		governing_capacity_modifier = 0.10 #aim to directly control all of the ynn river valley
@@ -23270,7 +23270,7 @@ Y85_ideas = {
 		improve_relation_modifier = 0.25
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -23492,7 +23492,7 @@ Y76_ideas = {
 		land_morale = 0.1
 	}
 	Y76_villages_hidden_in_the_leaves = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Y76_feasts_for_the_dead = {
 		legitimacy = 1
@@ -23512,7 +23512,7 @@ Y76_ideas = {
 #Kudet Kai
 Y71_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		manpower_recovery_speed = 0.10
 	}
 	bonus = {
@@ -23597,7 +23597,7 @@ Y81_ideas = {
 	}
 	
 	bonus = {
-		development_cost = -0.05 # udan part of population is extremely familiar with living in the lupulan jungle
+		development_cost = -0.025 # udan part of population is extremely familiar with living in the lupulan jungle
 	}
 	
 	trigger = {
@@ -24269,7 +24269,7 @@ H38_ideas = {
 		free_adm_policy = 1
 	}
 	H38_the_heart_of_the_river = { #The name of our country translates to 'River Heart', and the river along our country's territory provides rich soil to build upon and create large cities reminiscient to the Bulwar of old.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H38_guiding_light_of_surakel = { #Zanlib, being one of the many nations situated at the Trollsbay, sought to improve their ships of old. With expert Zanlib craftsmen, we have dramatically improved the power of our heavy ships so that we can achieve dominance.
 		heavy_ship_power = 0.1
@@ -24280,7 +24280,7 @@ H38_ideas = {
 Y50_ideas = {
 	start = {
 		build_cost = -0.1 #Constant maintenance of one of the oldest and biggest bridges in Haless, along with the lake town that surrounds the island
-		development_cost = -0.10 #city state which is able to expand not just in land, but onto the river in which there has grown a second floating Phangban.
+		development_cost = -0.05 #city state which is able to expand not just in land, but onto the river in which there has grown a second floating Phangban.
 	}
 	bonus = {
 		innovativeness_gain = 0.33 #ideas deposited in the bridge temple are innovative
@@ -24443,7 +24443,7 @@ R80_ideas = {
 R81_ideas = {
 	start = {
 		reinforce_cost_modifier = -0.2 #The oppressive regimes and large quantities of resources allows the Jade March to cheaply reinforce their armies
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		manpower_recovery_speed = 0.2
@@ -24593,7 +24593,7 @@ L28_ideas = {
 		shock_damage = 0.1
 	}
 	L28_herding_the_waters = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	L28_hyeroglyphic_art = {
 		prestige = 1
@@ -24604,7 +24604,7 @@ L28_ideas = {
 A99_ideas = {
 	start = {
 		diplomatic_reputation = 1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		manpower_recovery_speed = 0.1
@@ -24906,7 +24906,7 @@ G30_ideas = {
 		hostile_attrition = 1
 	}
 	G30_good_duke_pjodorn = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G30_high_priest_in_exile = {
 		missionaries = 1
@@ -25114,7 +25114,7 @@ G62_ideas = { #Last 2 ideas made by @Ottokard#1942
 
 	G62_born_of_the_silken_harbor = {
 		production_efficiency = 0.1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	kheionai_cleaved_sea_galleycraft = {
 		galley_power = 0.1
@@ -25234,7 +25234,7 @@ G58_ideas = { #Made by @Ottokard#1942
 	free = yes
 
 	G58_building_tall = {
-		development_cost = -0.10 #
+		development_cost = -0.05 #
 		build_cost = -0.05
 	}
 	kheionai_cleaved_sea_galleycraft = {
@@ -25274,7 +25274,7 @@ G55_ideas = { #Made by @Ottokard#1942
 	free = yes
 
 	kheionai_development_of_the_city_state = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	G55_the_first_nekhei = {
 		prestige = 1
@@ -25361,7 +25361,7 @@ G57_ideas = { #Made by @Ottokard#1942 & @.Simetra
 		republican_tradition = 0.15
 	}
 	G57_the_farmers_guard = {
-		development_cost = -0.05
+		development_cost = -0.025
 		yearly_army_professionalism = 0.003
 	}
 	G57_the_nekheis_of_the_unshackled = {
@@ -25612,7 +25612,7 @@ Z04_ideas = {
 		war_exhaustion = -0.03
 	}
 	Z04_eastern_small_city = { #indlebury growing from the smallest of the free cities to one of the largest in the empire. Partly to a growing halfling populce that's catching up to the humans.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -25727,7 +25727,7 @@ H81_ideas = {
 		prestige = 1
 	}
 	H81_temple_of_crimson = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	H81_bala_karvash = {
 		morale_damage_received = -0.10
@@ -25840,7 +25840,7 @@ A83_ideas = {
 		trade_efficiency = 0.10
 	}
 	A83_the_aging_cycle = { #there will always be residents as long as elves age, to make up for this growing number the monastery must be constantly maintained and developed
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	A83_our_forebearers = { #elves venerate their forebearers and their stories, these old elves are the ancestors of many across cannor and tell grand stories of the past
 		tolerance_own = 1
@@ -25895,7 +25895,7 @@ A91_ideas = {
 		reinforce_speed = 0.1
 	}
 	A91_the_greenside_level = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -25943,7 +25943,7 @@ G02_ideas = {
 A76_ideas = {
 	start = {
 		global_ship_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	bonus = {
 		naval_forcelimit_modifier = 0.2
@@ -26026,7 +26026,7 @@ A54_ideas = {
 	}
 
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = A54 #Crothan
@@ -26193,7 +26193,7 @@ F72_ideas = {
 	free = yes
 
 	F72_a_people_reforged = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	F72_sacred_scrap_markets = { #The establishment of fixed markets where scrap is sold to the holy-smiths
 		church_power_modifier = 0.15
@@ -26334,7 +26334,7 @@ F54_ideas = {
 U27_ideas = { #Made by @Ottokard#1942
 	start = {
 		infantry_fire = 0.15 #they enthusiastically adopt guns
-		development_cost = -0.15 #a lot of "free" land
+		development_cost = -0.075 #a lot of "free" land
 	}
 	bonus = {
 		morale_damage_received = -0.10
@@ -26434,7 +26434,7 @@ L06_ideas = {
 		global_trade_goods_size_modifier = 0.1
 	}
 	L06_vyzemby_skylines = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	L06_nyanza_market = {
 		merchants = 1
@@ -26555,7 +26555,7 @@ S11_ideas = {
 		idea_cost = -0.1
 	}
 	S11_blackstone_ruins = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	tanizu_age_grades = {
 		global_manpower_modifier = 0.15
@@ -27098,7 +27098,7 @@ S16_ideas = {
 		inflation_reduction = 0.1
 	}
 	S16_out_with_the_slums = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S16_history_of_uwakilan_navy = {
 		allowed_marine_fraction = 0.10
@@ -27125,7 +27125,7 @@ S17_ideas = {
 	free = yes
 
 	S17_the_naught_war = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S17_free_thinking = {
 		adm_tech_cost_modifier = -0.1
@@ -27300,7 +27300,7 @@ S22_ideas = {
 		interest = -0.5
 	}
 	S22_mashaarqas_architecture = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S22_artifact_trade = {
 		caravan_power = 0.2
@@ -27497,7 +27497,7 @@ S71_ideas = {
 		naval_forcelimit_modifier = 0.25
 	}
 	S71_rise_and_renaissance = { #unity and prosperity makes good catalysts for a booming population and economy. New cities are built
-		development_cost = -0.10
+		development_cost = -0.05
 		build_cost = -0.10
 	}
 	S71_a_merchant_fleet = { #fahvanosy joining global trade, using its fleet around the world.
@@ -27796,7 +27796,7 @@ L39_ideas = {
 		all_estate_loyalty_equilibrium = 0.05
 	}
 	L39_urbanisation = {
-		development_cost = -0.05
+		development_cost = -0.025
 		production_efficiency = 0.05
 	}
 }
@@ -27848,7 +27848,7 @@ L45_ideas = {
 #Ananiltra
 L44_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		defensiveness = 0.15
 	}
 	bonus = {
@@ -28042,7 +28042,7 @@ L34_ideas = {
 		infantry_power = 0.10
 	}
 	L34_proper_allocation = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 }
 
@@ -28722,7 +28722,7 @@ F61_ideas = {
 U01_ideas = {
 	start = {
 		production_efficiency = 0.15
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	bonus = {
@@ -29144,7 +29144,7 @@ S25_ideas = {
 		diplomatic_upkeep = 1
 	}
 	S25_peace_of_the_right_bank = { #fetengoni has gone thru long stretches of its history without any kind of warfare, has lead to great degree of prosperity
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S25_great_fetengoni = { #was once really influential with a bunch of tributaries and vassals, still holds connections from that time
 		ae_impact = -0.1
@@ -29186,7 +29186,7 @@ L09_ideas = {
 		trade_efficiency = 0.05
 	}
 	L09_restore_the_ananoma = {	#Resettling their ananoma with vyzemby immigrants
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	L09_silver_coast_intrigues = {	#Dominating the Iron coast trade through underhanded means
 		spy_offence = 0.1
@@ -29311,7 +29311,7 @@ S77_ideas = {
 		global_missionary_strength = 0.02
 	}
 	S77_southern_cities = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S77_protect_our_coasts = {
 		naval_forcelimit_modifier = 0.25
@@ -29598,7 +29598,7 @@ A68_ideas = {
 A96_ideas = {
 	start = {
 		cavalry_power = 0.15
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	bonus = {
 		morale_damage_received = -0.10
@@ -29874,7 +29874,7 @@ A71_ideas = {
 		defensiveness = 0.1 #part of Widderoy River defenses in WotSK
 	}
 	bonus = {
-		development_cost = -0.1 #industrial hub in Vic3 era
+		development_cost = -0.05 #industrial hub in Vic3 era
 	}
 	trigger = {
 		tag = A71 #Greymill
@@ -29909,7 +29909,7 @@ A71_ideas = {
 #Shangra
 L83_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		reduced_liberty_desire_on_same_continent = 10
 	}
 	bonus = {
@@ -30196,7 +30196,7 @@ L30_ideas = {
 		fire_damage = 0.10
 	}
 	L30_breadbasket_of_sarhal = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	L30_rebuild_the_great_cities = {
 		build_cost = -0.1
@@ -30435,7 +30435,7 @@ L24_ideas = {
 	}
 	
 	L24_radi_su_er= {
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost=-0.05
 	}
 	
@@ -30719,7 +30719,7 @@ S50_ideas = {
 		hostile_attrition = 1
 	}
 	S50_deadfarm_no_longer = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -30898,7 +30898,7 @@ R98_ideas = {
 		allowed_marine_fraction = 0.25
 	}
 	R98_union_raghamidesh = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	R98_sarkhashabid_weapons_company = {
 		fire_damage = 0.1
@@ -30987,7 +30987,7 @@ L63_ideas = {
 		prestige_decay = -0.01
 	}
 	L63_bumbadada = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	L63_monks_of_ancestral_wisdom = {		
 		shock_damage = 0.1
@@ -31212,7 +31212,7 @@ S55_ideas = {
 		culture_conversion_cost = -0.2
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = S55
@@ -31414,7 +31414,7 @@ L70_ideas = {
 	
 	L70_adzalaz_river = {
 		caravan_power = 0.2
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	L70_araizary = {
 		global_tax_modifier = 0.1
@@ -31487,7 +31487,7 @@ L72_ideas = {
 	}
 	
 	bonus = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	
 	trigger = {
@@ -31578,7 +31578,7 @@ L84_ideas = {
 	free = yes
 	
 	L84_a_city_in_the_ruins = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	L84_the_great_temple_of_shalazar = {
 		diplomatic_reputation = 1
@@ -31767,7 +31767,7 @@ S15_ideas = {
 		galley_power = 0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}	
 	trigger = {
 		tag = S15 #Karashyr
@@ -31987,7 +31987,7 @@ Z83_ideas = {
 		production_efficiency = 0.1
 	}
 	Z83_a_frozen_wealth = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -32740,7 +32740,7 @@ G17_ideas = {
 		defensiveness = 0.1
 	}
 	G17_dendriform_architecture = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G17_cannorian_technology = {
 		production_efficiency = 0.05
@@ -32814,7 +32814,7 @@ G19_ideas = {
 		shock_damage_received = -0.1
 	}
 	G19_a_jungle_metropolis = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	G19_sails_of_skin_and_bone = {
 		global_ship_cost = -0.1
@@ -33019,7 +33019,7 @@ L94_ideas = {
 	}
 	L94_masters_of_adzashana = {
 		leader_land_manuever = 1
-		development_cost = -0.05
+		development_cost = -0.025
 
 	}
 	L94_throdaktaya = {
@@ -33194,7 +33194,7 @@ R82_ideas = {
 		inflation_reduction = 0.05
 	}
 	R82_end_of_an_era = {
-		development_cost = -0.05
+		development_cost = -0.025
 		mil_tech_cost_modifier = -0.05
 	}
 	R82_hidden_treasure = {
@@ -33263,7 +33263,7 @@ J84_ideas = {
 		idea_cost = -0.1
 	}
 	J84_the_taychendi_peace = { #no warfare means population growth
-		development_cost = -0.10
+		development_cost = -0.05
 		global_regiment_cost = -0.1
 	}
 	J84_an_army_of_millions = { #uses its huge population to its advantage
@@ -33600,14 +33600,14 @@ R64_ideas = {
 		improve_relation_modifier = 0.1
 	}
 	R64_our_new_home = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
 #Nanru Nakar
 J85_ideas = {
 	start = {
-		development_cost = -0.1
+		development_cost = -0.05
 		defensiveness = 0.2
 	}
 	bonus = {
@@ -33700,7 +33700,7 @@ B71_ideas = {
 		num_accepted_cultures = 2
 	}
 	B71_inherited_administration = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	B71_think_like_a_gnome = {
 		idea_cost = -0.1
@@ -34074,7 +34074,7 @@ L12_ideas = {
 		yearly_corruption = -0.1
 	}
 	L12_harmony_with_the_land = { #
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost = -0.05
 	}
 	L12_holding_to_our_faith = { #
@@ -34471,7 +34471,7 @@ L65_ideas = {
 		manpower_in_true_faith_provinces = 0.15
 	}
 	L65_order_of_rains = { # section of the semayebaka society that performs the holy duties of summoning the rains. The farm fields regularly receive rains with timetables scheduled months in advance, streamlined with an education system that produces masses of cloud priests. The result is very large crop yields, allowing even the poorest mengi to be well fed
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	L65_a_new_administration_for_a_new_empire = { # melakmengi creates a new bureaucratic state largely inspired by Rahen and Yanshen, which the state uses to weaken the old nobility and ultimately end Mengi feudalism in Madriamilak.
 		governing_capacity_modifier = 0.15
@@ -34509,7 +34509,7 @@ L40_ideas = {
 		land_morale = 0.1
 	}
 	L40_ananenas_rule = {
-		development_cost = -0.05
+		development_cost = -0.025
 		trade_efficiency = 0.05
 	}
 	L40_ashstriders_fortune = {
@@ -34957,7 +34957,7 @@ R63_ideas = {
 		harsh_treatment_cost = -0.25 
 	}
 	R63_a_new_home = { 
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -35905,7 +35905,7 @@ B21_ideas = {
 		advisor_pool = 1
 	}
 	B21_greater_bounties_than_battle = { 
-		development_cost = -0.05 
+		development_cost = -0.025 
 		global_unrest = -1
 	}
 	escanni_orc_tuladosh = {
@@ -36877,7 +36877,7 @@ Y80_ideas = {
 	
 	Y80_tree_towns = { #The Menek Poko really like the forest and its spirits, so they build their houses on the trees both to be resource efficient and as a sign of veneration to the forest, as they believe this way they are the closest to its spirits and the Lupuan.
 		build_cost = -0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	Y80_natures_advice = { #To seek the advice of the tree spirits, the Menek Poko put their heads inside tree holes and wait for the spirits' advice. Those who get answers are seen as blessed and are searched for as advisors.
 		same_culture_advisor_cost = -0.15
@@ -37344,7 +37344,7 @@ M01_ideas = {
 		global_unrest = -1
 		}
 	M01_blind_kings = {
-		development_cost = -0.05
+		development_cost = -0.025
 		global_prosperity_growth = 0.1
 	}
 	M01_glittering_gold = {
@@ -38371,7 +38371,7 @@ V09_ideas = {
 		land_attrition = -0.15
 	} 
 	V09_bounty_of_dead = { 
-		development_cost = -0.05
+		development_cost = -0.025
 	} 
 	V09_caravan_convoys = { 
 		movement_speed = 0.15
@@ -38732,7 +38732,7 @@ J93_ideas = {
 	}
 	
 	bonus = {
-		development_cost = -0.1 #We know the land by the back of our hands. We know all the methods to protect it from all extreme scenarios. This makes us the most efficient in and outside of Amadia. 
+		development_cost = -0.05 #We know the land by the back of our hands. We know all the methods to protect it from all extreme scenarios. This makes us the most efficient in and outside of Amadia. 
 	}
 	
 	trigger = {
@@ -38821,7 +38821,7 @@ Y38_ideas = {
     }
 
     bonus = {
-        development_cost = -0.1
+        development_cost = -0.05
     }
     trigger = {
         tag = Y38 #Bommak
@@ -39019,7 +39019,7 @@ Y34_ideas = {
     }
 
     Y34_present_and_future = {
-		development_cost = -0.05
+		development_cost = -0.025
 		war_exhaustion_cost = -0.25
     }
 
@@ -39073,7 +39073,7 @@ Y49_ideas = {
     }
 
     Y49_luxurious_xiaken = {
-        development_cost = -0.1
+        development_cost = -0.05
     }
 
 	Y49_to_the_grave = {
@@ -39725,7 +39725,7 @@ R84_ideas = {
 		monarch_lifespan = 0.2
 	}
 	R84_last_bastion = {
-		development_cost = -0.05
+		development_cost = -0.025
 		garrison_size = 0.15
 	}
 	R84_true_heirs = {
@@ -39808,7 +39808,7 @@ Z89_ideas = {
     }
 
     Z89_our_frozen_home = {
-        development_cost = -0.1
+        development_cost = -0.05
     }
 
     Z89_great_river_lakdalr = {
@@ -42246,7 +42246,7 @@ V12_ideas = {
 	}
 	
 	V12_the_suginpunze = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	
 	V12_shaping_of_gravity = {
@@ -42351,7 +42351,7 @@ V07_ideas = {
 	}
     
 	V07_rkamurn = {
-    	development_cost = -0.05
+    	development_cost = -0.025
 		morale_damage_received = -0.05
 	}
 }
@@ -42376,7 +42376,7 @@ V18_ideas = {
 	}
     
 	V18_a_wasteland_to_a_garden = {
-    	development_cost = -0.1
+    	development_cost = -0.05
 	}
     
 	V18_the_conclave_hall_of_ghevzenba = {
@@ -42425,7 +42425,7 @@ Y77_ideas = {
 		global_missionary_strength = 0.01
 	}
 	Y77_waterruns = { 
-		development_cost = -0.05
+		development_cost = -0.025
 		defensiveness = 0.1
 	}
 	Y77_honourbound_weapons = { 
@@ -42540,7 +42540,7 @@ V15_ideas = {
 	free = yes
 
 	V15_anardonga = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	V15_gate_to_gozengun = { 
@@ -42638,7 +42638,7 @@ H39_ideas = {
  		garrison_size = 0.25 
     } 
     H39_free_plantations = { 
-        development_cost = -0.1 
+        development_cost = -0.05 
     } 
     H39_cult_of_bramash_the_liberator = {  
         stability_cost_modifier = -0.2 
@@ -43650,7 +43650,7 @@ N43_ideas = {
         monarch_admin_power = 1
     }
     N43_architects_of_wonder = {
-        development_cost = -0.1
+        development_cost = -0.05
     }
     N43_leader_of_the_coalition = {
         naval_forcelimit_modifier = 0.25
@@ -43872,7 +43872,7 @@ B73_ideas = {
 	}
 	
 	B73_keystone_renaissance = { # Whilst Daromsfort has been besieged, occupied, and otherwise subjugated many times throughout its history, the Lenco-Damerian culture has never left the city. The Rasnico (Old Damerian word for Peasant-Like, being used for rugged) people of Daromsfort have never yielded culturally, and maintain strong local traditions to this day.
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	
 	B73_lencori_bureacracy = { #Daromas created the Antefactiores, a highly flexible and absolutist bureaucracy where titles would be given out to local representatives for their lifespan only, being inherited by the realm's leader upon death. Today this has morphed into a system of mostly meritocratic appointment, yet Daromasian hereditary titles still exist.
@@ -44469,7 +44469,7 @@ Z40_ideas = {
 		army_tradition = 0.5
 	}
 	Z40_the_purse_of_the_dove_duke = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	Z40_the_history_of_acromton = {
 		prestige = 0.5
@@ -45031,7 +45031,7 @@ N58_ideas = {
 		ship_durability = 0.05
 	}
 	N67_donyatabreken = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	N67_a_survival_by_concensus = {
 		diplomatic_upkeep = 1
@@ -45195,7 +45195,7 @@ N44_ideas = {
   free = yes
 
   N44_taming_the_iron_mountain = { 
-    development_cost = -0.05
+    development_cost = -0.025
     state_maintenance_modifier = -0.1
   }
 
@@ -45618,7 +45618,7 @@ N09_ideas = {
 	}
 	
 	N09_flowerboxes = {
-        development_cost = -0.10
+        development_cost = -0.05
 	}
 	
 	N09_ideas_hill_streets = {
@@ -45878,7 +45878,7 @@ U56_ideas = {
 	}
 	
 	U56_reconstruction_of_kwinehcost = { # The Reconstruction of Kwinehc'st. Kwinehc'st has a long history. Originally the only permanent settlement of the Kwineh, it was taken and destroyed by Aelnar. Its reconstruction was a challenge, but it allowed us to learn how to build in the condition of the Bloodgroves. The result is a large city mixing the style of all those that call the Bloodgroves home. 
-		development_cost = -0.15 
+		development_cost = -0.075 
 	}
 	
 	U56_suinith = { # Suinith. Elven for Blood Mark. The most common artistic expression of the Bloodgrovers are their Suinith, red tattoo in elven style, inspired by the Kwineh tradition of Blood tattoo.
@@ -46019,7 +46019,7 @@ U72_ideas = {
 		global_missionary_strength = 0.02 
 	} 
 	U72_renewed_purpose = { #Now having gotten acclimated and with renewed sense of belonging, the kobolds flourish and their cities grow in prosperity with many kobolds moving in to become craftsmen 
-		development_cost = -0.1 
+		development_cost = -0.05 
 	} 
 } 
 
@@ -46055,7 +46055,7 @@ U76_ideas = {
     }
     
     U76_gold_rush_relic_rush = { #gold and precursor vaults have been found by steadsmen prospectors and academics respectively, such great potential for wealth has resulted in the state to begin efforts to expand into the region, but unlike years before its one great coordinated effort to account for the hundreds of thousands of people moving in hoping to make it rich. To this end a ministry of the interior is made to manage all of this.
-        development_cost = -0.05
+        development_cost = -0.025
         inflation_reduction = 0.2
     }
     
@@ -46192,7 +46192,7 @@ S85_ideas = {
 	}
 	
 	S85_city_of_wonder = { 
-		development_cost = -0.05
+		development_cost = -0.025
 		embracement_cost = -0.1
 	}
 	
@@ -46318,7 +46318,7 @@ N38_ideas = {
 	free = yes 
  
 	N38_rise_of_leholi = { 
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	N38_all_are_welcome = { 
 		num_accepted_cultures = 2
@@ -46452,7 +46452,7 @@ N97_ideas = {
 	}
 	
 	N97_greater_than_ever= {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	
 	N97_keeping_home_safe = {
@@ -46739,7 +46739,7 @@ S89_ideas = {
 	
 	S89_custodians_of_the_garden = {
 		mages_loyalty_modifier = 0.1
-		development_cost = -0.05 
+		development_cost = -0.025 
 	}
 	
 	S89_most_holy_wrath = {
@@ -46885,7 +46885,7 @@ B96_ideas = {
 		num_accepted_cultures = 2
 	}
 	bonus = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 
 	trigger = {
@@ -46977,7 +46977,7 @@ B98_ideas = {
         reinforce_speed = 0.15
 	}
 	B98_imperishablism = { # Imperishablism is an urban planning theory that argues for the recompilation of all the urban planning knowledge the cities of Halcann own, arguing that by acquiring it one will be able to build the 'Vicopolis' a massive Reach spanning city that will become the core of the nation being this the only way that the Reach will survive the passage of time.
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	B98_prosperity_effort_ethic = { #Inspired by Aucan 'rdimair's publications, Coronite Aranite Taelar Hare proposed his theological answer to the question of wealth accumulation, the answer assured that those that enjoyed and spread prosperity were blessed by their gods, and as this answer was embraced in the Reach, a wave of economic innovations like the creation of stock exchanges inside temples, paper money, and many other began the transformation of the Reach into a capitalistic society.
 		global_trade_goods_size_modifier = 0.10
@@ -47080,7 +47080,7 @@ N24_ideas = {
 		galley_power = 0.15 
 	}
 	N24_kanoloweles_pride = { 
-		development_cost = -0.1 
+		development_cost = -0.05 
 	}
 }
 
@@ -47187,7 +47187,7 @@ R88_ideas = {
 	}
 	
 	R88_threads_silk_amethyst = { #The legacy of the Amethyst Dwarves lives on in Sharaja
-		development_cost = -0.05
+		development_cost = -0.025
 		build_cost = -0.05
 	}
 	
@@ -47799,7 +47799,7 @@ S92_ideas = {
 	}
 
 	S92_reclaiming_the_ruins = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	S92_ardimyas_collection = {
@@ -48776,7 +48776,7 @@ Y96_ideas = { #Guwaamud
 	}
 	Y96_between_worlds = {
 		army_tradition_decay = -0.01
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	Y96_neokttareum_syncretism = {
 		tolerance_heathen = 2
@@ -48982,7 +48982,7 @@ S96_ideas = { #Maymunah
 		defensiveness = 0.15
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	S96_rekindled_faith = {
 		prestige = 1
@@ -49255,7 +49255,7 @@ J56_ideas = { #Taryeanzamh
 	}
 	
 	bonus = {
-		development_cost = -0.1 
+		development_cost = -0.05 
 	}
 	
 	trigger = {
@@ -49439,7 +49439,7 @@ M17_ideas = {
 		recover_army_morale_speed = 0.1 
 	} 
 	M17_halann_triumphs = { 
-		development_cost = -0.1  
+		development_cost = -0.05  
 	} 
 } 
 
@@ -49666,7 +49666,7 @@ U50_ideas = {
 	free = yes 
 
 	U50_land_of_a_thousand_ports = { #all of the land is basically one giant natural harbour. Your settlements have managed to convert the natural course of frozen/navigable water to their advantage by using the frozen ice to move deeper into the sea and build stuff there during winter, this stuff is usable during spring/summer when water is not frozen
-		development_cost = -0.1 
+		development_cost = -0.05 
 	}
 	
 	U50_white_mercantilism = { #from good lumber to motivated settlers who are willing to work and learn, you got it all to have a self-sufficient maritime industry, made not only to work but also thrive under the extreme cold. Probably talk about some economist who theorized "White Mercantilism: The Frozen Economy Theory"
@@ -50054,7 +50054,7 @@ U62_ideas = {
 		global_prov_trade_power_modifier = 0.1
 	}
 	bonus = {
-		development_cost = -0.15
+		development_cost = -0.075
 	}
 	trigger = {
 		tag = U62 #Malatel
@@ -50435,7 +50435,7 @@ P22_ideas = {
 	}
 	
 	P22_the_many_armed_city = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	
 	P22_the_orderly_republic = {
@@ -50661,7 +50661,7 @@ P36_ideas = {
 	}
 	
 	P36_riverscrawlers = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	
 	P36_yapukuna = {
@@ -50914,7 +50914,7 @@ B00_ideas = {
 	free = yes
 
 	B00_monumental_construction = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	B00_scourer = {
@@ -51070,7 +51070,7 @@ N77_ideas = {
 	}
 	
 	N77_momoki_stewards = { #Momoki Stewards
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 	
 	N77_atuganum_scholars = { #Atuganum Scholars
@@ -51617,7 +51617,7 @@ U53_ideas = {
 	}
 	
 	U53_rebuild_old_sora = {
-		development_cost = -0.075
+		development_cost = -0.0375
 		center_of_trade_upgrade_cost = -0.25
 	}
 	
@@ -51736,7 +51736,7 @@ U49_ideas = {
 	}
 	
 	U49_warm_reception = { 
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 }
 
@@ -51977,7 +51977,7 @@ P67_ideas = {
 	free = yes
 
 	P67_another_reincarnation = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	P67_second_mourning = {
 		tolerance_heathen = 2
@@ -52119,7 +52119,7 @@ M27_ideas = {
 	}
 	
 	M27_golden_pendulum = {
-		development_cost = -0.05
+		development_cost = -0.025
 		num_accepted_cultures = 1
 	}
 	
@@ -53065,7 +53065,7 @@ M29_ideas = {
 	}
 
 	M29_the_protected_self = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	M29_the_bodyguard_and_the_spymaster = {
@@ -53641,7 +53641,7 @@ M15_ideas = {
 	}
     
 	M15_homesteading = { 
-		development_cost = -0.1 
+		development_cost = -0.05 
 	}
 }
 
@@ -53742,7 +53742,7 @@ M34_ideas = {
 		production_efficiency = 0.1
 	}
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	trigger = {
 		tag = M34 #Tiauna
@@ -53986,7 +53986,7 @@ P18_ideas = {
 	}
 
 	P18_rebirth_in_flame = {
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 
 	P18_pinnacle_of_flamesong = {
@@ -54111,7 +54111,7 @@ P16_ideas = {
 #Turtleback Isle
 U61_ideas = {
 	start = {
-		development_cost = -0.15
+		development_cost = -0.075
 		production_efficiency = 0.10 
 	}
 	bonus = {
@@ -54154,7 +54154,7 @@ U61_ideas = {
 
 S91_ideas = {
 	start = {
-		development_cost = -0.10 #Without demons ravaging your continent, it's much easier to develop.
+		development_cost = -0.05 #Without demons ravaging your continent, it's much easier to develop.
 		build_time = -0.25 #see above
 	}
 	

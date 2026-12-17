@@ -118,7 +118,7 @@ z22_frozentide_anticorruption = {
 }
 
 z22_centre_reach = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 	local_build_time = -0.1
 	trade_efficiency = 0.025
@@ -183,7 +183,7 @@ z22_welcome_reach = {
 }
 
 z22_northern_city_development = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 z22_northern_trade_cities = {
@@ -343,13 +343,13 @@ z22_commercial_language_notblue_1 = {
 
 z22_commercial_language_blue_2 = {
 	local_institution_spread = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 z22_commercial_language_notblue_2 = {
 	local_institution_spread = 0.1
 	local_unrest = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 z22_election_cycle_modifier = {
@@ -392,7 +392,7 @@ z22_icewind_clan_action = {
 }
 
 z22_frozentide_clan_action = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 z22_north_elfhome_decolonised = {

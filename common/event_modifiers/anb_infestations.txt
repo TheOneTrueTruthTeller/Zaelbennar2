@@ -315,7 +315,7 @@ infestation_dragon_leveraged_hoard = {
 infestation_dragon_merathis = {
     innovativeness_gain = 0.10 # merathis loves trinkets
     idea_cost = -0.05 # smart dragon helps with tech, even if just observing hostile dragon
-    local_development_cost = -0.1 # development helps the dragon's hoard, so it encourages this
+    local_development_cost = -0.05 # development helps the dragon's hoard, so it encourages this
     picture = "kobold_hoard"
 }
 

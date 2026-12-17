@@ -28,7 +28,7 @@ yassa_harpy_concerts = {
 }
 
 yassa_mengi_refugees = {
-    development_cost = -0.1
+    development_cost = -0.05
 }
 
 yassa_adeen_advisors = {
@@ -51,14 +51,14 @@ yassa_expanded_trade_connections = {
 }
 
 yassa_ashana_gate = {
-    local_development_cost = -0.10
+    local_development_cost = -0.05
     province_trade_power_value = 20
 }
 
 yassa_early_paths = {
     picture = federation_triunic_road
     local_institution_spread = 0.05
-    local_development_cost = -0.05
+    local_development_cost = -0.025
     local_friendly_movement_speed = 0.05
     local_hostile_movement_speed = 0.05
     trade_value = 1
@@ -67,7 +67,7 @@ yassa_early_paths = {
 yassa_imperial_roads = {
     picture = federation_triunic_road
     local_institution_spread = 0.1
-    local_development_cost = -0.1
+    local_development_cost = -0.05
     local_friendly_movement_speed = 0.1
     local_hostile_movement_speed = 0.1
     trade_value = 1

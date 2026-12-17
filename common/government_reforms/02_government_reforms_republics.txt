@@ -1108,7 +1108,7 @@ free_city = {
 	free_city = yes
 	modifiers = {
 		trade_efficiency = 0.1
-		development_cost = -0.2
+		development_cost = -0.1
 		diplomatic_upkeep = 1
 		burghers_influence_modifier = 0.1
 	}
@@ -1765,7 +1765,7 @@ self_governing_colony_government = {
 	legacy_equivalent = colonial_government_legacy
 	modifiers = {
 		build_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 		embracement_cost = -0.1
 		state_maintenance_modifier = -0.25
 		max_absolutism = 40
@@ -3040,7 +3040,7 @@ kai_republic = {
 	valid_for_nation_designer = no
 	modifiers = {
 		num_accepted_cultures = 2
-		development_cost = -0.1
+		development_cost = -0.05
 		max_absolutism = 30
 	}
 
@@ -3138,7 +3138,7 @@ azkare_court = {
 	}
 	modifiers = {
 		advisor_cost = -0.15
-		development_cost = -0.1
+		development_cost = -0.05
 		governing_capacity_modifier = -0.6
 		culture_conversion_cost = 100
 		global_missionary_strength = -0.1
@@ -3186,7 +3186,7 @@ sunrise_court_reform = {
 	modifiers = {
 		advisor_cost = -0.15
 		idea_cost = -0.1
-		development_cost = -0.1
+		development_cost = -0.05
 		governing_capacity_modifier = -0.6
 		culture_conversion_cost = 100
 		global_missionary_strength = -0.1
@@ -5219,7 +5219,7 @@ relgious_freedom_reform = {
 		}
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 		tolerance_heathen = 1
 		tolerance_heretic = 1
 		pr_smugglers_influence = 0.1
@@ -7511,7 +7511,7 @@ northern_league_magnates = {
 
 	modifiers = {
 		production_efficiency = 0.10
-		development_cost = -0.10
+		development_cost = -0.05
 		governing_capacity = 350
 		candidate_random_bonus = 1
 		max_absolutism = 20
@@ -10038,7 +10038,7 @@ free_city_of_luna = {
 	}
 	modifiers = {
 		trade_efficiency = 0.1
-		development_cost = -0.2
+		development_cost = -0.1
 		burghers_influence_modifier = 0.1
 		liberty_desire = -25
 	}
@@ -10866,7 +10866,7 @@ N89_consent_of_the_people_reform = {
 	has_term_election = no
 
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 		advisor_cost = -0.10
 		can_fabricate_for_vassals = yes
 	}
@@ -10919,7 +10919,7 @@ karach_ashhana_realm_of_art = { #T1 reform for Adzalan if formed by Karach
 		has_reform = karach_ashhana_realm_of_art
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 		monthly_splendor = 2
 	}
 	custom_attributes = {

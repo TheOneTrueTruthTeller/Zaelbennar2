@@ -131,7 +131,7 @@ charkuchin_kobold_citadel_parmalchaa_5 = {
 	local_defensiveness = 0.20
 	local_build_cost = -0.20
 	local_build_time = -0.20
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "citadel_modifier_icon"
 }
 #citadel_group_kachiqasil
@@ -452,21 +452,21 @@ charkuchin_kobold_citadel_ganna_rassoo_5 = {
 charkuchin_kobold_citadel_rinakaru_1 = {
 	trade_goods_size = 1
 	local_prosperity_growth = 0.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "citadel_modifier_icon"
 }
 charkuchin_kobold_citadel_rinakaru_2 = {
 	trade_goods_size = 1
 	local_tax_modifier = 0.1
 	local_prosperity_growth = 0.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "citadel_modifier_icon"
 }
 charkuchin_kobold_citadel_rinakaru_3 = {
 	trade_goods_size = 2
 	local_tax_modifier = 0.1
 	local_prosperity_growth = 0.75
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_institution_spread = 0.1
 	picture = "citadel_modifier_icon"
 }
@@ -478,7 +478,7 @@ charkuchin_kobold_citadel_rinakaru_4 = {
 	republican_tradition = 0.02
 	devotion = 0.05
 	local_prosperity_growth = 0.75
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_institution_spread = 0.1
 	picture = "citadel_modifier_icon"
 }
@@ -490,7 +490,7 @@ charkuchin_kobold_citadel_rinakaru_5 = {
 	republican_tradition = 0.02
 	devotion = 0.05
 	local_prosperity_growth = 1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_institution_spread = 0.2
 	regiment_recruit_speed = -0.2
 	picture = "citadel_modifier_icon"
@@ -727,24 +727,24 @@ charkuchin_kobold_ordinance_foundations_zone_upgrading  = {
 	picture = "claim_duration"
 }
 charkuchin_kobold_ordinance_foundations_zone_upgraded = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = 0.2
 	picture = "centralize_state_mod"
 }
 charkuchin_kobold_ordinance_foundations_mountain_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 charkuchin_kobold_ordinance_foundations_mountain_2 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 charkuchin_kobold_ordinance_foundations_mountain_3 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 charkuchin_kobold_ordinance_foundations_mountain_4 = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 charkuchin_kobold_ordinance_foundations_mountain_5 = {
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 }
 charkuchin_kobold_ordinance_working_zone = {
 	trade_goods_size_modifier = -0.15

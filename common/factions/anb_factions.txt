@@ -28,7 +28,7 @@ adv_pioneers = {
 		administrative_efficiency = -0.2
 		global_manpower_modifier = -0.2
 	
-		development_cost = -0.1
+		development_cost = -0.05
 		land_attrition = -0.1
 		global_colonial_growth = 20
 		colonist_placement_chance = 0.1
@@ -246,7 +246,7 @@ vilaechi = {
 
 	modifier = {
 		global_tax_modifier = 0.15
-		development_cost = -0.1
+		development_cost = -0.05
 		advisor_cost = -0.1
 		state_maintenance_modifier = -0.1
 		advisor_pool = -1
@@ -561,7 +561,7 @@ beso_kheinbhen = { #Dev
 	always = yes
 
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 		build_time = -0.1
 		reform_progress_growth = 0.05
 		reduced_liberty_desire = -5

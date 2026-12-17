@@ -639,7 +639,7 @@ anzarzax_palace = {
 
 		
 		province_modifiers = {
-			local_development_cost = -0.15 #adjust to offset desert terrain malus if that goes through. remove this comment before PR.
+			local_development_cost = -0.075 #adjust to offset desert terrain malus if that goes through. remove this comment before PR.
 			supply_limit = 40
 		}
 

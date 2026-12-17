@@ -4,7 +4,7 @@
 
 the_dragon_and_the_skald = {
 	land_attrition = -0.1
-	development_cost = -0.1
+	development_cost = -0.05
 	
 	potential = {
 		religion = skaldhyrric_faith
@@ -35,7 +35,7 @@ the_dragon_and_the_skald = {
 
 emp_the_dragon_and_the_skald = {
 	land_attrition = -0.25
-	development_cost = -0.15
+	development_cost = -0.075
 	
 	potential = {
 		religion = skaldhyrric_faith
@@ -656,7 +656,7 @@ Z88_the_dragon_dreaming = { #vaengheim
 
 Z88_emp_the_dragon_and_the_skald = { #vaengheim
 	land_attrition = -0.3
-	development_cost = -0.2
+	development_cost = -0.1
 	
 	potential = {
 		religion = skaldhyrric_faith

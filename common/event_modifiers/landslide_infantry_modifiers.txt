@@ -156,7 +156,7 @@ yanacotle_national_defenses_spread_thin = { #National Defenses Spread Thin
 	defensiveness = -0.20
 }
 yanacotle_volcanic_armoury = { #Volcanic Armoury
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_value = 10
 }
 yanacotle_heating_the_forges = { #heating the forges

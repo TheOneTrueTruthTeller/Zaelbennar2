@@ -116,7 +116,7 @@ raj_ministries_spell_component_tax = {
 }
 
 raj_ministries_grateful_mages = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 raj_ministries_paper_shortage_in_administration = {
@@ -158,7 +158,7 @@ estate_church_dictate_understanding_mod = {
 estate_church_spring_tolerance_mod = {
 	local_religious_unity_contribution = -1
 	local_missionary_strength = -1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 estate_church_summer_tolerance_mod = {
@@ -238,7 +238,7 @@ eunuch_tutors = {
 }
 
 golden_gates_development_modifier = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = -0.25
 }
 
@@ -463,7 +463,7 @@ H51_rudmen_traders_production_bonus = {
 }
 
 H51_rudmen_guards_dev_bonus = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 estate_adventurers_cavern_exploration_initiative_mod = {
@@ -493,7 +493,7 @@ estate_burghers_steam_baron_independent_governance_mod = {
 }
 
 estate_church_development_of_temples_mod_buff = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 #Planetouched
@@ -517,7 +517,7 @@ estate_planetouched_lower_taxes_mod = {
 }
 
 estate_planetouched_cot_estuary_dev_cost = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 estate_planetouched_advisor_church = {
@@ -545,7 +545,7 @@ estate_adventurers_planetouched_war_mod = {
 }
 
 estate_church_development_of_temples_mod_planetouched_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = -0.2
 }
 
@@ -572,7 +572,7 @@ estate_church_planetouched_redemption_mod_2 = {
 }
 
 estate_mages_planetouched_mana_elements_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 estate_planetouched_earth_works_mod = {
@@ -596,7 +596,7 @@ estate_planetouched_planetouched_hospitals_mod = {
 
 estate_planetouched_river_works_mod = {
 	trade_goods_size_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 estate_planetouched_planetouched_artisans_mod = {
@@ -635,7 +635,7 @@ estate_planetouched_scattered_titles_loyal = {
 
 #Lowercastes
 estate_lowercastes_development_of_temples_mod = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 estate_lowercastes_development_of_castles_mod = {
@@ -664,7 +664,7 @@ estate_dragon_command_sunyanin_engineering_monopoly_mod = {
 
 ### Apikhoxi
 estate_nobles_G57_emerald_waters_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	supply_limit_modifier = 0.10
 	province_trade_power_value = 2.5
 }

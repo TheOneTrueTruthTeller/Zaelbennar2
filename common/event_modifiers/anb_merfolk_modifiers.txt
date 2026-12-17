@@ -2,7 +2,7 @@ offcoast_merfolk_allied = {
 	picture = "merfolk_allied"
 	trade_value_modifier = 0.25
 	local_ship_cost = -0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_autonomy = 0.1
 	local_governing_cost = 0.1
 }
@@ -141,7 +141,7 @@ merfolk_hatred = {
 merfolk_storm_cleared = {
 	province_trade_power_modifier = 0.1
 	legitimacy = 1.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 merfolk_crabs_unadressed = {

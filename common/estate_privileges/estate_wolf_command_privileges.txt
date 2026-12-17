@@ -421,7 +421,7 @@ estate_wolf_command_management = { # this need more details
 	}
 	
 	modifier_by_land_ownership = {
-		development_cost = -0.2
+		development_cost = -0.1
 	}
 	
 	ai_will_do = {

@@ -80,7 +80,7 @@ shadow_pact_three_urns_adm = {
 		# }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	monarch_power = adm
 	ai_will_do = {
@@ -441,7 +441,7 @@ shadow_pact_three_urns_dip = {
 		# }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	monarch_power = dip
 	ai_will_do = {
@@ -803,7 +803,7 @@ shadow_pact_three_urns_mil = {
 		# }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	monarch_power = mil
 	ai_will_do = {

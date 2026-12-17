@@ -101,11 +101,11 @@ yezel_mora_festering_horde = { #given from the reform events
 }
 
 yezel_mora_coalecense = {
-	local_development_cost = -1.5 #the swamp+primitve+tropical = +1.4 devcost
+	local_development_cost = -0.75 #the swamp+primitve+tropical = +1.4 devcost
 }
 
 yezel_mora_coalecense1 = {
-	local_development_cost = -1.0 #the swamp+tropical = +0.9 devcost
+	local_development_cost = -0.5 #the swamp+tropical = +0.9 devcost
 }
 
 # These are placeholders just to show a modifier and a tooltip. The actual effect is handled
@@ -144,7 +144,7 @@ yezel_mora_misery_gloomweaver_cooldown = {}
 #shadowswamp flavor event modifiers
 
 shadowswamp_land_cleared = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 shadowswamp_croc_guards = {
@@ -270,7 +270,7 @@ ananoma_standart = {
 	local_defensiveness = 0.10
 	trade_value = 2.5
 	local_hostile_attrition = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "ananoma"
 }
 
@@ -278,7 +278,7 @@ ananoma_improved = {
 	local_defensiveness = 0.15
 	trade_value = 5
 	local_hostile_attrition = 2
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_garrison_size = 0.20
 	picture = "ananoma_upgraded"
 }
@@ -287,7 +287,7 @@ ananoma_improved_more = { #unused
 	local_defensiveness = 0.20
 	trade_value = 10
 	local_hostile_attrition = 3
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_garrison_size = 0.40
 	picture = "ananoma_upgraded"
 }
@@ -302,7 +302,7 @@ ananoma_tearing_down = {
 }
 
 shrine_guard_garisson = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.2
 	local_hostile_attrition = 1
 	local_garrison_size = 0.30
@@ -662,7 +662,7 @@ mengi_mobilized_army = {
 
 honour_the_sky_kings = {
 	global_tax_modifier = 0.1
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 
 honour_the_water_queens = {
@@ -920,7 +920,7 @@ shadow_pact_cocktail_of_madness = {
 }
 
 shadow_pact_fortuitous_readings = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.1
 }
 
@@ -994,7 +994,7 @@ medasi_rejected_temple = {
 }
 medawor_districts = {
 	local_autonomy = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 medawor_crackdown = {
 	global_autonomy = -0.05
@@ -1279,7 +1279,7 @@ binsplosion_closed_mine = {
 }
 
 taafi_magnificent_start = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 temporary_dendugma_buff = {
 	mercenary_cost = -0.5
@@ -1727,13 +1727,13 @@ FirePT_in_army = {
 }
 
 FPT_burnt_jungle = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 	local_production_efficiency = 0.1
 	local_prosperity_growth = 0.25
 }
 
 FPT_mid_blaze_jung = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 2
 	local_tax_modifier = -0.15
 }
@@ -1745,13 +1745,13 @@ FPT_alone_jungle = {
 }
 
 WPT_SS_exploit = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_monthly_devastation = -0.5
 	local_unrest = 2
 	trade_goods_size = 2
 }
 WPT_sandstorm_aftermath = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_monthly_devastation = 0.5
 	local_unrest = 2
 	trade_goods_size = -1
@@ -1762,7 +1762,7 @@ WPT_SS_outpost = {
 	local_autonomy = -0.1
 }
 WPT_ardimya_SS_respite = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_autonomy = -0.1
 	local_prosperity_growth = 0.5
 }
@@ -1829,7 +1829,7 @@ EPT_sevenfive_prod_increase_mines = {
 EPT_increase_trade_from_mines = {
 	province_trade_power_value = 7.5
 	province_trade_power_modifier = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 EPT_ruler_can_siege = {
 	siege_ability = 0.1
@@ -2619,7 +2619,7 @@ S85_genie_zeal = { #For Kaziradoka
 }
 
 S85_magical_city_redevelopment = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.1
 }
 

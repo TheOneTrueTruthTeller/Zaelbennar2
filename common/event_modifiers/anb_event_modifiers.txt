@@ -685,7 +685,7 @@ vine_island = {
 rock_island = {
 	fort_level = 1
 	local_fort_maintenance_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_monthly_devastation = -0.01
 }
 
@@ -748,7 +748,7 @@ castonath_dragonforge = {
 castonath_the_city_of_stone_modifier = {
 	local_institution_spread = 0.10
 	province_trade_power_value = 10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "province_trade_power_value"
 }
 
@@ -762,7 +762,7 @@ legacy_of_adventurers_modifier = {
 	colonists = 1
 	land_morale = 0.05
 	prestige_from_land = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 	global_colonial_growth = 20
 	colonist_placement_chance = 0.1
 	build_cost = -0.10
@@ -973,7 +973,7 @@ soulstones_of_isle_vroren = {
 
 growth_of_soulstone_trade = {
 	trade_goods_size = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 ordal_fish_market = {
@@ -1304,7 +1304,7 @@ crovis_invasion_mod = {
 
 crovis_vrorenmarch = {
 	reduced_liberty_desire = 25
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 grombar_crovis_crushed = {
@@ -1349,7 +1349,7 @@ jaddempire_religious_capital = { #Religion
 }
 jaddempire_bulwar_capital = { #Development
 	global_trade_goods_size_modifier = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 }
 jaddempire_brasan_capital = { #Trade
 	trade_efficiency = 0.1
@@ -1380,12 +1380,12 @@ jaddempire_jaddanzar_capital = { #Military and glory
 	prestige_decay = -0.01
 }
 jaddempire_court_area = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_unrest = -1
 	local_build_cost = -0.05
 }
 jaddempire_court_seat = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -2
 	local_build_cost = -0.1
 	local_tax_modifier = 0.1
@@ -1685,7 +1685,7 @@ grombar_corintari_influence = {
 }
 
 grombar_escanni_half_orc_migrants = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_build_cost = -0.2
 }
 
@@ -2287,7 +2287,7 @@ sold_magnate_business = {
 }
 
 new_magnate_business = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_production_efficiency = 0.10
 }
 
@@ -2310,7 +2310,7 @@ nl_harsh_quotas = {
 nl_unfulfilled_quotas = {
 	local_unrest = -5
 	local_production_efficiency = -0.10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 nl_stopped_old_guard_conscription= {
@@ -2594,7 +2594,7 @@ goblinic_shamanism_small_xhaz = {
 }
 
 goblinic_shamanism_ancestral_homes_reclaimed = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.05
 }
 
@@ -2614,7 +2614,7 @@ goblinic_shamanism_more_noise = {
 
 goblinic_shamanism_true_bard = {
 	prestige_decay = -0.01
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 goblinic_shamanism_orcish_recruits = {
@@ -2909,26 +2909,26 @@ jiantsiang_cruel_firelord = {
 moonfield_adm_modifier = {
 	tax_income = 4
 	local_tax_modifier = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 moonfield_mil_modifier = {
 	local_manpower = 0.5
 	local_manpower_modifier = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 moonfield_dip_modifier = {
 	province_trade_power_value = 2
 	local_production_efficiency = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 moonfield_good_ruler_modifier = {
 	local_production_efficiency = 0.1
 	local_manpower_modifier = 0.1
 	local_tax_modifier = 0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 moonfield_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 #Rabhidaraj R52	
@@ -3121,7 +3121,7 @@ irkorzik_the_sand_road = {
 }
 
 irkorzik_eastern_camp = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.2
 	local_manpower_modifier = 0.3
 }
@@ -3139,27 +3139,27 @@ irkorzik_wrath_of_the_sands = {
 }
 
 irkorzik_sand_molding_little_desert = {
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 }
 
 irkorzik_sand_molding_little_coastal_desert = {
-	local_development_cost = -0.0875
+	local_development_cost = -0.04375
 }
 
 irkorzik_sand_molding_big_desert = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 irkorzik_sand_molding_big_coastal_desert = {
-	local_development_cost = -0.175
+	local_development_cost = -0.0875
 }
 
 irkorzik_sand_molding_super_desert = {
-	local_development_cost = -0.375
+	local_development_cost = -0.1875
 }
 
 irkorzik_sand_molding_super_coastal_desert = {
-	local_development_cost = -0.2625
+	local_development_cost = -0.13125
 }
 
 irkorzik_capital_moved = {
@@ -3167,7 +3167,7 @@ irkorzik_capital_moved = {
 }
 
 irkorzik_capital = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 irkorzik_sandstorm_summoning = {
@@ -3277,7 +3277,7 @@ brokenjaw_superiority = {
 }
 
 brokenjaw_in_perfect_order = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_tax_modifier = 0.20
 }
 ##
@@ -3291,12 +3291,12 @@ rakkaz_new_recruits = {
 rakkaz_fighting_pit = {
 	trade_goods_size = 1
 	local_governing_cost = -0.25
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_build_cost = -0.05
 }
 
 rakkaz_the_shadow_womb = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_defensiveness = 0.1
 	trade_goods_size = 2
 	local_build_cost = -0.1
@@ -3313,33 +3313,33 @@ rakkaz_slave_exploitation = {
 
 rakkaz_surge_of_suffering = {
 	trade_goods_size = 3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 
 rakkaz_surge_of_suffering_upgrade = {
 	trade_goods_size = 3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 1
 	local_build_cost = -0.1
 }
 
 rakkaz_pact_overcharge = {
 	local_unrest = -4
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 
 rakkaz_channeling_suffering = {
 	trade_goods_size = 2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_monthly_devastation = 0.4
 	local_build_cost = -0.05
 }
 
 rakkaz_channeling_suffering_upgrade = {
 	trade_goods_size = 2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_monthly_devastation = 0.4
 	local_manpower_modifier = 1
 	local_build_cost = -0.05
@@ -3423,7 +3423,7 @@ rakkaz_soldier_households_3 = {
 #Haraagtseda F72
 haraagtseda_rozherg_the_hammer_of_kvanga = {
 	global_missionary_strength = 0.02
-	development_cost = -0.1
+	development_cost = -0.05
 	monarch_lifespan = 0.25
 }
 
@@ -3931,7 +3931,7 @@ ruinborn_aelantir_trade = {
 }
 
 ruinborn_settler_influx = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 ruinborn_major_settler_dispute = {
@@ -3948,7 +3948,7 @@ ruinborn_adapting_administration = {
 }
 
 ruinborn_local_guides = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	supply_limit_modifier = 0.2
 }
 
@@ -4104,13 +4104,13 @@ EOA_23_pulse_kobold_unrest = {
 
 EOA_23_pulse_craftsbolds = {
 	trade_goods_size_modifier = 0.1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = -0.2
 }
 
 EOA_23_pulse_secured_foundations = {
 	local_production_efficiency = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 EOA_23_pulse_cooldown = {
@@ -4388,7 +4388,7 @@ U09_hell_on_earth = {
 
 U09_long_term_expansion = {
 	local_gold_depletion_chance_modifier = -0.5
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 }
 
 U09_art_of_the_gremrabo = { 

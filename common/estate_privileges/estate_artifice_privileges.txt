@@ -1766,7 +1766,7 @@ estate_artificers_development_tools = {
 	penalties = {
 	}
 	benefits = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	ai_will_do = {
 		factor = 5
@@ -5411,7 +5411,7 @@ artifice_invention_great_processor = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.10
+		development_cost = -0.05
 		tec_technomancy_influence = 0.02
 	}
 	ai_will_do = {
@@ -7611,7 +7611,7 @@ artifice_invention_wonderous_lunchbox = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 		land_attrition = -0.2
 		tec_brilliance_influence = 0.04
 	}
@@ -8390,7 +8390,7 @@ artifice_invention_prehensile_tail_attachments = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 		tec_brilliance_influence = 0.04
 	}
 	ai_will_do = {
@@ -8514,7 +8514,7 @@ artifice_invention_prefabricated_city_constructors = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 		tec_mechanists_influence = 0.04
 	}
 	ai_will_do = {
@@ -8638,7 +8638,7 @@ artifice_invention_weather_predicticator = {
 	benefits = {
 		artificers_privilege_slots = 1
 		global_trade_goods_size_modifier = 0.05
-		development_cost = -0.15
+		development_cost = -0.075
 		tec_technomancy_influence = 0.04
 	}
 	ai_will_do = {
@@ -8754,7 +8754,7 @@ artifice_invention_city_maintenance_bots = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 		tec_mechanists_influence = 0.04
 	}
 	ai_will_do = {
@@ -8813,7 +8813,7 @@ artifice_invention_artifice_powered_magnate_factories = {
 	benefits = {
 		artificers_privilege_slots = 1
 		global_trade_goods_size_modifier = 0.15
-		development_cost = -0.05
+		development_cost = -0.025
 		tec_mechanists_influence = 0.06
 	}
 	ai_will_do = {
@@ -9378,7 +9378,7 @@ artifice_invention_honsai_instant_messages = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	ai_will_do = {
 		factor = 5
@@ -9490,7 +9490,7 @@ artifice_invention_feiten_nitroglycerin_tnt = {
 	benefits = {
 		artificers_privilege_slots = 1
 		production_efficiency = 0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	ai_will_do = {
 		factor = 50
@@ -10632,7 +10632,7 @@ artifice_invention_feiten_lightning_amplifier = {
 			}
 		}
 		modifier = {
-			development_cost = -0.05
+			development_cost = -0.025
 			production_efficiency = 0.1
 		}
 	}
@@ -10644,7 +10644,7 @@ artifice_invention_feiten_lightning_amplifier = {
 			}
 		}
 		modifier = {
-			development_cost = -0.1
+			development_cost = -0.05
 			production_efficiency = 0.2
 		}
 	}
@@ -10876,7 +10876,7 @@ artifice_invention_ameion_lift_generator = {
 	}
 	benefits = {
 		artificers_privilege_slots = 1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	ai_will_do = {
 		factor = 5
@@ -11613,7 +11613,7 @@ artifice_invention_snotfinger_stimulant = {
 	benefits = {
 		artificers_privilege_slots = 1
 		#foo
-		development_cost = -0.05
+		development_cost = -0.025
 		
 	}
 	ai_will_do = {
@@ -12019,7 +12019,7 @@ artifice_everlasting_fertilizer = {
 	benefits = {
 		artificers_privilege_slots = 1
 		global_prosperity_growth = 0.1
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 5
@@ -14258,7 +14258,7 @@ artifice_invention_kobildzan_draconic_ascension = {
 		modifier = {
 			land_attrition = -0.15
 			war_exhaustion = -0.05
-			development_cost = -0.05
+			development_cost = -0.025
 		} 
 	}
 	conditional_modifier = {
@@ -19082,7 +19082,7 @@ artifice_invention_terrain_shaper = {
 	benefits = {
 		artificers_privilege_slots = 1
 		tec_technomancy_influence = 0.06
-		development_cost = -0.10
+		development_cost = -0.05
 	}
 
 	ai_will_do = {

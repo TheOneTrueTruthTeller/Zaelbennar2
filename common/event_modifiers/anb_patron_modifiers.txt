@@ -61,7 +61,7 @@ patron_rebuke = {
 	global_spy_defence = 0.25
 }
 patron_benign_monsoon = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 patron_embrace_hearth = {
 	war_exhaustion = -0.10

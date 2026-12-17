@@ -43,7 +43,7 @@ skald_court_practices = {
 	local_tax_modifier = -0.1
 }
 skald_regent_court_community = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_institution_spread = 0.25
 	local_religious_unity_contribution = -1
 }

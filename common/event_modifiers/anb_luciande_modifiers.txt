@@ -41,7 +41,7 @@ B34_lucian_triumphant = {
 }
 
 B34_preparations = {
-	development_cost = -0.20
+	development_cost = -0.10
 }
 
 B34_the_darkest_mountain = {

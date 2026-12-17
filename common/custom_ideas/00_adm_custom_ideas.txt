@@ -88,7 +88,7 @@ adm_idea_modifiers = {
 		}
 	}	
 	custom_idea_development_cost = {
-		development_cost = -0.1
+		development_cost = -0.05
 		max_level = 2
 		level_cost_1 = 5
 		level_cost_2 = 30

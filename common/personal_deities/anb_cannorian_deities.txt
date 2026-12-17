@@ -486,7 +486,7 @@ balgar = {
 balgar_upgraded = { #ex balgar_khug
 	build_cost = -0.10
 	defensiveness = 0.10
-	development_cost = -0.10
+	development_cost = -0.05
 	
 	potential = {
 		religion = regent_court

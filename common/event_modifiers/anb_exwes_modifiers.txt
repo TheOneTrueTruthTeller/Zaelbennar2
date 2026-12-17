@@ -131,11 +131,11 @@ exwes_gawedi_defeat = {
 }
 
 exwes_growing_settlements = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 exwes_expanding_settlements = {
-	development_cost = -0.1
+	development_cost = -0.05
 	culture_conversion_cost = -0.25
 }
 

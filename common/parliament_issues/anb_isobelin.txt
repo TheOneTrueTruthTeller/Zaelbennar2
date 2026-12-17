@@ -458,7 +458,7 @@ isobelin_welcome_new_arrivals = {
 	}
 
 	modifier = {
-		development_cost = -0.025
+		development_cost = -0.0125
 	}
 
 	chance = {

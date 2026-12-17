@@ -183,7 +183,7 @@ s23_hireet_buff = {
 }
 
 s23_illfanill_buff = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 s23_komina_buff = {

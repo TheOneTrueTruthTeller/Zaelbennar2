@@ -78,7 +78,7 @@ F60_show_them_the_way = {
 	local_missionary_strength = 0.03
 }
 F60_infrastructure_focus = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_tax_modifier = 0.15
 }
 F60_improved_mine_safety = {
@@ -100,7 +100,7 @@ F60_economic_reform = {
 	global_tax_modifier = 0.1
 	build_cost = -0.1
 	global_trade_power = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 F60_clerical_reform = {
 	tolerance_own = 1

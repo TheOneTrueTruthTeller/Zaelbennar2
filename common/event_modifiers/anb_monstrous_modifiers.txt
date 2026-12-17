@@ -48,7 +48,7 @@ monstrous_ignore_rule_one = {
 }
 
 monstrous_throat_lipped_compound = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 monstrous_linguistic_isolation = {

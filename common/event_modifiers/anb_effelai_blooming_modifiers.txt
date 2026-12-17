@@ -37,7 +37,7 @@ effelai_roots_burned = {
 	local_hostile_movement_speed = 0.15
 	local_defensiveness = -0.1
 	trade_goods_size = 0.001
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 
 	picture = "effelai_roots_burned"
 }
@@ -47,7 +47,7 @@ effelai_hub_burned = {
 	local_hostile_movement_speed = 0.3
 	local_defensiveness = -0.2
 	trade_goods_size = 0.001
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 
 	picture = "effelai_hub_burned"
 }
@@ -69,7 +69,7 @@ effelai_hub_attuned = {
 	picture = "effelai_hub_attuned"
 }
 effelai_slash_and_burn = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 
 	picture = "ottoman_decadence_gain_modifier"
 }

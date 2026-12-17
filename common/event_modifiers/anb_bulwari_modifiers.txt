@@ -20,7 +20,7 @@ great_bulwari_watercourse = {
 bulwari_tech_boom = {
     technology_cost = -0.05
     idea_cost = -0.05
-    local_development_cost = -0.1
+    local_development_cost = -0.05
 }
 
 #Golden Highway
@@ -44,7 +44,7 @@ golden_highway_under_construction = {
 }
 #Upgraded Golden Highwaay
 golden_highway_v2 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 #Ruins
 ruined_ekluzagnu = {
@@ -59,14 +59,14 @@ rebuilding_ekluzagnu = {
 
 restored_ekluzagnu_palace = {
 	local_defensiveness = 0.10
-	local_development_cost = -0.50
+	local_development_cost = -0.25
 	supply_limit = 50
 	picture = "ekluzagnu_restored"
 }
 
 restored_ekluzagnu_fortress = {
 	local_defensiveness = 0.25
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	supply_limit = 50
 	picture = "ekluzagnu_restored"
 }
@@ -75,13 +75,13 @@ restored_ekluzagnu_fortress = {
 
 surani_refugee_large = {
 	local_unrest = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_manpower_modifier = 0.05
 }
 
 surani_refugee_medium = {
 	local_unrest = 0.5
-	local_development_cost = -0.025
+	local_development_cost = -0.0125
 	local_manpower_modifier = 0.025
 }
 
@@ -92,7 +92,7 @@ surani_refugee_small = {
 
 rejected_surani_province_modifier = {
 	local_unrest = -1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 #Flavour Events
@@ -366,7 +366,7 @@ HAR_honour_matriarch = {
 }
 
 HAR_breathing_incense = {
-	development_cost = -0.15
+	development_cost = -0.075
 	build_cost = -0.15
 }
 

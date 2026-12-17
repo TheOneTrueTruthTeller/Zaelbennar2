@@ -350,7 +350,7 @@ dhenbasana_dip_aspect = {	#DIP aspect
 		
 	}
 	modifier = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	monarch_power = dip
 	ai_will_do = {
@@ -638,7 +638,7 @@ dhenbasana_mil_aspect = {	#MIL aspect
 		
 	}
 	modifier = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	monarch_power = mil
 	ai_will_do = {

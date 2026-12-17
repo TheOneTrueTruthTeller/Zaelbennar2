@@ -39,7 +39,7 @@ zaradyrra_dance_rising = {
 	morale_damage = 0.05
 }
 zaradyrra_mandala_mistake = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 zaradyrra_mandala_bard = {
 	same_religion_advisor_cost = -0.1

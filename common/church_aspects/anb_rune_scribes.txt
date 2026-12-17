@@ -66,7 +66,7 @@ rune_scribes_strength_in_labour = {
 rune_scribes_warriors_at_peace = {
 	cost = 100
 	modifier = {
-		development_cost = -0.1
+		development_cost = -0.05
 		stability_cost_to_declare_war = 1
 	}
 	ai_will_do = {

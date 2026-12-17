@@ -5183,7 +5183,7 @@ H35_gp_crimson_cathedral = { #cathedral of crimson grace
 		}
 
 		region_modifier = {
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 		}
 
 		country_modifiers = {
@@ -5213,7 +5213,7 @@ H35_gp_crimson_cathedral = { #cathedral of crimson grace
 
 		region_modifier = {
 			trade_goods_size = 0.2
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 		}
 
 		country_modifiers = {
@@ -5263,7 +5263,7 @@ H35_gp_crimson_cathedral = { #cathedral of crimson grace
 
 		region_modifier = {
 			trade_goods_size = 0.4
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 
 		country_modifiers = {

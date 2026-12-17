@@ -32,7 +32,7 @@ estate_lowercastes_organization_caste = {
 			NOT = { has_country_flag = lowercastes_is_shared }
 		}
 		modifier = {
-			development_cost = -0.10 #Full modifier, harimari are alone in the caste
+			development_cost = -0.05 #Full modifier, harimari are alone in the caste
 		}
 	}
 	conditional_modifier = { # Half Harimari
@@ -41,7 +41,7 @@ estate_lowercastes_organization_caste = {
 			has_country_flag = lowercastes_is_shared
 		}
 		modifier = {
-			development_cost = -0.05 #Half modifier, harimari share in the caste
+			development_cost = -0.025 #Half modifier, harimari share in the caste
 		}
 	}
 	conditional_modifier = { # Only Humans
@@ -100,7 +100,7 @@ estate_lowercastes_organization_caste_dhenijanraj = {
 			NOT = { has_country_flag = lowercastes_is_shared }
 		}
 		modifier = {
-			development_cost = -0.10 #Full modifier, harimari are alone in the caste
+			development_cost = -0.05 #Full modifier, harimari are alone in the caste
 		}
 	}
 	conditional_modifier = { # Half Harimari
@@ -109,7 +109,7 @@ estate_lowercastes_organization_caste_dhenijanraj = {
 			has_country_flag = lowercastes_is_shared
 		}
 		modifier = {
-			development_cost = -0.05 #Half modifier, harimari share in the caste
+			development_cost = -0.025 #Half modifier, harimari share in the caste
 		}
 	}
 	conditional_modifier = { # Only Humans
@@ -176,7 +176,7 @@ estate_lowercastes_organization_caste_bhuvauri = {
 			has_country_flag = lowercastes_is_shared
 		}
 		modifier = {
-			development_cost = -0.05
+			development_cost = -0.025
 		}
 	}
 	conditional_modifier = { # Half Humans
@@ -266,7 +266,7 @@ estate_lowercastes_organization_caste_khadisrapur = {
 			NOT = { has_country_flag = lowercastes_is_shared }
 		}
 		modifier = {
-			development_cost = -0.10 #Full modifier, harimari are alone in the caste
+			development_cost = -0.05 #Full modifier, harimari are alone in the caste
 		}
 	}
 	conditional_modifier = { # Half Harimari
@@ -275,7 +275,7 @@ estate_lowercastes_organization_caste_khadisrapur = {
 			has_country_flag = lowercastes_is_shared
 		}
 		modifier = {
-			development_cost = -0.05 #Half modifier, harimari share in the caste
+			development_cost = -0.025 #Half modifier, harimari share in the caste
 		}
 	}
 	conditional_modifier = { # Only Humans
@@ -335,7 +335,7 @@ estate_lowercastes_organization_reformed = {
 	}
 	benefits = {
 		global_manpower_modifier = 0.20		# Reward for abolishing the castes
-		development_cost = -0.05 			# Half modifier, harimari share in the caste
+		development_cost = -0.025 			# Half modifier, harimari share in the caste
 		production_efficiency = 0.05 		# Half modifier, humans share the caste
 	}	
 	ai_will_do = {

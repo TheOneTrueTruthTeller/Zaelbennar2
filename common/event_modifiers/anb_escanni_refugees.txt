@@ -205,7 +205,7 @@ autonomous_escanni_refugees = { #event 319a
 	min_local_autonomy = 25
 }
 escanni_merc_settle_down = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.10
 	local_autonomy = 0.05
 }

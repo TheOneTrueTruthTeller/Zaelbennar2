@@ -85,13 +85,13 @@ effelai_medicinal_seeds = {
 effelai_abundant_growth = {
 	trade_goods_size = 1
 	local_production_efficiency = 0.15
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 effelai_sturdy_materials = {
 	local_defensiveness = 0.15
 	local_build_cost = -0.2
 	local_build_time = -0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 effelai_heart_construction = {
 	local_production_efficiency = -0.05
@@ -202,7 +202,7 @@ effelai_effei_sprouting = {
 }
 effelai_effei_flourishing = {
 	global_trade_goods_size_modifier = 0.05
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.1
 }
 effelai_effei_sapling_spot = {
@@ -228,7 +228,7 @@ effelai_cultivating_ideas = {
 	institution_growth = 21
 }
 effelai_hub_development_growth = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 effelai_construct_the_heart = {
 	great_project_upgrade_cost = -0.2

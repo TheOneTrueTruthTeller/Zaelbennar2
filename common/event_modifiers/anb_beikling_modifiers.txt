@@ -1,15 +1,15 @@
 
 #Red Citadel Modifiers
 beikling_homeland_extra_dev_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 beikling_homeland_extra_dev_2 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 beikling_homeland_extra_dev_3 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 beikling_work_in_progress = {
@@ -43,7 +43,7 @@ legends_of_the_northern_vanguard = {
 #The Masterforge
 the_masterforge = {
 	picture = "beikling_masterforge_icon"
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 1
 }
 
@@ -53,7 +53,7 @@ metalurgic_revival = {
 
 the_masterforge_upgrade = {
 	picture = "beikling_masterforge_icon"
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size = 2
 }
 

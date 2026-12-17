@@ -74,14 +74,14 @@ arturos_navy_II = {
 
 vernham_urbanization_I = {
 	supply_limit_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	allowed_num_of_buildings = 1
 }
 
 vernham_urbanization_II = {
 	supply_limit_modifier = 0.25
 	local_defender_dice_roll_bonus = 1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	allowed_num_of_buildings = 2
 	local_defensiveness = 0.2
 }
@@ -89,7 +89,7 @@ vernham_urbanization_II = {
 vernham_urbanization_III = {
 	supply_limit_modifier = 0.50
 	local_defender_dice_roll_bonus = 2
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	allowed_num_of_buildings = 2
 	local_defensiveness = 0.3
 	local_prosperity_growth = 0.1
@@ -118,7 +118,7 @@ B47_southern_conquest = {
 }
 
 B47_eastern_rebuilding = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 stewards_of_calindal = {

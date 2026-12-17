@@ -39,7 +39,7 @@ G61_illustrious_illusions = {
 	illusion_experience_mod = 0.3
 }
 G61_time_of_rebuilding = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 G61_under_wine_stupor = {
 	picture = "kimanis_wine_cup"
