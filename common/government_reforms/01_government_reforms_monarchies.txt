@@ -4867,7 +4867,7 @@ jadd_empire = {
 			cavalry_cost = -0.15
 		}
 		gowon = {
-			infantry_fire = 0.15
+			infantry_power = 0.05
 		}
 		besholgi = {
 			global_foreign_trade_power = 0.10

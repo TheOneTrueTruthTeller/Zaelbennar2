@@ -1837,7 +1837,7 @@ spice_islands_modifier = { #Main entrepots of the Mollucas, point of origin for 
 	trade_goods_size = 3.0
 }
 
-skanemarket = { #Skånemarknaden - Biggest Herring Market in Europe
+skanemarket = { #Skï¿½nemarknaden - Biggest Herring Market in Europe
 	trade_goods_size = 2
 }
 
@@ -3053,7 +3053,7 @@ tur_harem_under_haseki_sultans_control = {
 }
 
 tur_reign_of_the_valide_sultan_modifier = { 
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	yearly_corruption = 0.2
 	legitimacy = -1
 	all_estate_loyalty_equilibrium = -0.05

@@ -1796,7 +1796,7 @@ oracular_order_reform = {
 
 	modifiers = {
 		prestige_decay = -0.02
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 		core_creation = 1
 		enemy_core_creation = 1
 		governing_capacity = -150

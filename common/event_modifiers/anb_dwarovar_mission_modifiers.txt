@@ -461,14 +461,14 @@ verkalskomdihr_archive_knowledge = {
 	technology_cost = -0.1
 }
 verkalskomdihr_firearms_1 = {
-	infantry_fire = 0.10
+	infantry_power = 0.05
 }
 verkalskomdihr_firearms_2 = {
-	infantry_fire = 0.15
+	infantry_power = 0.75
 	infantry_cost = -0.10
 }
 verkalskomdihr_firearms_3 = {
-	infantry_fire = 0.30
+	infantry_power = 0.1
 	infantry_cost = -0.20
 }
 verkalskomdihr_ranger_training = {
@@ -700,7 +700,7 @@ I25_mage_tower_replica = {
 	local_unrest = 2
 }
 I25_mage_tower_replica_upgraded = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	technology_cost = 0.1
 	country_admin_power = -1
 	local_unrest = 5
@@ -712,7 +712,7 @@ I25_own_world = {
 	administrative_efficiency = 0.1
 }
 I25_meaning_of_life = {
-	all_power_cost = -0.42
+	all_power_cost = -0.22
 }
 I25_special_relic = {
 	global_unrest = -0.5

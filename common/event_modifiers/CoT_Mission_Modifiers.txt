@@ -1,0 +1,1421 @@
+#A01 Lorent Missions
+cot_lorent_cowed = {
+	land_forcelimit = -1
+}
+
+#A18 Rubenaire Missions
+cot_rubenaire_prep = {
+	land_forcelimit = 8
+	land_maintenance_modifier = -0.2
+}
+
+#F37 Irrliam Missions
+f37_cot_southern_backing = {
+	establish_order_cost = -0.2
+	legitimacy = 0.5
+	republican_tradition = 0.1
+	num_accepted_cultures = 1
+	manpower_in_accepted_culture_provinces = 0.05
+}
+f37_cot_north_untroubled = {
+	stability_cost_modifier = -0.25
+	manpower_recovery_speed = 0.25
+	reinforce_speed = -0.25 
+}
+f37_cot_drive_gnolls = {
+	manpower_recovery_speed = 1
+	leader_siege = 1
+	war_exhaustion = 0.02
+}
+f37_cot_phoenix = {
+	tolerance_own = 2
+	all_estate_loyalty_equilibrium = 0.1
+	monarch_diplomatic_power = 1
+	max_absolutism = 20
+}
+f37_cot_renewed_bulwar = {
+	province_trade_power_value = 5
+	land_forcelimit = 0.25
+	local_manpower = 0.25
+	tax_income = 2.4
+}
+f37_cot_academy = {
+	army_tradition = 0.25
+	vassal_forcelimit_bonus = 0.25
+	global_unrest = -2
+}
+f37_cot_tolerant_f = {
+	stability_cost_modifier = 0.5
+	global_unrest = 4
+	global_heathen_missionary_strength = 0.03
+}
+f37_cot_tolerant_d = {
+	tolerance_own = -2
+	tolerance_heathen = 2
+}
+f37_cot_elf_cav = {
+	infantry_power = -0.3
+	cavalry_fire = 1
+	infantry_cost = -0.1
+	reserves_organisation = -0.1
+}
+f37_cot_prof = {
+	land_forcelimit = -0.2
+	yearly_army_professionalism = 0.01
+	drill_decay_modifier = -0.1
+	discipline = 0.025
+}
+f37_cot_mass = {
+	global_manpower_modifier = 0.2
+	vassal_forcelimit_bonus = 0.2
+	vassal_manpower_bonus = 0.2
+	discipline = -0.05
+}
+
+#F26 Gelkalis Missions
+F26_cot_grain_imports = {
+	development_cost_in_primary_culture = -0.1
+	manpower_in_culture_group_provinces = 0.1
+}
+
+#F31 Eduz-Vacyn Missions
+f31_cot_appeased_elfnobs = {
+	global_tax_modifier = 0.5
+	discipline = 0.025
+	diplomats = -1
+	reform_progress_growth = -0.2
+}
+f31_cot_curtailed_elfnobs = {
+	global_manpower_modifier = 0.1
+	all_estate_loyalty_equilibrium = 0.1
+}
+f31_cot_westwall = {
+	local_defensiveness = 0.25
+	local_defender_dice_roll_bonus = 1
+}
+f31_cot_dameslurp = {
+	trade_goods_size_modifier = -0.33
+}
+f31_cot_damestear_supply_l = {
+	shock_damage = 0.15
+	mages_loyalty_modifier = 0.1
+	global_unrest = 2
+}
+f31_cot_damestear_supply_s = {
+	shock_damage = 0.1
+}
+f31_cot_brasanni_embassy = {
+	embracement_cost = -0.25
+	trade_efficiency = 0.1
+	institution_growth = 12
+}
+
+#z89
+
+CoT_digovedan_conquer = {
+	colonists = 2
+	global_colonial_growth = 30
+}
+CoT_digovedan_pacify = {
+	colonists = 2
+	global_colonial_growth = 20
+	native_uprising_chance = -0.5
+	native_assimilation = 0.5
+}
+CoT_natural_technologies = {
+	technology_cost = 1
+	embracement_cost = 50
+}
+
+CoT_nature_spirit_refuge = {
+	local_colonial_growth = -1000
+}
+
+CoT_cannot_colonize_nature = {
+	can_not_build_colonies = yes
+}
+
+CoT_skinwalkers_modifier = {
+	loot_amount = 1
+	available_province_loot = 0.5
+	prestige_from_land = 0.15
+	leader_land_shock = 2
+	army_tradition_from_battle = 0.025
+}
+
+CoT_digoveda_free_modifier = {
+	land_morale = 0.05
+	merchants = 1
+	diplomatic_reputation = 2
+	caravan_power = 0.25
+	trade_efficiency = 0.1
+}
+
+CoT_watchers_venerated = {
+	movement_speed = 0.05
+	defensiveness = 0.075
+}
+
+CoT_fey_venerated = {
+	advisor_cost = -0.10
+	mages_loyalty_modifier = 0.05
+}
+
+CoT_watchers_modifier = {
+	hostile_attrition = 1
+	max_hostile_attrition = 2
+	defensiveness = 0.15
+	manpower_in_true_faith_provinces= 0.10
+}
+
+CoT_oakwalkers_modifier = {
+	manpower_in_true_faith_provinces= 0.15
+	global_missionary_strength = 0.05
+	missionaries = 1
+	fire_damage = 0.15
+}
+
+CoT_digoveda_capacity_increase = {
+	governing_capacity_modifier = 0.5
+}
+
+CoT_digoveda_capacity_increase_2 = {
+	governing_capacity_modifier = 0.5
+}
+
+whitescale_patrol = {
+	trade_goods_size_modifier = 0.001
+}
+
+CoT_dragon_venerated = {
+	hostile_attrition = 2
+	defensiveness = 0.25
+	land_morale = 0.05
+}
+
+CoT_elkaesal_venerated = {
+	land_attrition = -0.2
+	hostile_attrition = 2
+	land_morale = 0.05
+}
+
+CoT_eternal_blizzard = {
+	max_attrition = 4
+	local_hostile_attrition = 2
+	local_hostile_movement_speed = -0.3
+}
+
+CoT_caverns_of_ages = {
+	local_development_cost = -0.35
+}
+
+whitescale_scavenge_land = {
+	global_tax_income = 124
+}
+
+CoT_whitescale_long_march = {
+	land_morale = 0.05
+	colonists = 2
+	global_colonial_growth = 20
+	prestige = 1
+	advisor_cost = -0.05
+}
+
+CoT_escaped_mountain_whitescale = {
+	land_morale = 0.025
+	monarch_diplomatic_power = 1
+}
+
+CoT_colonize_the_wastes_whitescale = {
+	colonists = 1
+	global_colonial_growth = 25
+}
+
+CoT_ebonscales_defeated_modifier = {
+	army_tradition = 0.05
+	prestige = 1
+}
+
+CoT_whitescale_vassals = {
+	diplomatic_upkeep = 2
+}
+
+CoT_whitescale_capital = {
+	local_development_cost = -1
+	local_build_cost = -0.25
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.1
+	local_institution_spread = 0.5
+}
+
+CoT_blood_water_plant = {
+	local_development_cost = 0.05
+	local_unrest = 5
+    global_missionary_strength = 0.01
+}
+
+# CoT Bjranrik
+cot_bjarnrik_revrhavn = {
+	land_forcelimit = 4
+	global_manpower = 4
+	manpower_recovery_speed = 0.2
+}
+
+cot_bjran_deranne = {
+	naval_forcelimit = 10
+	global_sailors = 10
+}
+
+cot_alenic_grain = {
+	development_cost = -0.1
+	global_supply_limit_modifier = 0.25
+	movement_speed = 0.05
+}
+
+#CoT Wesdam
+cot_wesdam_diplomatic_approach_I = {
+	accept_vassalization_reasons = 10
+	years_to_integrate_personal_union = -15
+	diplomatic_annexation_cost = -0.15
+}
+
+cot_wesdam_diplomatic_approach_II = {
+	accept_vassalization_reasons = 10
+	years_to_integrate_personal_union = -15
+	diplomatic_annexation_cost = -0.15
+	land_morale = 0.05
+}
+
+cot_wesdam_reform_a1 = {
+	accept_vassalization_reasons = 10
+	years_to_integrate_personal_union = -15
+	diplomatic_annexation_cost = -0.15
+	reform_progress_growth = 0.2
+	land_morale = 0.05
+	naval_morale = 0.05
+}
+
+cot_wesdam_reform_b1 = {
+	accept_vassalization_reasons = 15
+	years_to_integrate_personal_union = -30
+	diplomatic_annexation_cost = -0.2
+	all_estate_loyalty_equilibrium = 0.05
+	land_morale = 0.05
+	ship_durability = 0.05
+}
+
+cot_wesdam_reform_a2 = {
+	accept_vassalization_reasons = 10
+	years_to_integrate_personal_union = -15
+	diplomatic_annexation_cost = -0.25
+	reform_progress_growth = 0.33
+	land_morale = 0.1
+	naval_morale = 0.1
+	backrow_artillery_damage = 0.05
+}
+
+cot_wesdam_reform_b2 = {
+	accept_vassalization_reasons = 15
+	years_to_integrate_personal_union = -30
+	diplomatic_annexation_cost = -0.2
+	all_estate_loyalty_equilibrium = 0.1
+	land_morale = 0.05
+	ship_durability = 0.1
+	cavalry_cost = -0.33
+	shock_damage = 0.15
+}
+
+cot_OA_ashfield_mint = {
+	province_trade_power_modifier = -1
+	tax_income = 60
+}
+
+cot_OA_mages_artificers = {
+	mages_mana_capacity = 50
+}
+
+cot_OA_combined_research = {
+	mages_mana_capacity = 50
+	mages_estate_experience_mod = 0.10
+	artificers_research_time = -0.10
+}
+
+cot_OA_joint_military_academy = {
+	mages_mana_capacity = 50
+	mages_estate_experience_mod = 0.10
+	artificers_research_time = -0.10
+	leader_land_fire = 1
+	leader_land_shock = 1
+}
+
+cot_OA_mana_fueled_rifles = {
+	infantry_shock = 0.25
+}
+
+cot_OA_mana_fueled_rifles_upkeep = {
+	mages_mana_regen = -0.5
+}
+
+cot_OA_road_network = {
+	local_governing_cost = -0.25
+	local_friendly_movement_speed = 0.25
+	supply_limit_modifier = 0.50
+}
+
+cot_OA_elven_district = {
+	min_local_autonomy = 10
+	local_manpower_modifier = 1
+	local_unrest = -5
+	local_culture_conversion_cost = 10
+	local_culture_conversion_time = 10
+}
+
+cot_OA_educate_the_emperor = {
+	mages_ruler_experience_mod = 1
+}
+
+cot_OA_aldresian_garrison = {
+	local_defensiveness = 0.25
+}
+
+cot_OA_invited_second_sons = {
+	manpower_recovery_speed = 0.10
+	advisor_pool = 1
+}
+
+cot_OA_avatar_of_aldresia = {
+	monarch_spell_levels = 1
+	land_forcelimit = 3
+}
+
+cot_OA_herald_of_aldresia = {
+	monarch_spell_levels = 1
+	monarch_lifespan = 1
+	land_forcelimit = 6
+}
+
+cot_OA_champion_of_aldresia = {
+	monarch_spell_levels = 1
+	monarch_lifespan = 1
+	monarch_military_power = 1
+	land_forcelimit = 9
+}
+
+cot_OA_chosen_of_aldresia = {
+	monarch_spell_levels = 1
+	monarch_lifespan = 1
+	monarch_military_power = 1
+	papal_influence = 5
+	curia_powers_cost = -0.25
+	land_forcelimit = 12
+}
+
+A15_rubyhold_alliance = {
+	diplomatic_reputation = 2
+	diplomatic_upkeep = 1
+	prestige = 0.5
+}
+
+A15_military_support = {
+	land_forcelimit = 10
+	land_morale = 0.10
+}
+
+A15_dameshead_control = {
+	heavy_ship_power = 0.2
+	naval_maintenance_modifier = -0.1
+}
+
+A15_trout_trade = {
+	trade_goods_size = 2.5
+}
+
+A15_blood_wine = {
+	trade_goods_size = 2.5
+}
+
+A15_inhumanity_1 = {
+	mages_ruler_experience_mod = 0.25
+	monarch_lifespan = 1
+}
+
+A15_inhumanity_2 = {
+	mages_ruler_experience_mod = 0.25
+	monarch_lifespan = 2.5
+}
+
+A15_inhumanity_3 = {
+	mages_ruler_experience_mod = 0.25
+	monarch_lifespan = 5
+	mages_mana_regen = 0.5
+	global_unrest = 2.5
+}
+
+A15_inhumanity_4 = {
+	mages_mana_regen = 1
+	monarch_lifespan = 10
+	mages_ruler_experience_mod = 0.5
+	global_unrest = 5
+}
+
+A15_forbidden_academy_province = {
+	global_unrest = 1
+}
+
+A15_lorentaine_headmaster = {
+	stability_cost_modifier = -0.15
+	global_autonomy = -0.05
+}
+
+A15_corrupted_ruby_crown = {
+	reasons_to_elect = -20
+	legitimacy = 1
+	monarch_admin_power = 1
+	monarch_diplomatic_power = 1
+	monarch_military_power = 1
+}
+
+A15_speak_with_dead_upgraded = {
+	mages_mana_regen = 0.1
+	advisor_cost = -0.15
+}
+
+cot_khozrugan_east = {
+	siege_ability = 0.10
+}
+
+cot_khozrugan_west = {
+	land_attrition = -0.10
+}
+
+cot_searched_for_dookan = {
+	local_tax_modifier = -0.05
+	local_unrest = -2.5
+	local_autonomy = -0.1
+}
+
+cot_shrine_to_dookan = {
+	global_missionary_strength = 0.03
+	country_military_power = 1
+}
+
+cot_shrine_to_dookan_dip = {
+	global_missionary_strength = 0.03
+	country_diplomatic_power = 1
+}
+
+cot_shrine_to_dookan_adm = {
+	global_missionary_strength = 0.03
+	country_admin_power = 1
+}
+
+cot_burnt_vampires = {
+	years_of_nationalism = -3
+	shock_damage_received = -0.05
+}
+
+cot_dookan_guidance_khozrugan = {
+	local_tax_modifier = 0.10
+	local_production_efficiency = 0.10
+	local_unrest = -5
+	local_autonomy = -0.1
+}
+
+cot_gerudian_slaves_used = {
+	local_unrest = 10
+	min_local_autonomy = 25
+}
+
+Z51_cot_castanor_wallbreaker = {
+	siege_ability = 0.25
+}
+
+cot_divining_for_dookan = {
+	mages_estate_experience_mod = 0.1
+	mages_mana_regen = 0.25
+}
+
+cot_orcish_castanor = {
+	fort_defense = 0.15
+	local_hostile_attrition = 1
+}
+
+gharmargma_expedition_force_cot = {
+	colonists = 2
+	auto_explore_adjacent_to_colony = yes
+	global_colonial_growth = 100
+	tax_income = 124
+}
+
+development_boom_cot_x53 = {
+	local_development_cost = -0.1
+}
+
+X53_governing_a_race = {
+	governing_capacity_modifier = 0.25
+	governing_cost = -0.15
+}
+
+X53_final_genie_bound = {
+	all_estate_loyalty_equilibrium = 0.1
+	advisor_cost = -0.1
+	global_trade_goods_size_modifier = 0.05
+}
+
+X53_second_genie_bound = {
+	all_estate_loyalty_equilibrium = 0.05
+	advisor_cost = -0.075
+}
+
+X53_first_genie_bound = {
+	advisor_cost = -0.05
+}
+
+X53_magical_might = {
+	mages_estate_experience_mod = 0.5
+	mages_ruler_experience_mod = 0.75
+}
+
+X53_widespread_condemnation = {
+	improve_relation_modifier = -0.25
+	diplomatic_reputation = -1
+}
+
+X53_debtors_bodies = {
+	trade_goods_size = 1.5
+	local_unrest = 5
+}
+
+X53_compel_the_nation = {
+	trade_goods_size_modifier = 0.2
+	local_unrest = 1
+}
+
+X53_compel_the_workers = {
+	trade_goods_size_modifier = 0.15
+	local_unrest = 2
+}
+
+X53_compel_the_servants = {
+	trade_goods_size_modifier = 0.1
+	local_unrest = 3
+}
+
+X53_genie_vitality = {
+	monarch_lifespan = 5
+}
+
+X53_enriched_bargains = {
+	trade_efficiency = 0.10
+	global_tax_modifier = 0.10
+	global_unrest = 3
+}
+
+X53_enemies_broken = {
+	all_estate_loyalty_equilibrium = 0.25
+	all_estate_influence_modifier = -0.25
+	siege_ability = 0.15
+	land_maintenance_modifier = 0.10
+}
+
+X53_devour_it_all = {
+	manpower_recovery_speed = 0.1
+	diplomatic_reputation = -1
+	mages_mana_regen = 0.5
+}
+
+X53_the_feast_of_minds = {
+	all_power_cost = -0.025
+	mages_estate_experience_mod = 0.1
+	mages_ruler_experience_mod = 0.15
+}
+
+X53_the_grand_bazaar = {
+	merchants = 2
+}
+
+X53_the_sandstone_legion = {
+	infantry_power = 0.05
+}
+
+X53_ogre_surge = {
+	land_forcelimit = 5
+}
+
+X53_development_booming_again = {
+	local_development_cost = -0.2
+}
+
+X53_expeditionary_force = {
+	may_establish_frontier = yes
+	global_tax_modifier = -0.5
+	manpower_recovery_speed = -0.25
+}
+
+X53_expeditionary_force_two = {
+	may_establish_frontier = yes
+	global_tax_modifier = -0.75
+	manpower_recovery_speed = -0.5
+	colonists = 2
+	global_colonial_growth = 50
+}
+
+X53_contracted_minorities = {
+	global_missionary_strength = 0.075
+	missionaries = 1
+	may_not_convert_territories = yes
+}
+
+X53_cultural_contracts = {
+	culture_conversion_cost = -0.33
+	culture_conversion_time = -0.25
+	num_accepted_cultures = -3
+	years_of_nationalism = -5
+}
+
+X53_the_ogre_state = {
+	culture_conversion_cost = -0.33
+	culture_conversion_time = -0.33
+	num_accepted_cultures = -10
+	years_of_nationalism = -10
+	global_missionary_strength = 0.05
+	missionaries = 1
+	may_not_convert_territories = yes
+	prestige = 1
+	monthly_splendor = 2.5
+}
+
+X53_troops_mobilized = {
+	movement_speed = 0.25
+	land_morale = 0.05
+	manpower_recovery_speed = 0.05
+	siege_ability = 0.05
+}
+
+development_boom_cot_x53_big = {
+	development_cost = -0.15
+}
+
+X53_binding_wood = {
+	trade_goods_size = 5
+	local_development_cost = 0.15
+	trade_value_modifier = 0.15
+	picture = "ironwood"
+}
+
+X53_threefold_binding = {
+	max_estate_spell_levels = 3
+	mages_estate_experience_mod = 0.15
+}
+
+X53_ogre_merchants = {
+	merchants = 1
+}
+
+X53_the_second_bazaar = {
+	trade_goods_size = 2
+	local_manpower_modifier = 0.2
+}
+
+X53_mana_drain = {
+	mages_mana_regen = -5
+}
+
+X53_the_black_bazaar = {
+	trade_efficiency = 0.15
+	global_trade_goods_size_modifier = 0.15
+	global_unrest = 3
+}
+
+X53_the_chained_legion = {
+	discipline = 0.05
+	siege_ability = 0.1
+	land_maintenance_modifier = 0.15
+}
+
+X53_the_ogre_god_king = {
+	all_power_cost = -0.05
+	advisor_cost = -0.1
+	global_unrest = 2
+}
+
+X51_nobodies_prey = {
+	defensiveness = 0.25
+	hostile_attrition = 2
+	land_forcelimit = 4
+}
+
+X51_borrowed_discipline = {
+	drill_gain_modifier = 0.20
+}
+
+X51_fortification_focus = {
+	fort_maintenance_modifier = -0.25
+}
+
+X51_magical_survival = {
+	monarch_lifespan = 2.5
+	mages_ruler_experience_mod = 0.15
+}
+
+X51_forged_vessel = {
+	defensiveness = 0.15
+	fort_maintenance_modifier = -0.10
+}
+
+X51_ossuary_heart = {
+	manpower_recovery_speed = 0.10
+}
+
+X51_faceted_soul = {
+	mages_ruler_experience_mod = 0.25
+	advisor_cost = -0.1
+}
+
+X51_dissent_disavowed = {
+	global_unrest = -3
+}
+
+X51_magical_construction = {
+	local_build_cost = -0.75
+}
+
+X51_magical_focus = {
+	build_cost = 0.25
+	global_tax_modifier = -0.25
+	production_efficiency = -0.25
+}
+
+X51_sleepless_watch = {
+	local_garrison_size = 0.15
+}
+
+X51_sleepless_watch_capital = {
+	local_garrison_size = 0.15
+	mages_mana_regen = 0.15
+}
+
+X51_genie_tutelage = {
+	mages_estate_experience_mod = 0.15
+}
+
+X51_brass_embassy = {
+	local_production_efficiency = 0.15
+}
+
+X51_center_of_wards = {
+	max_attrition = 3
+	local_hostile_attrition = 3
+	local_defender_dice_roll_bonus = 1
+	supply_limit_modifier = 0.5
+	fort_level = 1 #THIS BYPASSES THE RULE IF IT MAKES A NEW FORT 
+}
+
+X51_ward_effect = {
+	max_attrition = 1
+	local_hostile_attrition = 1
+	local_defensiveness = 0.15
+	local_garrison_damage = 0.25
+}
+
+X51_genie_debt_one = {
+	global_tax_modifier = -0.15
+	production_efficiency = -0.15
+	land_maintenance_modifier = 0.10
+}
+
+X51_genie_debt_two = {
+	global_tax_modifier = -0.10
+	production_efficiency = -0.10
+	land_maintenance_modifier = 0.10
+}
+
+X51_genie_debt_three = {
+	global_tax_modifier = -0.05
+	production_efficiency = -0.05
+	land_maintenance_modifier = 0.10
+}
+
+X51_genie_debt_repayed = {
+	prestige = 1.5
+	legitimacy = 1
+	country_admin_power = 1
+}
+
+X51_half_economy_necronomics = {
+	defensiveness = 0.1
+	global_tax_modifier = 0.1
+	production_efficiency = 0.05
+}
+
+X51_full_economy_necronomics = {
+	global_tax_modifier = 0.15
+	production_efficiency = 0.1
+	global_trade_goods_size_modifier = 0.025
+}
+
+X51_half_fortification_necronomics = {
+	defensiveness = 0.15
+	global_tax_modifier = 0.05
+	production_efficiency = 0.05
+}
+
+X51_full_fortification_necronomics = {
+	defensiveness = 0.2
+	garrison_damage = 0.15
+	garrison_size = 0.10
+}
+
+X51_erubas_development = {
+	local_development_cost = -0.5
+}
+
+X51_twin_eternities = {
+	mages_ruler_experience_mod = 0.25
+	mages_estate_experience_mod = 0.25
+	mages_mana_regen = 0.5
+	advisor_cost = -0.15
+}
+
+W37_secured_flank = {
+	war_exhaustion = -0.15
+}
+
+W37_troll_dens = {
+	local_hostile_attrition = 2
+	tax_income = 6
+}
+
+W37_troll_attrition = {
+	max_hostile_attrition = 4
+}
+
+W37_rapid_advancement = {
+	land_morale = -0.15
+}
+
+W37_troll_envoys = {
+	fort_maintenance_modifier = -0.05
+}
+
+W37_troll_lairs = {
+	local_hostile_attrition = 2
+	tax_income = 10
+}
+
+W37_troll_traps = {
+	local_hostile_attrition = 4
+	tax_income = 8
+	local_development_cost = -0.10
+}
+
+W37_troll_towers = {
+	local_development_cost = -0.25
+}
+
+W37_spread_the_light = {
+	colonists = 1
+	global_colonial_growth = 75
+}
+
+W37_taxing_metals = {
+	global_regiment_recruit_speed = -0.25
+	development_cost = -0.025
+	global_tax_income = 32
+}
+W37_taxing_wool = {
+	movement_speed = 0.15
+	global_tax_income = 42
+}
+W37_taxing_gold = {
+	global_tax_income = 122
+	prestige_decay = -0.005
+}
+W37_taxing_rare_goods = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.10
+	global_tax_income = 52
+}
+W37_taxing_livestock = {
+	supply_limit_modifier = 0.25
+	land_attrition = -0.15
+	global_tax_income = 22
+}
+W37_taxing_slaves = {
+	missionaries = 1
+	global_missionary_strength = 0.05
+	diplomatic_reputation = -2
+	global_tax_income = 102
+}
+W37_taxing_wood = {
+	build_cost = -0.10
+	global_tax_income = 52
+}
+W37_taxing_fur = {
+	prestige = 1
+	global_tax_income = 92
+}
+
+W37_magical_longevity = {
+	monarch_lifespan = 0.5
+	mages_estate_experience_mod = 0.25
+	mages_ruler_experience_mod = 0.25
+}
+
+W37_crushed_jaher = {
+	prestige = 1
+	legitimacy = 1
+}
+
+W37_zealots_triumphant = {
+	land_morale = 0.05
+}
+
+W37_troll_cities = {
+	local_development_cost = -0.35
+}
+
+W37_devoted_zealots = {
+	local_missionary_strength = -0.1
+	local_religious_conversion_resistance = 1
+	local_tolerance_of_heathens = -3
+	local_tolerance_of_heretics = -3
+}
+
+ilvandet_rangers_ledger = {
+    land_attrition = -0.15
+}
+
+ilvandet_wildlife_sanctuary = {
+    local_unrest = -3
+    local_production_efficiency = 0.15
+	prestige = 0.5
+}
+
+B70_woods_power = {
+	land_forcelimit = 5
+}
+
+ilvandet_grovemens_agreement = {
+    production_efficiency = 0.10
+}
+
+ilvandet_wardens_mustered = {
+    land_morale = 0.10
+    manpower_recovery_speed = 0.15
+}
+
+ilvandet_crown_of_the_deruwren = {
+    global_unrest = -1
+    production_efficiency = 0.10
+    manpower_recovery_speed = 0.10
+}
+
+carneter_grove_base = {
+    local_tax_modifier = 0.10
+}
+
+carneter_grove_communion = {
+    local_tax_modifier = 0.10
+    local_production_efficiency = 0.10
+    local_manpower_modifier = 0.10
+}
+
+carneter_sanctuary_base = {
+    local_unrest = -1
+    local_production_efficiency = 0.10
+}
+
+carneter_sanctuary_breeding = {
+    local_unrest = -2
+    local_production_efficiency = 0.20
+}
+
+carneter_sanctuary_living = {
+    local_unrest = -2
+    local_production_efficiency = 0.20
+    trade_goods_size = 1
+    local_manpower_modifier = 0.25
+}
+
+carneter_unified_court = {
+    stability_cost_modifier = -0.10
+}
+
+carneter_old_borders = {
+    diplomatic_reputation = 2
+    diplomatic_annexation_cost = -0.25
+}
+
+carneter_kingdom = {
+    diplomatic_reputation = 3
+    prestige = 1
+	global_tax_modifier = 0.05
+}
+
+carneter_college_network = {
+    advisor_cost = -0.15
+}
+
+carneter_covenant = {
+    advisor_cost = -0.10
+}
+
+carneter_grovemen_charter = {
+    build_cost = -0.10
+}
+
+carneter_woodland_industry = {
+    production_efficiency = 0.15
+}
+
+carneter_root_roads = {
+    movement_speed = 0.10
+}
+
+carneter_woodland_wealth = {
+    merchants = 1
+    global_trade_goods_size_modifier = 0.05
+	trade_efficiency = 0.1
+}
+
+carneter_expanded_wardens = {
+    land_morale = 0.05
+}
+
+carneter_gorge_defences = {
+    defensiveness = 0.25
+}
+
+carneter_rangers = {
+    infantry_power = 0.05
+    movement_speed = 0.10
+}
+
+carneter_unbroken_green = {
+    fort_maintenance_modifier = -0.15
+	max_hostile_attrition = 2.5
+	hostile_attrition = 2.5
+}
+
+carneter_root_rain = {
+    production_efficiency = 0.15
+}
+
+carneter_root_rain_greater = {
+    production_efficiency = 0.25
+}
+
+carneter_thornwall = {
+    defensiveness = 0.25
+}
+
+carneter_thornwall_greater = {
+    defensiveness = 0.40
+}
+
+carneter_wild_eyes = {
+    leader_land_manuever = 1
+    land_attrition = -0.10
+}
+
+carneter_wild_eyes_greater = {
+    leader_land_manuever = 2
+    land_attrition = -0.20
+}
+
+carneter_wild_hunt = {
+    infantry_power = 0.10
+    reinforce_speed = 0.25
+}
+
+carneter_crown_stewardship = {
+    global_trade_goods_size_modifier = 0.15
+    state_maintenance_modifier = -0.25
+	free_adm_policy = 1
+}
+
+carneter_crown_hunt = {
+    infantry_power = 0.10
+    leader_land_manuever = 1
+}
+
+carneter_crown_veil = {
+	mages_mana_capacity = 100
+	mages_estate_experience_mod = 0.5
+	mages_mana_regen = 0.5
+}
+
+carneter_rite_cooldown = { }
+
+carneter_hart_haven = {
+    local_unrest = -1
+    local_production_efficiency = 0.10
+}
+
+carneter_hart_watch = {
+    local_manpower_modifier = 0.15
+    local_defensiveness = 0.15
+}
+
+carneter_boar_haven = {
+    local_unrest = -1
+    local_production_efficiency = 0.10
+}
+
+carneter_boar_watch = {
+    local_manpower_modifier = 0.15
+    local_defensiveness = 0.15
+}
+
+carneter_moonwing_haven = {
+    local_unrest = -1
+    local_production_efficiency = 0.10
+}
+
+carneter_moonwing_watch = {
+    local_manpower_modifier = 0.15
+    local_defensiveness = 0.15
+}
+
+carneter_court_project_ongoing = { }
+
+carneter_grand_rite_ongoing = { }
+
+binwarji_emergency_relief = {
+    global_unrest = -2
+    stability_cost_modifier = -4.5
+    morale_damage_received = -1.75
+    land_forcelimit_modifier = 0.30
+}
+binwarji_unsettled_nobles = {
+    legitimacy = -0.25
+}
+binwarji_unsettled_forges = {
+    infantry_cost = 0.05
+}
+binwarji_unsettled_taafi = {
+    global_tax_modifier = -0.05
+}
+binwarji_unsettled_champion = {
+    army_tradition = -0.25
+}
+binwarji_unsettled_dunes = {
+    production_efficiency = -0.05
+}
+binwarji_princely_titles = {
+    nobles_loyalty_modifier = 0.05
+    global_tax_modifier = -0.1
+}
+binwarji_royal_offices = {
+    yearly_corruption = 0.1
+}
+binwarji_forge_repairs = {
+    reinforce_cost_modifier = 0.10
+}
+binwarji_steel_advance = {
+    infantry_cost = 0.10
+}
+binwarji_taafi_charter = {
+    trade_efficiency = -0.10
+}
+binwarji_taafi_compact = {
+    manpower_recovery_speed = -0.10
+}
+binwarji_crown_champion = {
+    legitimacy = 0.5
+}
+binwarji_arena_merit = {
+    leader_land_shock = 1
+	prestige = -1
+}
+binwarji_dune_wards = {
+    defensiveness = 0.10
+	land_morale = -0.05
+}
+binwarji_ogre_guides = {
+    land_attrition = -0.10
+	movement_speed = -0.10
+}
+binwarji_authority_recovered = {
+    global_unrest = -1
+}
+
+binwarji_settled_all_affairs = {
+	global_unrest = -3
+	core_creation = -0.15
+}
+binwarji_sigilan_return = {
+    diplomatic_reputation = 3
+}
+binwarji_trade_propagation = {
+	ship_power_propagation = 0.30
+}
+binwarji_janama_united = {
+    global_tax_modifier = 0.15
+    state_maintenance_modifier = -0.10
+}
+binwarji_kubaci_roads = {
+    movement_speed = 0.10
+    trade_steering = 0.10
+}
+binwarji_eastern_march = {
+    defensiveness = 0.1
+}
+binwarji_ironwood_landings = {
+    colonists = 1
+	global_colonial_growth = 25
+}
+binwarji_western_ports = {
+    trade_efficiency = 0.1
+    naval_maintenance_modifier = -0.10
+}
+binwarji_dendugma_contract = {
+    production_efficiency = 0.10
+}
+binwarji_monastery_forges = {
+    local_production_efficiency = 0.20
+    local_manpower_modifier = 0.15
+}
+binwarji_steel_commission = {
+
+}
+binwarji_biakata_steel = {
+    infantry_power = 0.10
+    reinforce_cost_modifier = -0.15
+}
+binwarji_honest_weights = {
+    trade_efficiency = 0.15
+}
+binwarji_silver_exchanges = {
+    merchants = 1
+    inflation_reduction = 0.10
+}
+binwarji_flame_champions = {
+    discipline = 0.025
+}
+binwarji_stone_champions = {
+	land_morale = 0.05
+}
+binwarji_wind_champions = {
+    movement_speed = 0.1
+	shock_damage = 0.05
+}
+binwarji_binding_research = {
+
+}
+binwarji_stone_vessels = {
+
+}
+binwarji_awakening_sentinels = {
+
+}
+binwarji_aros_sentinels = {
+    shock_damage_received = -0.10
+}
+binwarji_capital_guardians = {
+    local_defensiveness = 0.50
+    local_garrison_size = 0.50
+	fort_level = 5
+}
+binwarji_restored_imperial_authority = {
+    global_unrest = -3
+    governing_capacity_modifier = 0.50
+    all_estate_loyalty_equilibrium = 0.15
+	state_maintenance_modifier = -0.15
+}
+
+binwarji_permanent_mine = {
+	local_gold_depletion_chance_modifier = -1
+}
+
+L96_traverse_the_wastes = {
+	colonists = 1
+	global_colonial_growth = 25
+}
+
+L97_take_the_wastes = {
+	may_establish_frontier = yes
+}
+
+eduz_final_stand = {
+	land_forcelimit = 5
+	land_morale = 0.15
+}
+
+cot_divination_build = {
+	local_build_cost = -0.20
+	local_build_time = -0.10
+}
+
+cot_divination_envoy = {
+	can_fabricate_for_vassals = yes
+	unjustified_demands = -0.15
+	diplomats = 2
+}
+
+cot_divination_host = {
+	movement_speed = 0.10
+	land_attrition = -0.05
+}
+
+ar_hs_active = {
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+ar_hs_casting_cooldown = {
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+
+ar_hs_tier_1 = {
+    discipline = 0.015
+    siege_ability = 0.04
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+
+ar_hs_tier_2 = {
+    discipline = 0.025
+    siege_ability = 0.08
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+
+ar_hs_tier_3 = {
+    discipline = 0.05
+    siege_ability = 0.12
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+
+ar_hs_tier_4 = {
+    discipline = 0.075
+    siege_ability = 0.16
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+
+ar_hs_tier_5 = {
+    discipline = 0.1
+    siege_ability = 0.20
+    picture = "necromancy_mod_icon_spell_modifier"
+}
+
+ar_fs_visions_window = {
+    picture = "divination_mod_icon_spell_modifier"
+}
+ar_fs_casting_cooldown = {
+    picture = "divination_mod_icon_spell_modifier"
+}
+ar_fs_foreseen_battle = {
+	global_attacker_dice_roll_bonus = 1
+	global_defender_dice_roll_bonus = 1
+    picture = "divination_mod_icon_spell_modifier"
+}
+ar_fs_perfect_audience = {
+	all_power_cost = -0.05
+	development_cost = -0.025
+	development_cost_in_primary_culture = -0.05
+    picture = "divination_mod_icon_spell_modifier"
+}
+

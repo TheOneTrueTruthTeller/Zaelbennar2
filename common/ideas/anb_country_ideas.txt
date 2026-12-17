@@ -6940,7 +6940,7 @@ I13_ideas = {
 		global_spy_defence = 0.2
 	}
 	I13_origin_of_flintlock_schematics = {
-		infantry_fire = 0.2
+		infantry_power = 0.05
 	}
 	I13_herbal_remedies = {
 		land_attrition = -0.15
@@ -8240,7 +8240,7 @@ I45_ideas_legacy = {
 		global_spy_defence = 0.2
 	}
 	I45_a_bow_in_every_home = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -8277,7 +8277,7 @@ I45_ideas_elyn = {
 		global_own_trade_power = 0.2
 	}
 	I45_ash_children = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	I45_war_of_the_black_tower = {
 		army_tradition = 1
@@ -8317,7 +8317,7 @@ I45_ideas_drennen = {
 		global_own_trade_power = 0.2
 	}
 	I45_ash_children = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	I45_war_of_the_black_tower = {
 		army_tradition = 1
@@ -8358,7 +8358,7 @@ I45_ideas_cenag = {
 		global_own_trade_power = 0.2
 	}
 	I45_ash_children = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	I45_war_of_the_black_tower = {
 		army_tradition = 1
@@ -8400,7 +8400,7 @@ I45_ideas_ayeth = {
 		global_own_trade_power = 0.2
 	}
 	I45_ash_children = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	I45_war_of_the_black_tower = {
 		army_tradition = 1
@@ -9576,7 +9576,7 @@ R06_ideas = {
 		advisor_cost = -0.1
 	}
 	R06_chakrams_of_bubhagapur = {
-		infantry_fire = 0.10
+		infantry_power = 0.05
 		cavalry_fire = 0.25
 	}
 	R06_ghankedheni_irregulars = {
@@ -16113,7 +16113,7 @@ U14_ideas = {
 		global_tax_modifier = 0.1
 	}
 	U14_shepherds_and_slings = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		#fire_damage = 0.05
 	}
 	U14_control_the_specie_supply = {
@@ -16261,7 +16261,7 @@ H92_ideas = {
 		horde_unity = 1
 	}
 	H92_boomrocks = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -18589,7 +18589,7 @@ Y29_ideas = {
 		adm_tech_cost_modifier = -0.1
 	}
 	Y29_xiji_dragons = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -19473,7 +19473,7 @@ Y00_ideas = {
 		global_unrest = -1
 	}
 	Y00_sunrise_legions = { #Mixed legions of the Sunrise Empire
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	Y00_equals_beneath_the_rising_sun = { #All are equal in the eyes of the Sunrise Court
 		tolerance_heathen = 2
@@ -19882,7 +19882,7 @@ F30_ideas = {
 F41_ideas = {
 	start = {
 		movement_speed = 0.15
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 
 	bonus = {
@@ -22917,7 +22917,7 @@ F48_ideas = {
 		horde_unity = 0.5
 	}
 	F48_brood_forged_by_steel = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -26333,7 +26333,7 @@ F54_ideas = {
 #Theinos
 U27_ideas = { #Made by @Ottokard#1942
 	start = {
-		infantry_fire = 0.15 #they enthusiastically adopt guns
+		infantry_power = 0.05 #they enthusiastically adopt guns
 		development_cost = -0.075 #a lot of "free" land
 	}
 	bonus = {
@@ -27653,7 +27653,7 @@ R48_ideas = {
 		diplomatic_reputation = 1 #Remained Loyal to the Raja even as the house burned down.
 	}
 	R48_archer_auxilia = { #Area famous for human archers, and they useful auxiliaries.
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	R48_know_their_place = { #humans in area are golden palace loyalists, and religion for them is great stabilizing force.
 		tolerance_own = 2
@@ -27735,7 +27735,7 @@ L50_ideas = {
 		global_own_trade_power = 0.15
 	}
 	L50_atypical_armaments = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	L50_five_bridges = {
 		state_maintenance_modifier = -0.20
@@ -27951,7 +27951,7 @@ R53_ideas = {
 		global_manpower_modifier = 0.15
 	}
 	R53_bowmen_of_rahen = { #Bowmen of Rahen, ever since harpies tried to loot us we drill our soldiers in archery
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		infantry_power = 0.05
 	}
 	R53_a_new_administration = { #A New Administration, we do not have corrupt advisors and administrators like the rest of the raj we are better
@@ -28151,7 +28151,7 @@ L21_ideas = {
 		prestige = 1
 	}
 	L21_early_sarhaly_rifles = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	L21_the_eruption_of_dendugma = {
 		war_exhaustion = -0.02
@@ -29622,7 +29622,7 @@ A96_ideas = {
 	}
 	A96_with_lance_and_fire = {
 		cavalry_shock = 0.10
-		infantry_fire = 0.10
+		infantry_power = 0.05
 	}
 	A96_grain_wine = {
 		global_unrest = -1
@@ -29895,7 +29895,7 @@ A71_ideas = {
 		leader_naval_manuever = 1
 	}
 	A71_a_fine_grind = { #fine flour makes for fine gunpowder used in muskets
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	A71_greymill_rectorate = { #Bluefoot Ravelian center
 		papal_influence = 0.5
@@ -29940,7 +29940,7 @@ L83_ideas = {
 		production_efficiency = 0.1
 	}
 	L83_efficient_reloading = { #Some firearm adjustments allow the same mutations to be utilised in war
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -30087,7 +30087,7 @@ L81_ideas = {
 		production_efficiency = 0.1
 	}
 	L81_restraint_of_the_claw = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	L81_clearing_a_path = {
 		caravan_power = 0.25
@@ -31675,7 +31675,7 @@ L08_ideas = {
 		harsh_treatment_cost = -0.2
 	}
 	L08_a_modern_army = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		leader_land_fire = 1
 	}
 }
@@ -32171,7 +32171,7 @@ S19_ideas = {
 		yearly_corruption = -0.1
 	}
 	S19_jaqadeeq_tactics = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	S19_city_of_wealth = {
 		global_prov_trade_power_modifier = 0.1
@@ -32533,7 +32533,7 @@ G44_ideas = {
 		idea_cost = -0.1 #A lot of Ja'adkalii would heavily lean into artificery after the arrival of the Triarchy artificers.
 	}
 	G44_leptone_gunners = {
-		infantry_fire = 0.15 #Yay, guns. Direct reference to the unit.
+		infantry_power = 0.05 #Yay, guns. Direct reference to the unit.
 	}
 	G44_scaled_statesmen = {
 		reform_progress_growth = 0.15 #Even if Leptone would end up being annexed by the Triarchy, they are fully integrated in society. Zurzumexia was especially tolerant towards Ruinborn and was established near Leptone, so most remnants of the tribe live with kobolds.
@@ -38177,7 +38177,7 @@ G76_ideas = {
     }
     
     G76_first_grenadiers_of_taychend = { 
-        infantry_fire = 0.15
+        infantry_power = 0.05
     }
     
     G76_heart_of_taychendi_liberty = {
@@ -38584,7 +38584,7 @@ J91_ideas = {
 		envoy_travel_time = -0.25
 	}
 	J91_chuquykuna = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -47020,7 +47020,7 @@ U57_ideas = {
 	
 	U57_incorporate_the_legion = { # Incorporate the Legion. The Onyx Legion/Neratica was known for its zealotry and its military prowess. While we care little for the former, the latter is worthy to be integrated into our army.
 		army_tradition_decay = -0.01
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	
 	U57_crimson_masks_onyx_skulls = { # Crimson Masks and Onyx Skulls. Tradition born from the mix of Neratican and Chesohoshi custom (and Quitl). One day each year, the people of the Reaper's Coast gather in remembrance of the dead and wear either make-up or mask of a black skull with a red face (basically Anbennar Day of the Deads).
@@ -48492,7 +48492,7 @@ Y90_ideas = { #Tsuista Khul
 		shock_damage_received = -0.1
 	}
 	Y90_kuuldaari_archers = {
-		infantry_fire = 0.1
+		infantry_power = 0.05
 	}
 	Y90_spirit_farms = {
 		production_efficiency = 0.1
@@ -49325,7 +49325,7 @@ S80_ideas = {
 		adm_advisor_cost = -0.25
 	}
 	S80_bullseye_counters_frenzy = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 }
 
@@ -49584,7 +49584,7 @@ F67_ideas = { #Zinhakan
 		production_efficiency = 0.1
 	}
 	F67_the_gunpowder_horde = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	F67_seascourge_legacy = {
 		naval_morale = 0.1
@@ -49717,7 +49717,7 @@ Q00_ideas = { #Golkora
 		inflation_reduction = 0.1
 	}
 	Q00_planetouched_in_kheteratan_army = {
-		infantry_fire = 0.15
+		infantry_power = 0.05
 	}
 	Q00_moument_of_humac_and_southern_temple_of_castellos = {
 		tolerance_heathen = 1
@@ -53501,7 +53501,7 @@ N75_ideas = {
 	}
 	
 	N75_thunder_gun = { #description
-		infantry_fire = 0.25
+		infantry_power = 0.075
 	}
 }
 

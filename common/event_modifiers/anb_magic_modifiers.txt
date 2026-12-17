@@ -970,11 +970,11 @@ divination_2_manipulated_fortune_mod_buffed = {
 	picture = "war_magic"
 }
 divination_3_foresight_mod = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	picture = "divination_mod_icon_spell_modifier"
 }
 divination_3_foresight_mod_buffed = {
-	all_power_cost = -0.15
+	all_power_cost = -0.1
 	picture = "divination_mod_icon_spell_modifier"
 }
 

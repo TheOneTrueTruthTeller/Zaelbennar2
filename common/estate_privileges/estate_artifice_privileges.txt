@@ -15308,7 +15308,7 @@ artifice_invention_reaver_axe_rifle = {
 	benefits = {
 		artificers_privilege_slots = 1
 		tec_brilliance_influence = 0.02
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		shock_damage = 0.10
 	}
 

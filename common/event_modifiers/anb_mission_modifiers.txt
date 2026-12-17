@@ -1934,12 +1934,12 @@ aelnar_covent_total_control = {
 }
 
 aelnar_covent_the_covenant = {
-	all_power_cost = -0.075
+	all_power_cost = -0.025
 	min_autonomy_in_territories = -0.075
 }
 
 aelnar_covent_all_seeing_eye = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	min_autonomy_in_territories = -0.1
 }
 
@@ -9375,7 +9375,7 @@ varamhar_the_varamhar_academy = {
 }
 
 varamhar_influx_of_magical_talent = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 }
 
 varamhar_light_shed_on_issues = {
@@ -13803,7 +13803,7 @@ Y51_tomb_power_medium = {
 }
 
 Y51_tomb_power_high = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_tax_income = -48
 }
 
@@ -15927,7 +15927,7 @@ black_politics = {
 
 black_far_and_wide = {
 	possible_policy = 1
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	mages_ruler_experience_mod = 1
 }
 

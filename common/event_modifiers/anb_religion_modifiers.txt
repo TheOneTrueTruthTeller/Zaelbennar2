@@ -1698,7 +1698,7 @@ nsc_sitandu_activated = {
 }
 
 nsc_asra_enu_activated = {
-	all_power_cost = -0.10
+	all_power_cost = -0.05
 }
 
 nsc_medinavan_effect = {

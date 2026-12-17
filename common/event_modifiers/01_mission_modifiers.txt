@@ -8481,7 +8481,7 @@ tur_religious_legal_code_level_3 = {	#Permanent
 tur_second_islamic_golden_era_modifier = {
 	land_morale = 0.1
 	naval_morale = 0.1
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_trade_goods_size_modifier = 0.1
 	max_absolutism = 5
 	max_revolutionary_zeal = 10
@@ -9573,7 +9573,7 @@ jap_period_tranquility_modifier = {
 }
 
 golden_era_bushi_modifier = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	land_morale = 0.1
 	naval_morale = 0.1
 	global_trade_goods_size_modifier = 0.1
@@ -9769,7 +9769,7 @@ jap_korean_cooperation_modifier = {
 #Prussia#
 
 pru_golden_age_of_thought_modifier = {
-	all_power_cost = -0.1 
+	all_power_cost = -0.05 
 	land_morale = 0.1
 	naval_morale = 0.1 
 	global_trade_goods_size_modifier = 0.1
@@ -10577,7 +10577,7 @@ turkoman_peaceful_worshipping = {
 turkoman_era_of_black_sheep2 = {
 	land_morale = 0.1
 	naval_morale = 0.1
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_trade_goods_size_modifier = 0.1
 	max_absolutism = 5
 	max_revolutionary_zeal = 10
@@ -10586,7 +10586,7 @@ turkoman_era_of_black_sheep2 = {
 turkoman_era_of_white_sheep2 = {
 	land_morale = 0.1
 	naval_morale = 0.1
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_trade_goods_size_modifier = 0.1
 	max_absolutism = 5
 	max_revolutionary_zeal = 10
@@ -11233,7 +11233,7 @@ ARB_reconquest_of_sicily = {
 
 ARB_second_islamic_golden_age_modifier = {
 	same_religion_advisor_cost = -0.25
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_trade_goods_size_modifier = 0.1
 }
 

@@ -11694,7 +11694,7 @@ estate_noble_azzazats_mutation = {
 	}
 
 	benefits = {
-		infantry_fire = 0.5
+		infantry_power = 0.05
 		morale_damage_received = -0.1
 	}
 	conditional_modifier = {
@@ -11772,7 +11772,7 @@ estate_church_naga_administrative_privileges = {
 	}
 	modifier_by_land_ownership = {
 		tolerance_own = 4
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 	}
 	penalties = {
 	}
@@ -15485,7 +15485,7 @@ estate_church_rayaz_delegates_of_the_prophecy_get_upgraded_333 = {
 	}
 	modifier_by_land_ownership = {
 		tolerance_own = 4
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 	}
 	influence_scaled_conditional_modifier = {	#Modifier that are applied if the specified conditions are true. At 100% Influence you gain 100% of the modifier. SCALES BEYOND 100% INFLUENCE
 		trigger = {

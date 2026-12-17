@@ -3519,7 +3519,7 @@ anbennar_T5_ruinborn_fire = {
 	modifiers = {
 		#Positive
 		fire_damage = 0.1
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		defensiveness = 0.1
 		#Negative
 		shock_damage_received = 0.1

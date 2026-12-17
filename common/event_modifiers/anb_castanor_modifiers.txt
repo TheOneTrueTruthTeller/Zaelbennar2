@@ -15,7 +15,7 @@ castanor_dragonforge_built_already = {
 }
 castanor_modernized_the_dragonforge = {
 	fire_damage = 0.1
-	infantry_fire = 0.1
+	infantry_power = 0.05
 }
 castanor_toward_a_bright_future = {
 	local_development_cost = -0.05
@@ -142,7 +142,7 @@ castanor_first_and_final_empire_dostanorian = {
 	num_accepted_cultures = 4
 }
 castanor_first_and_final_empire_anbennarian = {
-	all_power_cost = -0.05
+	all_power_cost = -0.025
 	num_accepted_cultures = 15
 }
 castanor_first_and_final_empire_gerudian = {
@@ -956,10 +956,10 @@ castanor_edhardrachon_unrest = {
 	min_local_autonomy = 10
 }
 castanor_finished_modernizing_castonath_best = {
-	all_power_cost = -0.03
+	all_power_cost = -0.015
 }
 castanor_finished_modernizing_castonath = {
-	all_power_cost = -0.02
+	all_power_cost = -0.01
 }
 castanor_finished_modernizing_castonath_worst = {
 	all_power_cost = -0.01

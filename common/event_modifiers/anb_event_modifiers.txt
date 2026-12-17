@@ -2361,7 +2361,7 @@ acolyte_gathering_forces = {
 acolyte_excellent_ruler = {
 	land_morale = 0.15
 	trade_efficiency = 0.2
-	all_power_cost = -0.05
+	all_power_cost = -0.025
 	liberty_desire = 20
 }
 
@@ -2377,7 +2377,7 @@ acolyte_excellent_ruler = {
  acolyte_legendary_necromancer = {
 	liberty_desire = 20
 	diplomatic_reputation = -1
-	all_power_cost = -0.05
+	all_power_cost = -0.025
  }
  
  acolyte_legendary_enchanter = {
@@ -2398,12 +2398,12 @@ acolyte_excellent_ruler = {
  
  acolyte_stole_research = {
 	improve_relation_modifier = -0.33
-	all_power_cost = -0.05
+	all_power_cost = -0.025
  }
  
  acolyte_magic_supremacy = {
 	liberty_desire = 100
-	all_power_cost = -0.1
+	all_power_cost = -0.025
 	land_morale = 0.2
 	shock_damage = 0.33
  }
