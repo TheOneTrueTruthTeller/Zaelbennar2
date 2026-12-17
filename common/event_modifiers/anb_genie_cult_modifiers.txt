@@ -93,7 +93,7 @@ red_bind = {
 }
 
 red_bind_defender = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 divine_sandstorm_movement = {

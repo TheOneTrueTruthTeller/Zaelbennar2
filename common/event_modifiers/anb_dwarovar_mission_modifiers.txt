@@ -211,7 +211,7 @@ krak_stone_watchers = {
 krak_kar_durghoir = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_garrison_size = 0.25
 }
 krak_road_building = {
@@ -6164,7 +6164,7 @@ gor_burad_defensive_3 = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
 	max_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_development_cost = -0.4
 	picture = "gor_burad_innovation_defensive"
 }
@@ -6250,7 +6250,7 @@ gor_burad_defensive_hold_3 = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
 	max_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	picture = "gor_burad_innovation_defensive"
 }
 
@@ -6982,7 +6982,7 @@ gor_vazumbrog_citadel_bogig_vazumbrog_basic_counterattack = {
 	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7024,7 +7024,7 @@ gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_counterattack = {
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7063,7 +7063,7 @@ gor_vazumbrog_citadel_mushroom_basic_counterattack = {
 	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7105,7 +7105,7 @@ gor_vazumbrog_citadel_mushroom_upgraded_counterattack = {
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7144,7 +7144,7 @@ gor_vazumbrog_citadel_bogig_ozumbrog_basic_counterattack = {
 	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7186,7 +7186,7 @@ gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_counterattack = {
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7225,7 +7225,7 @@ gor_vazumbrog_citadel_forest_basic_counterattack = {
 	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7267,7 +7267,7 @@ gor_vazumbrog_citadel_forest_upgraded_counterattack = {
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7306,7 +7306,7 @@ gor_vazumbrog_citadel_desert_basic_counterattack = {
 	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7348,7 +7348,7 @@ gor_vazumbrog_citadel_desert_upgraded_counterattack = {
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7386,7 +7386,7 @@ gor_vazumbrog_citadel_outer_basic_counterattack = {
 	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7428,7 +7428,7 @@ gor_vazumbrog_citadel_outer_upgraded_counterattack = {
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
@@ -7599,7 +7599,7 @@ miremaw_impenetrable_mire = {
 	local_production_efficiency = 0.2
 	local_manpower_modifier = 0.2
 	local_hostile_attrition = 3
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	max_attrition = 1
 }
 

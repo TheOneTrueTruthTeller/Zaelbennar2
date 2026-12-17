@@ -386,12 +386,12 @@ feiten_specialized_construction_arms_mod_upgraded = {
 }
 feiten_long_rockets_mod = {
 	is_rajput_modifier = yes
-	infantry_fire = 0.15
+	infantry_power = 0.025
 	fire_damage = 0.1
 }
 feiten_long_rockets_mod_upgraded = {
 	is_rajput_modifier = yes
-	infantry_fire = 0.25
+	infantry_power = 0.05
 	fire_damage = 0.1
 }
 feiten_electroplated_armor_mod = {

@@ -7918,7 +7918,7 @@ fin_abundant_food_modifier = {
 	build_time = -0.25
 }
 fin_viipurin_linna_modifier = {
-	local_defender_dice_roll_bonus = 2 
+	local_garrison_size = 0.30
 	max_attrition = 3
 	local_hostile_attrition = 3
 }
@@ -8029,7 +8029,7 @@ hsa_republican_modus_operandi_modifier = {
 }
 hsa_holstentor_burgtor_modifier = {
 	defensiveness = 0.25 
-	local_defender_dice_roll_bonus = 1 
+	local_garrison_size = 0.15
 }
 hsa_theory_of_mercantilism_modifier = {
 	mercantilism_cost = -0.1 
@@ -10811,7 +10811,7 @@ BYZ_hexamilion_wall_1 = {
 BYZ_hexamilion_wall_2 = {
 	local_defensiveness = 0.25
 	local_garrison_size = 0.25
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 BYZ_theodosian_wall_1 = {
@@ -11900,7 +11900,7 @@ hsn_legacy_saladin = {
 }
 
 hsn_rock_fortress = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_fort_maintenance_modifier = -0.5
 }
 
@@ -12089,7 +12089,7 @@ orm_reclamantion_of_persian_lands = {
 
 orm_bam_citadel = {
     local_fort_maintenance_modifier = -0.8
-    local_defender_dice_roll_bonus = 1
+    local_garrison_size = 0.15
 }
 
 orm_end_of_the_timurids = {
@@ -12120,7 +12120,7 @@ orm_propogation_of_the_islamic_faith = {
 
 orm_fortifying_hormuz_island = {
     local_fort_maintenance_modifier = -0.75
-    local_defender_dice_roll_bonus = 1
+    local_garrison_size = 0.15
     blockade_force_required = 1
 }
 
@@ -12768,7 +12768,7 @@ ned_man_o_war_modifier = {
 }
 
 ned_the_bock = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	allowed_num_of_manufactories = 1
 }
 
@@ -13090,7 +13090,7 @@ hun_peasants_compensated = {
 
 hun_buda_fortified = {
 	local_defensiveness = 0.25
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 hun_convert_the_saxons = {
@@ -13356,7 +13356,7 @@ INC_imperial_capital_2 = {
 
 INC_integrating_the_borderlands = {
 	promote_culture_cost = -0.5 
-	infantry_fire = 0.25
+	infantry_power = 0.05
 }
 
 INC_bowmen_from_the_jungle = {
@@ -14100,7 +14100,7 @@ tre_perateia_colonies = {
 
 tre_bolstered_the_defences = {
 	local_defensiveness = 0.25
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 tre_metropolitan_of_trebizond = {
