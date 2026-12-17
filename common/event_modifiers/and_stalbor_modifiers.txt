@@ -80,7 +80,7 @@ vernham_urbanization_I = {
 
 vernham_urbanization_II = {
 	supply_limit_modifier = 0.25
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_development_cost = -0.075
 	allowed_num_of_buildings = 2
 	local_defensiveness = 0.2
@@ -88,7 +88,7 @@ vernham_urbanization_II = {
 
 vernham_urbanization_III = {
 	supply_limit_modifier = 0.50
-	local_defender_dice_roll_bonus = 2
+	local_garrison_size = 0.3
 	local_development_cost = -0.10
 	allowed_num_of_buildings = 2
 	local_defensiveness = 0.3

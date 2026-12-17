@@ -290,7 +290,7 @@ ahati_aakhet_skill_issue = {
 
 ahati_academy_forts = {
 	local_defensiveness = 0.3
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_hostile_attrition = 1
 	land_morale = 0.1
 }

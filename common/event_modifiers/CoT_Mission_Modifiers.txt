@@ -91,7 +91,7 @@ f31_cot_curtailed_elfnobs = {
 }
 f31_cot_westwall = {
 	local_defensiveness = 0.25
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 f31_cot_dameslurp = {
 	trade_goods_size_modifier = -0.33
@@ -806,7 +806,7 @@ X51_brass_embassy = {
 X51_center_of_wards = {
 	max_attrition = 3
 	local_hostile_attrition = 3
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	supply_limit_modifier = 0.5
 	fort_level = 1 #THIS BYPASSES THE RULE IF IT MAKES A NEW FORT 
 }

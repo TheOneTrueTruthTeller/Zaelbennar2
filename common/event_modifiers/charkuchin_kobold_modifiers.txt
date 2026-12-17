@@ -352,7 +352,7 @@ charkuchin_kobold_citadel_armadura_kawsay_5 = {
 	devotion = 0.05
 	fort_level = 1
 	local_unrest = -3
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	picture = "citadel_modifier_icon"
 }
 #citadel_group_rachkasary
