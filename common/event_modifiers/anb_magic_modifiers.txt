@@ -859,7 +859,7 @@ abjuration_3_field_of_forbiddance_local_mod = {
 	min_local_autonomy = -40
 	local_manpower_modifier = 1
 	local_tax_modifier = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "abjuration_mod_icon_spell_modifier"
 }
 
@@ -970,11 +970,11 @@ divination_2_manipulated_fortune_mod_buffed = {
 	picture = "war_magic"
 }
 divination_3_foresight_mod = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	picture = "divination_mod_icon_spell_modifier"
 }
 divination_3_foresight_mod_buffed = {
-	all_power_cost = -0.15
+	all_power_cost = -0.1
 	picture = "divination_mod_icon_spell_modifier"
 }
 
@@ -1149,12 +1149,12 @@ transmutation_1_mass_enlarge_local_mod = {
 	picture = "transmutation_mod_icon_spell_modifier"
 }
 transmutation_2_reshape_terrain_mod = {
-	development_cost = -0.1
+	development_cost = -0.05
 	global_monthly_devastation = 0.08
 	picture = "transmutation_mod_icon_spell_modifier"
 }
 transmutation_2_reshape_terrain_buffed_mod = {
-	development_cost = -0.1
+	development_cost = -0.05
 	picture = "transmutation_mod_icon_spell_modifier"
 }
 transmutation_3_rite_of_conception_cooldown_mod = {}
@@ -1769,23 +1769,23 @@ evocation_2_harpy_mod_boosted = {
 	movement_speed = 0.2
 }
 transmutation_2_harpy_mod_5 = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_build_cost = -0.25
 }
 transmutation_2_harpy_mod_4 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 }
 transmutation_2_harpy_mod_3 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.15
 }
 transmutation_2_harpy_mod_2 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.10
 }
 transmutation_2_harpy_mod_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_build_cost = -0.05
 }
 transmutation_2_harpy_default_3_tracking_mod = {}
@@ -1843,34 +1843,34 @@ I55_markhentakruan_3_mod = {
 
 #Bulwari Spells
 transmutation_3_bulwar_mod_dev_10 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 transmutation_3_bulwar_mod_dev_125 = {
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 }
 transmutation_3_bulwar_mod_dev_175 = {
-	local_development_cost = -0.175
+	local_development_cost = -0.0875
 }
 transmutation_3_bulwar_mod_dev_075 = {
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 }
 transmutation_3_bulwar_mod_dev_15 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 transmutation_3_bulwar_mod_dev_20 = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 transmutation_3_bulwar_mod_dev_25 = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 transmutation_3_bulwar_mod_dev_40 = {
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 }
 transmutation_3_bulwar_mod_dev_50 = {
-	local_development_cost = -0.50
+	local_development_cost = -0.25
 }
 transmutation_3_bulwar_mod_dev_025 = {
-	local_development_cost = -0.025
+	local_development_cost = -0.0125
 }
 transmutation_3_bulwar_default_1_tracking_mod = {}
 conjuration_1_bulwar_default_3_tracking_mod = {}

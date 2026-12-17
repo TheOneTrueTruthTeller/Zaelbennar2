@@ -3659,7 +3659,7 @@ livonian_naval_monarchy = {
 	nation_designer_cost = 60
 
 	modifiers = {
-		development_cost = -0.1
+		development_cost = -0.05
 		allowed_marine_fraction = 0.5
 		monarch_diplomatic_power = 2
 		burghers_loyalty_modifier = 0.1		
@@ -4867,7 +4867,7 @@ jadd_empire = {
 			cavalry_cost = -0.15
 		}
 		gowon = {
-			infantry_fire = 0.15
+			infantry_power = 0.05
 		}
 		besholgi = {
 			global_foreign_trade_power = 0.10
@@ -5426,7 +5426,7 @@ prabhi_reform = {
 
 	legacy_equivalent = daimyo_legacy
 	modifiers = {
-		development_cost = -0.1
+		development_cost = -0.05
 		land_forcelimit = 1
 	}
 	custom_attributes = {
@@ -5463,7 +5463,7 @@ indep_prabhi_reform = {
 	}
 	legacy_equivalent = indep_daimyo_legacy
 	modifiers = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	effect = { custom_tooltip = indep_prabhi_reform_tt }
 	custom_attributes = {
@@ -6383,7 +6383,7 @@ seincourt_reform = {
 		diplomatic_reputation = 2
 		improve_relation_modifier = 0.25
 		diplomatic_upkeep = 2
-		development_cost = -0.1
+		development_cost = -0.05
 		prestige_from_land = 0.75
 	}
 }
@@ -13855,7 +13855,7 @@ pasiragha_gov_super_res_council = {
 	modifiers = {
 		max_absolutism = -5
 		num_accepted_cultures = 2
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 
@@ -13913,7 +13913,7 @@ pasiragha_gov_hall_all_castes = {
 	}
 	modifiers = {
 		parliament_backing_chance = +0.15
-		development_cost = -0.05
+		development_cost = -0.025
 		lowercastes_influence_modifier = +0.10
 		lowercastes_loyalty_modifier = +0.10
 		middlecastes_influence_modifier = +0.10

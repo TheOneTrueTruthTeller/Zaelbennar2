@@ -67,7 +67,7 @@ weak_runelink = {
 	modifier = {
 		global_tax_modifier = -0.05
 		global_unrest = 2
-		development_cost = -0.025
+		development_cost = -0.0125
 		global_manpower_modifier = 0.05
 	}
 
@@ -77,7 +77,7 @@ stable_runelink = {
 	
 	modifier = {
 		global_manpower_modifier = 0.1
-		development_cost = -0.05
+		development_cost = -0.025
 		global_tax_modifier = -0.1
 	}
 }
@@ -87,7 +87,7 @@ strong_runelink = {
 	
 	modifier = {
 		global_manpower_modifier = 0.15
-		development_cost = -0.075
+		development_cost = -0.0375
 		global_tax_modifier = -0.15
 	}
 }
@@ -97,7 +97,7 @@ powerful_runelink = {
 	
 	modifier = {
 		global_manpower_modifier = 0.2
-		development_cost = -0.1
+		development_cost = -0.05
 		global_tax_modifier = -0.2
 	}
 }
@@ -175,7 +175,7 @@ volcanic_truth_isolation_3 = {
 	
 	modifier = {
 		state_maintenance_modifier = -0.15
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 }
 

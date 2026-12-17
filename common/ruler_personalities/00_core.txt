@@ -5234,7 +5234,7 @@ life_planetouched_personality = {
 	nation_designer_cost = 800
 	planetouched_personality_life = 0
 	monarch_lifespan = 0.25
-	development_cost = -0.1
+	development_cost = -0.05
 	global_prosperity_growth = 0.25
 	war_exhaustion = 0.05
 

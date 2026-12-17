@@ -85,7 +85,7 @@ G52_adopting_kheionism = {
 }
 G52_developing_land = {
 	local_build_cost = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 G52_restrict_settling = {
 	local_colonial_growth = -100
@@ -124,7 +124,7 @@ G52_mteibhar_strength = {
 }
 G52_invest_peep = {
 	advisor_cost = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 G52_invest_dosh = {
 	global_tax_modifier = -0.1
@@ -160,7 +160,7 @@ G52_local_capital = {
 }
 G52_kheionai_settlement = {
 	local_culture_conversion_cost = -0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 G52_amadian_tolerance = {
 	num_accepted_cultures = 6
@@ -177,7 +177,7 @@ G52_delivering_civilized = {
 	global_autonomy = -0.05
 }
 G52_recognized_kheion = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_great_project_upgrade_cost = -0.25
 	local_defender_dice_roll_bonus = 1
 	allowed_num_of_buildings = 1
@@ -193,7 +193,7 @@ G52_mandated_kheionization = {
 	num_accepted_cultures = -5
 }
 G52_kheionai_immigrants = {
-	development_cost = -0.1
+	development_cost = -0.05
 	culture_conversion_cost = -0.1
 }
 G52_eiried_ameioni = {
@@ -234,7 +234,7 @@ G52_burning_codices = {
 }
 G52_capital_tax_exemption = {
 	local_tax_modifier = -0.33
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 #4
@@ -314,7 +314,7 @@ G52_exiling_uncivilized = {
 }
 G52_island_exiles = {
 	idea_cost = -0.1
-	development_cost = -0.1
+	development_cost = -0.05
 	global_tax_income = 36
 }
 G52_G79_loyalty = {
@@ -342,7 +342,7 @@ G52_jungle_frontier = {
 
 G52_mass_kheionization = {
 	culture_conversion_cost = -0.20
-	development_cost = -0.05
+	development_cost = -0.025
 	colonists = -2
 }
 G52_education = {
@@ -454,7 +454,7 @@ G52_resistance = {
 }
 G52_nanru_kheionization = {
 	local_culture_conversion_cost = -0.33
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 #Misc Decision
@@ -549,7 +549,7 @@ G52_precursor_campaigns = {
 	army_tradition = 0.5
 }
 G52_dust_tear = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	supply_limit_modifier = 0.25
 }
 
@@ -562,14 +562,14 @@ G52_search_tacenie = {
 }
 G52_tacenie = {
 	trade_goods_size = 3
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 G52_tacenie_country = {
 	prestige = 0.5
 	max_estate_spell_levels = 4
 }
 G52_lift_generator = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 #Ameion Disaster

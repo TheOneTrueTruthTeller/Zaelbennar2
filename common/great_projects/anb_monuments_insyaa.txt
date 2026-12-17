@@ -1381,7 +1381,7 @@ damestear_island = {
 
 		province_modifiers = {
 			trade_goods_size = 0.25
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 		}
 
 		area_modifier = { }
@@ -1402,7 +1402,7 @@ damestear_island = {
 
 		province_modifiers = {
 			trade_goods_size = 0.5
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			local_build_time = -0.25
 		}
 
@@ -1427,7 +1427,7 @@ damestear_island = {
 
 		province_modifiers = {
 			trade_goods_size = 1
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			local_build_time = -0.25
 			local_build_cost = -0.25
 		}

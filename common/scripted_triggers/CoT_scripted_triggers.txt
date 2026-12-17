@@ -1,0 +1,1082 @@
+cot_has_100_spy_network_in_rival = {
+	any_rival_country = {
+		has_spy_network_from = {
+			who = ROOT
+			value = 100
+		}
+	}
+}
+
+cot_count_adm_ideas = {
+	calc_true_if = {
+		full_idea_group = innovativeness_ideas
+		full_idea_group = religious_ideas
+		full_idea_group = economic_ideas
+		full_idea_group = expansion_ideas
+		full_idea_group = administrative_ideas
+		full_idea_group = humanist_ideas
+		full_idea_group = infrastructure_ideas
+		amount = $amount$
+	}
+}
+
+cot_count_dip_ideas = {
+	calc_true_if = {
+		full_idea_group = spy_ideas
+		full_idea_group = diplomatic_ideas
+		full_idea_group = trade_ideas
+		full_idea_group = exploration_ideas
+		full_idea_group = maritime_ideas
+		full_idea_group = influence_ideas
+		full_idea_group = court_ideas
+		amount = $amount$
+	}
+}
+
+cot_count_mil_ideas = {
+	calc_true_if = {
+		full_idea_group = aristocracy_ideas
+		full_idea_group = offensive_ideas
+		full_idea_group = defensive_ideas
+		full_idea_group = quality_ideas
+		full_idea_group = quantity_ideas
+		full_idea_group = naval_ideas
+		full_idea_group = theocracy_gov_ideas
+		full_idea_group = indigenous_ideas
+		full_idea_group = horde_gov_ideas
+		full_idea_group = plutocracy_ideas
+		full_idea_group = mercenary_ideas
+		amount = $amount$
+	}
+}
+
+cot_surakel_chosen_invited_culture = {
+	OR = {
+		any_country = {
+			primary_culture = $culture$
+			has_opinion = { who = ROOT value = 100 }
+		}
+		any_country = {
+			any_owned_province = { culture = $culture$ }
+			has_spy_network_from = { who = ROOT value = 50 }
+		}
+	}
+}
+
+ilvandet_valid_sanctuary_province = {
+    owned_by = ROOT
+    controlled_by = ROOT
+    is_city = yes
+
+    OR = {
+        has_terrain = woods
+        has_terrain = forest
+        has_terrain = ancient_forest
+    }
+    NOT = { devastation = 0.001 }
+}
+
+ilvandet_is_settled_woodland = {
+    is_city = yes
+
+    OR = {
+        has_terrain = woods
+        has_terrain = forest
+        has_terrain = ancient_forest
+    }
+}
+
+ilvandet_is_reunification_target = {
+    OR = {
+        province_id = 22 # Woodwell
+        province_id = 30 # Ancard's Crossing
+        province_id = 57 # Timberfort
+    }
+}
+
+
+ilvandet_controls_carneter_heartland = {
+    22 = {
+        owned_by = ROOT
+        controlled_by = ROOT
+        is_core = ROOT
+    }
+    30 = {
+        owned_by = ROOT
+        controlled_by = ROOT
+        is_core = ROOT
+    }
+    57 = {
+        owned_by = ROOT
+        controlled_by = ROOT
+        is_core = ROOT
+    }
+}
+
+carneter_owned_core_site = {
+    owned_by = ROOT
+    controlled_by = ROOT
+    is_core = ROOT
+    is_city = yes
+}
+
+carneter_no_devastation = {
+    NOT = { devastation = 0.001 }
+}
+
+carneter_woodland = {
+    OR = {
+        has_terrain = woods
+        has_terrain = forest
+        has_terrain = ancient_forest
+    }
+}
+
+carneter_coastal_habitat = {
+    has_port = yes
+    NOT = { carneter_woodland = yes }
+}
+
+carneter_riverland_habitat = {
+    NOT = { carneter_woodland = yes }
+    OR = {
+        has_terrain = farmlands
+        has_terrain = grasslands
+        has_terrain = marsh
+    }
+}
+
+carneter_sanctuary_habitat = {
+    OR = {
+        carneter_woodland = yes
+        carneter_coastal_habitat = yes
+        carneter_riverland_habitat = yes
+    }
+}
+
+carneter_has_temple = {
+    OR = { has_building = temple has_building = cathedral }
+}
+
+carneter_has_workshop = {
+    OR = { has_building = workshop has_building = counting_house }
+}
+
+carneter_has_market = {
+    OR = {
+        has_building = marketplace
+        has_building = trade_depot
+        has_building = stock_exchange
+    }
+}
+
+carneter_owned_grove = {
+    carneter_owned_core_site = yes
+    has_province_flag = carneter_royal_grove
+}
+
+carneter_owned_sanctuary = {
+    carneter_owned_core_site = yes
+    has_province_flag = carneter_royal_sanctuary
+}
+
+carneter_grove_candidate = {
+    carneter_owned_core_site = yes
+    carneter_no_devastation = yes
+    development = 15
+    carneter_has_temple = yes
+    NOT = { has_province_flag = carneter_royal_grove }
+}
+
+carneter_sanctuary_candidate = {
+    carneter_owned_core_site = yes
+    carneter_no_devastation = yes
+    development = 10
+    carneter_sanctuary_habitat = yes
+    NOT = { has_province_flag = carneter_royal_sanctuary }
+}
+
+carneter_grove_capacity = {
+    OR = {
+        AND = {
+            NOT = { has_country_flag = carneter_colleges_done }
+            NOT = { num_of_owned_provinces_with = { value = 3 has_province_flag = carneter_royal_grove } }
+        }
+        AND = {
+            has_country_flag = carneter_colleges_done
+            NOT = { num_of_owned_provinces_with = { value = 5 has_province_flag = carneter_royal_grove } }
+        }
+    }
+}
+
+carneter_sanctuary_capacity = {
+    OR = {
+        AND = {
+            NOT = { has_country_flag = carneter_breeding_done }
+            NOT = { num_of_owned_provinces_with = { value = 3 has_province_flag = carneter_royal_sanctuary } }
+        }
+        AND = {
+            has_country_flag = carneter_breeding_done
+            NOT = { num_of_owned_provinces_with = { value = 5 has_province_flag = carneter_royal_sanctuary } }
+        }
+    }
+}
+
+carneter_can_buy_grove = {
+    tag = B78
+    has_country_flag = carneter_circle_done
+    carneter_grove_capacity = yes
+    is_at_war = no
+    adm_power = 25
+    years_of_income = 0.5
+}
+
+carneter_can_buy_sanctuary = {
+    tag = B78
+    has_country_flag = carneter_surveys_done
+    carneter_sanctuary_capacity = yes
+    is_at_war = no
+    dip_power = 25
+    years_of_income = 0.25
+}
+
+carneter_survey_candidate = {
+    carneter_owned_core_site = yes
+    NOT = { has_province_flag = carneter_national_survey_site }
+    OR = {
+        AND = { ROOT = { has_country_flag = carneter_survey_menu_woodland } carneter_woodland = yes }
+        AND = { ROOT = { has_country_flag = carneter_survey_menu_coastal } carneter_coastal_habitat = yes }
+        AND = { ROOT = { has_country_flag = carneter_survey_menu_riverland } carneter_riverland_habitat = yes }
+    }
+}
+
+carneter_all_surveys_complete = {
+    has_country_flag = carneter_survey_woodland_complete
+    has_country_flag = carneter_survey_coastal_complete
+    has_country_flag = carneter_survey_riverland_complete
+}
+
+carneter_two_sanctuary_habitats = {
+    OR = {
+        AND = {
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_woodland = yes }
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_coastal_habitat = yes }
+        }
+        AND = {
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_woodland = yes }
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_riverland_habitat = yes }
+        }
+        AND = {
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_coastal_habitat = yes }
+            any_owned_province = { carneter_owned_sanctuary = yes carneter_riverland_habitat = yes }
+        }
+    }
+}
+
+carneter_loyal_realm_province = {
+    OR = {
+        owned_by = ROOT
+        AND = {
+            country_or_non_sovereign_subject_holds = ROOT
+            owner = { NOT = { liberty_desire = 50 } }
+        }
+    }
+}
+
+carneter_two_senior_advisors = {
+    OR = {
+        AND = { employed_advisor = { category = ADM skill = 2 } employed_advisor = { category = DIP skill = 2 } }
+        AND = { employed_advisor = { category = ADM skill = 2 } employed_advisor = { category = MIL skill = 2 } }
+        AND = { employed_advisor = { category = DIP skill = 2 } employed_advisor = { category = MIL skill = 2 } }
+    }
+}
+
+carneter_two_loyal_estates = {
+    OR = {
+        AND = { has_estate = estate_church estate_loyalty = { estate = estate_church loyalty = 50 } has_estate = estate_nobles estate_loyalty = { estate = estate_nobles loyalty = 50 } }
+        AND = { has_estate = estate_church estate_loyalty = { estate = estate_church loyalty = 50 } has_estate = estate_burghers estate_loyalty = { estate = estate_burghers loyalty = 50 } }
+        AND = { has_estate = estate_church estate_loyalty = { estate = estate_church loyalty = 50 } has_estate = estate_mages estate_loyalty = { estate = estate_mages loyalty = 50 } }
+        AND = { has_estate = estate_church estate_loyalty = { estate = estate_church loyalty = 50 } has_estate = estate_adventurers estate_loyalty = { estate = estate_adventurers loyalty = 50 } }
+        AND = { has_estate = estate_nobles estate_loyalty = { estate = estate_nobles loyalty = 50 } has_estate = estate_burghers estate_loyalty = { estate = estate_burghers loyalty = 50 } }
+        AND = { has_estate = estate_nobles estate_loyalty = { estate = estate_nobles loyalty = 50 } has_estate = estate_mages estate_loyalty = { estate = estate_mages loyalty = 50 } }
+        AND = { has_estate = estate_nobles estate_loyalty = { estate = estate_nobles loyalty = 50 } has_estate = estate_adventurers estate_loyalty = { estate = estate_adventurers loyalty = 50 } }
+        AND = { has_estate = estate_burghers estate_loyalty = { estate = estate_burghers loyalty = 50 } has_estate = estate_mages estate_loyalty = { estate = estate_mages loyalty = 50 } }
+        AND = { has_estate = estate_burghers estate_loyalty = { estate = estate_burghers loyalty = 50 } has_estate = estate_adventurers estate_loyalty = { estate = estate_adventurers loyalty = 50 } }
+        AND = { has_estate = estate_mages estate_loyalty = { estate = estate_mages loyalty = 50 } has_estate = estate_adventurers estate_loyalty = { estate = estate_adventurers loyalty = 50 } }
+    }
+}
+
+carneter_gorge_fort = {
+    carneter_owned_core_site = yes
+    fort_level = 2
+    garrison = 2000
+    OR = {
+        carneter_woodland = yes
+        province_id = 19
+        province_id = 31
+        province_id = 22
+        province_id = 30
+    }
+}
+
+carneter_modern_fort = {
+    carneter_owned_core_site = yes
+    fort_level = 4
+    garrison = 4000
+}
+
+carneter_all_guardians_complete = {
+    has_country_flag = carneter_hart_complete
+    has_country_flag = carneter_boar_complete
+    has_country_flag = carneter_moonwing_complete
+}
+
+carneter_rite_available = {
+    tag = B78
+    has_country_flag = carneter_colleges_done
+    custom_trigger_tooltip = {
+        tooltip = carneter_rite_recovery_tt
+        OR = {
+            NOT = { has_country_flag = carneter_last_royal_rite }
+            had_country_flag = { flag = carneter_last_royal_rite days = 3650 }
+        }
+    }
+    NOT = { has_country_modifier = carneter_rite_cooldown }
+    NOT = {
+        OR = {
+            has_country_modifier = carneter_root_rain
+            has_country_modifier = carneter_root_rain_greater
+            has_country_modifier = carneter_thornwall
+            has_country_modifier = carneter_thornwall_greater
+            has_country_modifier = carneter_wild_eyes
+            has_country_modifier = carneter_wild_eyes_greater
+            has_country_modifier = carneter_wild_hunt
+        }
+    }
+    any_owned_province = { carneter_owned_grove = yes carneter_no_devastation = yes }
+    years_of_income = 0.5
+}
+
+carneter_court_project_ready = {
+    tag = B78
+    has_country_flag = carneter_colleges_done
+    has_country_flag = carneter_breeding_done
+    is_at_war = no
+    num_of_owned_provinces_with = { value = 5 carneter_owned_grove = yes }
+    capital_scope = { controlled_by = ROOT }
+}
+
+carneter_grand_rite_ready = {
+    tag = B78
+    has_country_flag = carneter_spirits_done
+    has_country_flag = carneter_beasts_done
+    is_at_war = no
+    stability = 2
+    num_of_owned_provinces_with = { value = 5 carneter_owned_grove = yes carneter_no_devastation = yes }
+    capital_scope = { controlled_by = ROOT development = 30 has_building = mage_tower }
+}
+
+carneter_economic_manufactory = {
+    OR = {
+        has_building = wharf
+        has_building = weapons
+        has_building = textile
+        has_building = plantations
+        has_building = tradecompany
+        has_building = farm_estate
+        has_building = mills
+        has_building = furnace
+    }
+}
+
+carneter_survey_commit_ready = {
+    tag = B78
+    is_at_war = no
+    dip_power = 25
+    has_country_flag = carneter_survey_menu_open
+    OR = {
+        AND = { has_country_flag = carneter_survey_menu_woodland NOT = { has_country_flag = carneter_survey_woodland_started } }
+        AND = { has_country_flag = carneter_survey_menu_coastal NOT = { has_country_flag = carneter_survey_coastal_started } }
+        AND = { has_country_flag = carneter_survey_menu_riverland NOT = { has_country_flag = carneter_survey_riverland_started } }
+    }
+}
+
+binwarji_owned_core_site = {
+    owned_by = ROOT
+    controlled_by = ROOT
+    is_core = ROOT
+    is_city = yes
+}
+binwarji_has_workshop = {
+    OR = { has_building = workshop has_building = counting_house }
+}
+binwarji_has_temple = {
+    OR = { has_building = temple has_building = cathedral }
+}
+binwarji_has_barracks = {
+    OR = { has_building = barracks has_building = training_fields }
+}
+binwarji_has_market = {
+    OR = { has_building = marketplace has_building = trade_depot has_building = stock_exchange }
+}
+binwarji_economic_manufactory = {
+    OR = {
+        has_building = wharf has_building = weapons has_building = textile
+        has_building = plantations has_building = tradecompany
+        has_building = farm_estate has_building = mills has_building = furnace
+    }
+}
+# The western Kubaci march includes the actual Imperial Arena at Sinjetaso.
+binwarji_kubaci_target = {
+    OR = { area = farirarge_area area = baghan_area }
+}
+# Junansuar is the single inland exception: the Dendugma monastery.
+# Only coastal provinces in the five coastal areas are conquest targets.
+binwarji_western_dao_target = {
+    OR = {
+        province_id = 5808
+        AND = {
+            has_port = yes
+            OR = {
+                area = bernalia_area area = grahamia_area area = azziza_tu_area
+                area = janfanciso_area area = dao_nako_coast_area
+            }
+        }
+    }
+}
+binwarji_western_dao_port = {
+    binwarji_western_dao_target = yes
+    has_port = yes
+}
+binwarji_janama_secured = {
+    NOT = { any_province = { region = janama_region NOT = { binwarji_owned_core_site = yes } } }
+}
+binwarji_kubaci_secured = {
+    NOT = { any_province = { binwarji_kubaci_target = yes NOT = { binwarji_owned_core_site = yes } } }
+}
+binwarji_coast_secured = {
+    NOT = { any_province = { binwarji_western_dao_target = yes NOT = { binwarji_owned_core_site = yes } } }
+}
+binwarji_all_petitions = {
+    has_country_flag = binwarji_accord_nobles
+    has_country_flag = binwarji_accord_forges
+    has_country_flag = binwarji_accord_taafi
+    has_country_flag = binwarji_accord_champion
+    has_country_flag = binwarji_accord_dunes
+}
+binwarji_three_petitions = {
+    # Flags, rather than an editable counter, are the source of truth.
+    calc_true_if = {
+        amount = 3
+        has_country_flag = binwarji_accord_nobles
+        has_country_flag = binwarji_accord_forges
+        has_country_flag = binwarji_accord_taafi
+        has_country_flag = binwarji_accord_champion
+        has_country_flag = binwarji_accord_dunes
+    }
+}
+binwarji_one_commission = {
+    OR = {
+        has_country_flag = binwarji_mt_janama_done
+        has_country_flag = binwarji_mt_eastern_march_done
+        has_country_flag = binwarji_mt_western_coast_done
+    }
+}
+binwarji_two_commissions = {
+    calc_true_if = {
+        amount = 2
+        has_country_flag = binwarji_mt_janama_done
+        has_country_flag = binwarji_mt_eastern_march_done
+        has_country_flag = binwarji_mt_western_coast_done
+    }
+}
+binwarji_binding_unlocked = {
+    has_country_flag = binwarji_mt_steel_done
+    has_country_flag = binwarji_mt_silver_exchanges_done
+    has_country_flag = binwarji_mt_games_done
+}
+binwarji_binding_first_site_ready = {
+    is_at_war = no
+    adm_tech = 10
+    capital_scope = { binwarji_owned_core_site = yes development = 20 has_building = mage_tower }
+}
+binwarji_binding_second_site_ready = {
+    binwarji_binding_first_site_ready = yes
+    5808 = { binwarji_owned_core_site = yes development = 15 binwarji_has_workshop = yes }
+    num_of_owned_provinces_with = { value = 4 binwarji_owned_core_site = yes binwarji_economic_manufactory = yes }
+}
+binwarji_binding_third_site_ready = {
+    binwarji_binding_second_site_ready = yes
+    adm_tech = 14
+    stability = 2
+    capital_scope = { development = 30 }
+    5745 = { binwarji_owned_core_site = yes development = 20 binwarji_has_temple = yes }
+}
+binwarji_steel_site_ready = {
+    is_at_war = no
+    5808 = { binwarji_owned_core_site = yes development = 15 binwarji_has_workshop = yes }
+}
+binwarji_championship_ready = {
+    is_at_war = no
+    5745 = { binwarji_owned_core_site = yes development = 20 }
+    NOT = { has_country_flag = binwarji_championship_pending }
+    OR = {
+        NOT = { has_country_flag = binwarji_last_championship }
+        had_country_flag = { flag = binwarji_last_championship days = 7300 }
+    }
+}
+
+ar_hs_ready_to_cast = {
+    custom_trigger_tooltip = {
+        tooltip = ar_hs_ready_to_cast_tt
+        NOT = {
+            OR = {
+                has_country_modifier = ar_hs_casting_cooldown
+                has_country_modifier = ar_hs_active
+                has_country_modifier = necromancy_3_chronophage_mod
+            }
+        }
+    }
+}
+ar_hs_qualifying_battle = {
+    has_country_modifier = ar_hs_active
+    has_country_flag = ar_hs_live
+    NOT = { had_country_flag = { flag = ar_hs_cast_date days = 1095 } }
+    FROM = {
+        exists = yes
+        NOT = { tag = REB }
+        war_with = ROOT
+    }
+    # These engine variables are refreshed by the country battle on-actions.
+    check_variable = { which = land_units_killed value = 2500 }
+    NOT = {
+        OR = {
+            check_variable = { which = naval_units_killed value = 1 }
+            check_variable = { which = naval_units_lost value = 1 }
+        }
+    }
+}
+ar_fs_ready_to_cast = {
+    custom_trigger_tooltip = {
+        tooltip = ar_fs_ready_to_cast_tt
+        NOT = {
+            OR = {
+                has_country_modifier = ar_fs_casting_cooldown
+                has_country_modifier = divination_3_foresight_mod
+                has_country_modifier = divination_3_foresight_mod_buffed
+            }
+        }
+    }
+}
+ar_fs_can_spend = {
+    custom_trigger_tooltip = {
+        tooltip = ar_fs_can_spend_tt
+        has_country_modifier = ar_fs_visions_window
+        check_variable = { which = ar_fs_visions value = 1 }
+    }
+}
+# Province scope; ROOT remains the caster throughout the decision/event chain.
+ar_fs_fort_candidate = {
+    fort_level = 1
+    has_siege = yes
+    sieged_by = ROOT
+    owner = { war_with = ROOT }
+    NOT = { has_province_flag = ar_fs_fort_used_@ROOT }
+}
+
+ar_mx_laboratory_available = {
+    owns_core_province = 524
+    524 = {
+        controlled_by = ROOT
+        NOT = {
+            has_siege = yes
+        }
+    }
+    can_use_magic = yes
+}
+ar_mx_has_courses = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_courses_$amount$_tt
+        check_variable = {
+            which = ar_mx_certificates
+            value = $amount$
+        }
+    }
+}
+ar_mx_cast_since_register = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_cast_$amount$_tt
+        check_variable = {
+            which = all_spell_count
+            which = ar_mx_spell_target_$amount$
+        }
+    }
+}
+ar_mx_can_begin_course = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_exam_slot_tt
+        has_country_flag = ar_mx_research_open
+        NOT = {
+            has_country_flag = ar_mx_research_running
+        }
+        NOT = {
+            has_country_flag = ar_mx_research_paused
+        }
+        NOT = {
+            has_country_flag = ar_mx_$school$_certified
+        }
+    }
+    ar_mx_laboratory_available = yes
+    is_overall_$school$_level_1_minimum = yes
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_course_practice_tt
+        check_variable = {
+            which = $school$_spell_count
+            which = ar_mx_$school$_practice_target
+        }
+    }
+    check_variable = {
+        which = currentMana
+        value = 40
+    }
+    years_of_income = 0.25
+}
+ar_mx_can_begin_sealed_course = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_exam_slot_tt
+        has_country_flag = ar_mx_research_open
+        NOT = {
+            has_country_flag = ar_mx_research_running
+        }
+        NOT = {
+            has_country_flag = ar_mx_research_paused
+        }
+        NOT = {
+            has_country_flag = ar_mx_necromancy_certified
+        }
+    }
+    ar_mx_laboratory_available = yes
+    adm_power = 50
+    years_of_income = 0.5
+}
+ar_mx_valid_college = {
+    has_province_flag = ar_mx_associate_college
+    has_province_modifier = ar_mx_associate_college
+    owner = {
+        exists = yes
+        has_estate = estate_mages
+        OR = {
+            tag = ROOT
+            AND = {
+                NOT = {
+                    war_with = ROOT
+                }
+                has_opinion = {
+                    who = ROOT
+                    value = 50
+                }
+            }
+        }
+    }
+}
+ar_mx_has_colleges = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_colleges_$amount$_tt
+        calc_true_if = {
+            amount = $amount$
+            all_countries_including_self = {
+                any_owned_province = {
+                    ar_mx_valid_college = yes
+                }
+            }
+        }
+    }
+}
+ar_mx_college_candidate = {
+    NOT = {
+        has_province_flag = ar_mx_associate_college
+    }
+    same_continent = ROOT
+    development = 12
+    OR = {
+        is_capital = yes
+        has_building = university
+        has_building = mage_tower
+    }
+    owner = {
+        has_estate = estate_mages
+        OR = {
+            tag = ROOT
+            AND = {
+                NOT = {
+                    war_with = ROOT
+                }
+                has_opinion = {
+                    who = ROOT
+                    value = 125
+                }
+            }
+        }
+    }
+}
+ar_mx_workshop_candidate = {
+    owned_by = ROOT
+    controlled_by = ROOT
+    NOT = {
+        has_siege = yes
+    }
+    NOT = {
+        has_province_flag = ar_mx_enchanted_workshop
+    }
+    development = 10
+    OR = {
+        has_building = workshop
+        has_building = counting_house
+    }
+}
+ar_mx_ward_candidate = {
+    owned_by = ROOT
+    controlled_by = ROOT
+    NOT = {
+        has_siege = yes
+    }
+    NOT = {
+        has_province_flag = ar_mx_inspected_ward
+    }
+    fort_level = 2
+}
+ar_mx_can_buy_college = {
+    has_country_flag = ar_mx_colleges_open
+    dip_power = 25
+    years_of_income = 0.5
+}
+ar_mx_can_buy_workshop = {
+    has_country_flag = ar_mx_workshops_open
+    can_use_magic = yes
+    check_variable = {
+        which = currentMana
+        value = 25
+    }
+    years_of_income = 0.2
+}
+ar_mx_can_buy_ward = {
+    has_country_flag = ar_mx_wards_open
+    can_use_magic = yes
+    check_variable = {
+        which = currentMana
+        value = 40
+    }
+    years_of_income = 0.25
+}
+ar_mx_has_projects = {
+    custom_trigger_tooltip = {
+        tooltip = ar_mx_projects_$amount$_level_$level$_tt
+        calc_true_if = {
+            amount = $amount$
+            at_least_magic_project_level = {
+                project = magical_fortress
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = summon_extraplanars
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = orb_of_omniscience
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = artifact_of_enthrallment
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = battlemage_academy
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = theatre_of_simulacra
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = army_of_the_dead
+                level = $level$
+            }
+            at_least_magic_project_level = {
+                project = homunculus
+                level = $level$
+            }
+        }
+    }
+}
+
+ar_tx_is_nation = {
+    tag = X55
+}
+ar_tx_home_island = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_home_island_tt
+        OR = {
+            province_id = 3224
+            province_id = 3225
+            province_id = 3226
+            province_id = 3227
+            province_id = 3228
+            province_id = 3229
+            province_id = 3230
+            province_id = 3231
+            province_id = 3232
+            province_id = 3233
+            province_id = 5848
+            province_id = 6050
+            province_id = 6059
+            province_id = 6061
+            province_id = 6063
+            province_id = 6064
+            province_id = 6065
+            province_id = 6066
+            province_id = 6068
+            province_id = 6069
+            province_id = 6070
+            province_id = 6071
+            province_id = 6072
+            province_id = 6073
+            province_id = 6074
+            province_id = 6075
+            province_id = 6076
+            province_id = 6077
+            province_id = 6078
+            province_id = 6079
+            province_id = 6080
+            province_id = 6081
+            province_id = 6082
+            province_id = 6083
+            province_id = 6084
+            province_id = 6085
+            province_id = 6086
+            province_id = 6087
+            province_id = 6566
+            province_id = 6567
+            province_id = 6568
+            province_id = 6569
+            province_id = 6570
+            province_id = 6571
+            province_id = 6572
+            province_id = 6573
+            province_id = 6574
+            province_id = 6575
+            province_id = 6576
+            province_id = 6577
+            province_id = 6578
+            province_id = 6579
+            province_id = 6580
+            province_id = 6581
+            province_id = 6582
+            province_id = 6583
+            province_id = 6584
+            province_id = 6585
+            province_id = 6586
+            province_id = 6587
+            province_id = 6588
+            province_id = 6590
+            province_id = 6591
+        }
+    }
+}
+ar_tx_old_coast = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_old_coast_tt
+        OR = {
+            province_id = 5571
+            province_id = 5572
+            province_id = 5573
+            province_id = 5574
+        }
+    }
+}
+ar_tx_protected_province = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_protected_province_tt
+        owned_by = X55
+        ar_tx_home_island = yes
+        OR = {
+            has_province_flag = ar_tx_warded
+            X55 = {
+                has_country_flag = ar_tx_network_complete
+            }
+        }
+    }
+}
+ar_tx_no_qeyikul_army = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_no_qeyikul_army_tt
+        NOT = {
+            has_spawned_rebels = qeyikul
+        }
+    }
+}
+ar_tx_has_island_cities = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_has_island_cities_$amount$_tt
+        num_of_owned_provinces_with = {
+            value = $amount$
+            ar_tx_home_island = yes
+            is_city = yes
+        }
+    }
+}
+ar_tx_has_warded_cities = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_has_warded_cities_$amount$_tt
+        num_of_owned_provinces_with = {
+            value = $amount$
+            ar_tx_home_island = yes
+            is_city = yes
+            has_province_flag = ar_tx_warded
+        }
+    }
+}
+ar_tx_market = {
+    OR = {
+        has_building = marketplace
+        has_building = trade_depot
+        has_building = stock_exchange
+    }
+}
+ar_tx_workshop = {
+    OR = {
+        has_building = workshop
+        has_building = counting_house
+    }
+}
+ar_tx_temple = {
+    OR = {
+        has_building = temple
+        has_building = cathedral
+    }
+}
+ar_tx_ward_candidate = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_ward_candidate_tt
+        ar_tx_home_island = yes
+        owned_by = X55
+        controlled_by = X55
+        NOT = {
+            has_siege = yes
+        }
+        NOT = {
+            has_province_flag = ar_tx_warded
+        }
+        NOT = {
+            has_province_flag = current_qeyikul_warband_uprising
+        }
+    }
+}
+ar_tx_escort_ready = {
+    controlled_by = X55
+    NOT = {
+        has_siege = yes
+    }
+    infantry_in_province = 4
+}
+ar_tx_magic_ready = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_magic_ready_tt
+        can_use_magic = yes
+        is_overall_abjuration_level_1_minimum = yes
+    }
+}
+ar_tx_can_start_escort = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_can_start_escort_tt
+        tag = X55
+        has_country_flag = ar_tx_wards_open
+        NOT = {
+            has_country_flag = ar_tx_project_active
+        }
+        ar_tx_no_qeyikul_army = yes
+        mil_power = 20
+        years_of_income = 0.125
+        any_owned_province = {
+            ar_tx_ward_candidate = yes
+            infantry_in_province = 4
+        }
+    }
+}
+ar_tx_can_start_magic = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_can_start_magic_tt
+        tag = X55
+        has_country_flag = ar_tx_wards_open
+        NOT = {
+            has_country_flag = ar_tx_project_active
+        }
+        ar_tx_no_qeyikul_army = yes
+        ar_tx_magic_ready = yes
+        check_variable = {
+            which = currentMana
+            value = 30
+        }
+        years_of_income = 0.125
+        any_owned_province = {
+            ar_tx_ward_candidate = yes
+        }
+    }
+}
+ar_tx_project_conditions = {
+    custom_trigger_tooltip = {
+        tooltip = ar_tx_project_conditions_tt
+        tag = X55
+        ar_tx_no_qeyikul_army = yes
+        any_owned_province = {
+            has_province_flag = ar_tx_worksite
+            ar_tx_home_island = yes
+            controlled_by = X55
+            NOT = {
+                has_siege = yes
+            }
+            NOT = {
+                has_province_flag = current_qeyikul_warband_uprising
+            }
+            NOT = {
+                has_province_flag = ar_tx_warded
+            }
+            OR = {
+                AND = {
+                    X55 = {
+                        has_country_flag = ar_tx_project_escort
+                    }
+                    infantry_in_province = 4
+                }
+                AND = {
+                    X55 = {
+                        has_country_flag = ar_tx_project_magic
+                        ar_tx_magic_ready = yes
+                    }
+                }
+            }
+        }
+    }
+}
+ar_tx_project_due = {
+    has_country_flag = ar_tx_project_active
+    has_country_flag = ar_tx_project_running
+    OR = {
+        AND = {
+            has_country_flag = ar_tx_project_short
+            had_country_flag = {
+                flag = ar_tx_project_started
+                days = 60
+            }
+        }
+        AND = {
+            NOT = {
+                has_country_flag = ar_tx_project_short
+            }
+            had_country_flag = {
+                flag = ar_tx_project_started
+                days = 90
+            }
+        }
+    }
+}
+

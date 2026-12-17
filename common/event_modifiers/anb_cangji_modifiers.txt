@@ -146,28 +146,28 @@ V05_central_complex_2 = {
     local_fort_maintenance_modifier = -0.75
 }
 V05_spiritual_renewal_1 = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
     supply_limit_modifier = 0.25
 }
 V05_spiritual_renewal_2 = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
     supply_limit_modifier = 0.25
     local_production_efficiency = 0.25
 }
 V05_spiritual_renewal_3 = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
     supply_limit_modifier = 0.25
     local_tax_modifier = 0.5
     tax_income = 4
 }
 V05_spiritual_renewal_4 = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
     supply_limit_modifier = 0.25
     local_manpower_modifier = 0.5
     local_regiment_cost = -0.25
 }
 V05_spiritual_melt = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
 }
 V05_superheated_1 = {
     local_hostile_movement_speed = -0.25

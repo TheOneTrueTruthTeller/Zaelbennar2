@@ -1796,7 +1796,7 @@ oracular_order_reform = {
 
 	modifiers = {
 		prestige_decay = -0.02
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 		core_creation = 1
 		enemy_core_creation = 1
 		governing_capacity = -150
@@ -3282,7 +3282,7 @@ local_administration = {
 	}
 	modifiers = {
 		tribal_development_growth = 0.04 # Maybe tie feudal escanni formable to this?
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	
 	effect = {
@@ -3777,7 +3777,7 @@ expel_heathens_reform = {
 		NOT = { has_adventurer_reform = yes } # Anbennar
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 		culture_conversion_cost = -0.15
 	}
 	#custom_attributes = {
@@ -5825,7 +5825,7 @@ yuanszi_xia_reform = { #Yuanszi
 		may_recruit_female_generals = yes
 		diplomats = 1
 		global_tax_modifier = 0.1
-		development_cost = -0.1
+		development_cost = -0.05
 		has_samurai = yes
 		allowed_samurai_fraction = 0.1	
 	}
@@ -6506,7 +6506,7 @@ ashhana_realm_of_art = { #T1 reform for Adzalan lizardfolk formable
 		has_reform = ashhana_realm_of_art
 	}
 	modifiers = {
-		development_cost = -0.1
+		development_cost = -0.05
 		monthly_splendor = 2
 	}
 	custom_attributes = {

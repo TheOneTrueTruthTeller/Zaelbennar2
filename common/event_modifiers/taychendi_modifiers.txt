@@ -65,7 +65,7 @@ tf_cult_of_vherenar_cell = {
 
 tf_bountiful_kalavend_river = {
 	trade_goods_size_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 tf_strict_law_code = {
@@ -104,14 +104,14 @@ tf_native_taychendi_vineyards = {
 }
 
 tf_recent_peasant_migrations = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.1
 	local_monthly_devastation = -0.3
 }
 
 tf_slave_warren_ruins_mod = {
 	trade_goods_size = 0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 tf_slave_warren_excavation_mod = {
@@ -164,7 +164,7 @@ tf_remnant_chendhyan_community = {
 }
 
 tf_expelled_remnants_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -5
 }
 

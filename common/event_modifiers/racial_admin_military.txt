@@ -316,7 +316,7 @@ goblin_administration = {
 	mil_tech_cost_modifier = -0.1		#1 B / experimental boom
 	production_efficiency = 0.10		#0.5 A / goblin factories and workers
 	spy_offence = 0.2					#1 D / intrigue
-	development_cost = -0.05			#1 S / industrialization and rapid population growth
+	development_cost = -0.025			#1 S / industrialization and rapid population growth
 	#global_colonial_growth = 20			#fast population growth, same as kobolds
 	#mercantilism_cost = -0.1			#dumb but flavorful. Wishpig's suggestion
 	
@@ -584,7 +584,7 @@ kobold_administration = {
 	
 	#Positives
 	production_efficiency = 0.1			#1 A / industrial nature
-	development_cost = -0.1				#1 S / 
+	development_cost = -0.05				#1 S / 
 	global_colonial_growth = 20			#1 B / just for their reproduction
 
 	#0.75 + 0.5 + 1.5 + 0.5 + 0.75 = 4

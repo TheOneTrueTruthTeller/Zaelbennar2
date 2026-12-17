@@ -42,7 +42,7 @@ white_dragon_3_base = {
 }
 
 purple_dragon_1_base = {
-    development_cost = -0.05
+    development_cost = -0.025
 }
 
 purple_dragon_2_base = {
@@ -176,7 +176,7 @@ white_dragon_3_upgraded = {
 }
 
 purple_dragon_1_upgraded = {
-	development_cost = -0.05
+	development_cost = -0.025
 	artillery_cost = -0.1
 }
 

@@ -639,7 +639,7 @@ anzarzax_palace = {
 
 		
 		province_modifiers = {
-			local_development_cost = -0.15 #adjust to offset desert terrain malus if that goes through. remove this comment before PR.
+			local_development_cost = -0.075 #adjust to offset desert terrain malus if that goes through. remove this comment before PR.
 			supply_limit = 40
 		}
 
@@ -4226,7 +4226,7 @@ the_north_citadel_morgurax_monument = {
 		province_modifiers = { 
 			fort_level = 2
 			local_defensiveness = 1
-			local_defender_dice_roll_bonus = 1
+			local_garrison_size = 0.15
 		}
 		area_modifier = { }
 

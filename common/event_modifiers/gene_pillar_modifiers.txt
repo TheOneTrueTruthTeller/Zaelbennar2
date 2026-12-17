@@ -485,7 +485,7 @@ gene_pillars_kraken_split_party = {
 }
 gene_pillars_kraken_bottomless_meat = {
 	local_manpower = 3
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 }
 gene_pillars_kraken_limitless_metal = {
 	trade_goods_size = 2.5
@@ -501,7 +501,7 @@ gene_pillars_kraken_sea_monsters = {
 
 ### Hinuiforest pillar modifiers
 gene_pillars_hinuisquirrel_packbeast = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 ### Sandworm Pillar Modifiers
@@ -525,7 +525,7 @@ gene_pillars_spirit_return_of_tower_master = {
 }
 gene_pillars_spirit_myow_upgraded = {
 	min_local_autonomy = -10
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 gene_pillars_spirit_whispers = {
 	min_local_autonomy = 15

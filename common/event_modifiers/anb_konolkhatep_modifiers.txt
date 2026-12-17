@@ -56,7 +56,7 @@ konolkhatep_wind_desert = {
 }
 
 konolkhatep_hammer_kvanga = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 konolkhatep_new_culture = {
@@ -121,7 +121,7 @@ konolkhatep_high_temple_of_the_two = {
 	missionaries = 1
 }
 konolkhatep_high_temple_of_the_two_nirakhetist = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 konolkhatep_high_temple_of_the_two_elikhetist = {
 	trade_goods_size_modifier = 0.1
@@ -776,15 +776,15 @@ konolkhatep_horutep_icelord_severe = {
 }
 
 konolkhatep_horutep_guider_of_storms_mild = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 konolkhatep_horutep_guider_of_storms_normal = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 konolkhatep_horutep_guider_of_storms_severe = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 konolkhatep_horutep_ruled_by_emperor_of_gnollkind = {

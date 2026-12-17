@@ -191,7 +191,7 @@ transmutative_path_from_strings_to_silk = {
 		primary_culture = tamran
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15
@@ -267,7 +267,7 @@ transmutative_path_weaving_weal = {
 		}
 	}
 	modifier = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	ai_will_do = {
 		factor = 15
@@ -327,7 +327,7 @@ transmutative_path_irrigate_jungle_plantations = {
 		primary_culture = antmvura
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15

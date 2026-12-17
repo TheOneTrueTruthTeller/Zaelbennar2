@@ -1,7 +1,7 @@
 #Religion Modifiers
 
 unifying_soul_of_nahrei_mod = {
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 }
 
 solid_fortitude_mazhthramazh = {

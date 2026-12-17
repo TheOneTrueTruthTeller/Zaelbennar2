@@ -139,7 +139,7 @@ mesner_upgrade = {
 
 ildran = {
 	stability_cost_modifier = -0.2
-	development_cost = -0.05
+	development_cost = -0.025
 	
 	potential = {
 		religion = infernal_court
@@ -171,7 +171,7 @@ ildran = {
 
 ildran_upgrade = {
 	country_admin_power = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	
 	potential = {
 		religion = infernal_court

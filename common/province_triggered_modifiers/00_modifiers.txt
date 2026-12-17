@@ -192,7 +192,7 @@ perpetual_diet = {
 	}
 
 	prestige = 0.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	is_imperial_modifier = yes
 
 	on_activation = {

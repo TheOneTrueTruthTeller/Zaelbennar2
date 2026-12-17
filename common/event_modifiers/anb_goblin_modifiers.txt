@@ -51,7 +51,7 @@ cave_goblin_reforming = {
 	reform_progress_growth = 1
 }
 cave_goblin_squatter_get_deeper = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 	local_build_time = -0.1
 }
@@ -84,7 +84,7 @@ cave_goblin_ravagers = {
 	available_province_loot = 0.15
 }
 cave_goblin_our_clan_capital = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 cave_goblin_hobbit_journey = {
 	#migration_cooldown = -0.2

@@ -208,12 +208,12 @@ Z88_oil_industry = {
 }
 
 Z88_climate_control = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	supply_limit_modifier = 0.2
 }
 
 Z88_artic_acclimitisation = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	supply_limit_modifier = 0.4
 	allowed_num_of_buildings = 1
 	local_colonial_growth = 10
@@ -300,7 +300,7 @@ Z88_t3_roost = {
 	picture = "roost_vael_icon"
 	local_manpower = 2
 	reinforce_speed = 0.02
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 3
     local_governing_cost_increase = -20
 }
@@ -310,7 +310,7 @@ Z88_t3_roost_upgraded = {
 	local_manpower = 2
 	reinforce_speed = 0.02
 	amount_of_carolean = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 3
     local_governing_cost_increase = -20
 }

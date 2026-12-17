@@ -38,7 +38,7 @@ covenblad_descent_neutral = {
 
 covenblad_descent_corrupted = {
 	shock_damage = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 	tolerance_heretic = -2
 	tolerance_heathen = -2
 }
@@ -95,7 +95,7 @@ covenblad_nascent_chapterhouse = {
 }
 
 covenblad_bastion_of_rule = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_defensiveness = 0.1
 	local_fort_maintenance_modifier = -1.0
 	local_garrison_size = 0.20
@@ -109,7 +109,7 @@ covenblad_fateful_confrontation = {
 }
 
 covenblad_consolidation = {
-	development_cost = -0.1
+	development_cost = -0.05
 	build_cost = -0.1
 }
 
@@ -205,7 +205,7 @@ covenblad_bal_full = {
 }
 
 covenblad_heroic_hearthland = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_manpower_modifier = 0.25	
 	supply_limit = 3
 }

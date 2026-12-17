@@ -12,7 +12,7 @@ cagodic_minorities = {
 
 gerudia_gateway_giants_grave_sea = {
 	province_trade_power_value = 15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	allowed_num_of_manufactories = 1
 }
 

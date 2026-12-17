@@ -1985,7 +1985,7 @@ university = {
 	cost = 300
 	time = 12
 	modifier = {
-		local_development_cost = -0.20
+		local_development_cost = -0.10
 		allowed_num_of_buildings = 1
 	}
 
@@ -4469,7 +4469,7 @@ ramparts = {
 	modifier = {
 		local_hostile_attrition = 1
 		local_defensiveness = 0.15
-		local_defender_dice_roll_bonus = 1
+		local_garrison_size = 0.15
 	}
 	onmap = no
 	show_separate = yes # Means as a manufactory it will be shown according to the old way
@@ -5104,11 +5104,11 @@ mage_tower = {
 	}
 
 	modifier = {
-		local_development_cost = -0.1
+		local_development_cost = -0.05
 		local_hostile_attrition = 1
 	}
 	bonus_modifier = {
-		local_development_cost = -0.1
+		local_development_cost = -0.05
 		local_hostile_attrition = 1
 	}
 	onmap = no
@@ -5743,7 +5743,7 @@ automatory = {
 		trade_goods_size_modifier = -0.5
 	}
 	bonus_modifier = {
-		local_development_cost = -0.25
+		local_development_cost = -0.125
 	}
 	onmap = no
 	show_separate = yes # Means as a manufactory it will be shown according to the old way

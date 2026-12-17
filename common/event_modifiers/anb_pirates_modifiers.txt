@@ -114,7 +114,7 @@ RSP_rhasail_freefolk_arsenal = {
 	local_has_man_of_war = yes
 	province_trade_power_value = 1
 	local_ship_repair = 0.25
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	amount_of_man_of_war = 5
 	local_sailors = 500
 	allowed_num_of_buildings = -1
@@ -146,13 +146,13 @@ RSP_trollshaunt_krakens_kiss_prepared = {
 }
 
 RSP_trollshaunt_dreaded_mist = {
-	local_attacker_dice_roll_bonus = 2
+	siege_ability = 0.3
 	local_assault_fort_ability = 0.5
 	trade_goods_size = 0.02
 }
 
 RSP_trollshaunt_lesser_dreaded_mist = {
-	local_attacker_dice_roll_bonus = 1
+	siege_ability = 0.15
 	trade_goods_size = 0.01
 }
 

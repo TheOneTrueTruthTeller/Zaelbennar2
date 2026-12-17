@@ -145,7 +145,7 @@ S50_shadow_fervour = {
 
 # Province
 S50_cleansing_downpour = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	local_monthly_devastation = -0.2
 }
 
@@ -155,7 +155,7 @@ S50_improvised_fortifications = {
 }
 
 S50_sacred_studies_tax = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 S50_sacred_studies_production = {
@@ -197,7 +197,7 @@ S50_flourishing_moonrice_fields = {
 }
 
 S50_lotunga_pine_groves = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	great_project_upgrade_cost = -0.01
 }
 

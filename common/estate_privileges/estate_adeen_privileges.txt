@@ -1054,7 +1054,7 @@ estate_adeen_adeen_armories = {
 			}
 		}
 		modifier = {
-			infantry_fire = 0.3
+			infantry_power = 0.05
 		}
 	}
 	conditional_modifier = {

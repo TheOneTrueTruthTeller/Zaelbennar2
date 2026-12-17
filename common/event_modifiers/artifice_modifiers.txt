@@ -198,7 +198,7 @@ artifice_giantshape_warframe = {
 }
 
 artifice_arcane_battery_capital_complex = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 artifice_veykoda_rune_protections = {
@@ -266,7 +266,7 @@ artifice_vg_musket_precursor_edition = {
 }
 
 artifice_ivory_tools = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 artifice_bramble_burners = {
@@ -332,11 +332,11 @@ djinn_flyship_mod = {
 	is_hussars_modifier = yes
 }
 artifice_invention_litoral_reclamation_mod = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	allowed_num_of_buildings = 1
 }
 artifice_invention_moisture_collector_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_prosperity_growth = 1
 }
 artifice_invention_mech_bureau_mod = {
@@ -374,7 +374,7 @@ artifice_crop_enlarge_modifier = {
 	trade_goods_size = 1
 }
 artifice_animal_gene_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 artifice_tgs_farmland_modifier = {
@@ -384,7 +384,7 @@ artifice_tgs_farmland2_modifier = {
 	trade_goods_size_modifier = 0.3
 }
 artifice_tgs_livestock_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 artifice_titano_artif_modifier = {
 	is_rajput_modifier = yes

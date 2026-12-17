@@ -19,7 +19,7 @@ lorent_conquest1 = {
 		trigger = {
 			OR = {
 				war_with = A01
-				is_year = 1465
+				is_year = 1450
 			}
 		}
 		
@@ -41,7 +41,7 @@ lorent_conquest1 = {
 		
 		trigger = {
 			OR = {
-				num_of_allies = 3
+				num_of_allies = 1
 				is_rival = A18
 			}
 		}
@@ -94,7 +94,7 @@ lorent_conquest1 = {
 		effect = {
 			add_country_modifier = {
 				name = eilisin_rubenaire_uni
-				duration = 3650
+				duration = 5475
 			}
 		}
 	}
@@ -116,16 +116,11 @@ lorent_conquest1 = {
 					is_capital_of = A14
 					NOT = { ROOT = { total_development = A14 } }
 				}
-				AND = {
-					is_capital_of = A04
-					NOT = { ROOT = { total_development = A04 } }
-				}
 			}
 		}
 		
 		trigger = {
 			total_development = A14
-			total_development = A04
 			78 = {
 				num_of_times_improved = 5
 			}
@@ -137,6 +132,8 @@ lorent_conquest1 = {
 				type = cb_vassalize_mission
 				months = 300
 			}
+			add_dip_power = 50
+			add_adm_power = 50
 			lower_bloodwine_area = {
 				limit = {
 					NOT = { is_core = ROOT }
@@ -181,7 +178,7 @@ lorent_conquest1 = {
 		effect = {
 			add_country_modifier = {
 				name = eilisin_claimed_full_inheritance
-				duration = 5475
+				duration = 9131
 			}
 		}
 	}
@@ -194,23 +191,18 @@ lorent_conquest1 = {
 		position = 7
 		
 		provinces_to_highlight = {
-			is_capital_of = A01
+			is_capital_of = A02
 		}
 		
 		trigger = {
-			army_size = A01
-			total_development = A01
+			army_size = A02
+			total_development = A02
 		}
 		
 		effect = {
-			67 = {
-				if = {
-					limit = {
-						NOT = { is_core = ROOT }
-						NOT = { is_permanent_claim = ROOT }
-					}
-					add_claim = ROOT # Yes this is temporary, deal with it
-				}
+			A02 = {
+				declare_war = ROOT
+				add_stability = 3
 			}
 		}
 	}
@@ -223,12 +215,12 @@ lorent_conquest1 = {
 		position = 8
 		
 		provinces_to_highlight = {
-			province_id = 67
+			province_id = 112
 			NOT = { controlled_by = ROOT }
 		}
 		
 		trigger = {
-			67 = {
+			112 = {
 				controlled_by = ROOT
 			}
 		}
@@ -240,6 +232,480 @@ lorent_conquest1 = {
 					NOT = { is_permanent_claim = ROOT }
 				}
 				add_permanent_claim = ROOT
+			}
+			add_mil_power = 50
+			add_adm_power = 50
+		}
+	}
+
+	A15_secure_the_wine_trade = {
+		icon = mission_guarded_market
+		required_missions = { A15_coming_to_bear }
+		position = 10
+		
+		provinces_to_highlight = {
+			OR = {
+				area = upper_winebay_area
+				area = lower_winebay_area
+				area = eastern_winebay_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		
+		trigger = {
+			home_trade_node = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+		}
+		
+		effect = {
+			add_country_modifier = {
+				name = "eng_channel_dominance"	#Its called Merchant Navy in-game
+				duration = 5475
+			}
+			
+			hidden_effect = {
+				random_active_trade_node = {
+					limit = {
+						any_trade_node_member_province = {
+							is_capital = yes
+							owned_by = ROOT
+						}
+					}
+					ROOT = {
+						capital_scope = {
+							save_event_target_as = reward_province
+						}
+					}
+					random_trade_node_member_province = {
+						limit = {
+							owned_by = ROOT
+							development = capital
+							is_capital = no
+						}
+						save_event_target_as = reward_province
+					}
+					random_trade_node_member_province = {
+						limit = {
+							owned_by = ROOT
+							development = capital
+							is_capital = no
+							development = 20
+						}
+						save_event_target_as = reward_province
+					}
+					random_trade_node_member_province = {
+						limit = {
+							owned_by = ROOT
+							development = capital
+							is_capital = no
+							development = 25
+						}
+						save_event_target_as = reward_province
+					}
+					random_trade_node_member_province = {
+						limit = {
+							owned_by = ROOT
+							development = capital
+							is_capital = no
+							development = 30
+						}
+						save_event_target_as = reward_province
+					}
+				}
+			}
+			if = {
+				limit = { has_saved_event_target = reward_province }
+				event_target:reward_province = {
+					add_province_modifier = {
+						name = "dominant_trade_hub"
+						duration = -1
+					}
+				}
+			}
+			else = {
+				custom_tooltip = dominant_home_node_reward_tooltip
+			}
+		}
+	}
+
+	A15_monopolize_wine_production = {
+		icon = mission_green_village
+		required_missions = { A15_renovating_lorentaine A15_secure_the_wine_trade }
+		position = 11
+		
+		provinces_to_highlight = {
+		}
+		
+		trigger = {	
+			trading_part = {
+				trade_goods = wine 
+				value = 0.25
+			}
+		}
+	
+		effect = {
+			add_country_modifier = {
+				name = "lorent_wine_production_monopoly"
+				duration = -1
+			}
+			add_country_modifier = {
+				name = "lorent_subjugated_wineport"
+				duration = 9125 #25 years
+			}
+		}
+	}
+	A15_develop_the_bay_of_wines = {
+		icon = mission_dominate_home_trade_node
+		required_missions = { A15_bottlemaking_monopoly A15_monopolize_wine_production }
+		position = 12
+		
+		trigger = {
+			NOT = {
+    			any_owned_province = {
+        			region = lencenor_region
+					has_port = yes
+        			OR = {
+            			NOT = {
+							development = 20
+						}
+        			}
+   				}
+			}
+		}
+		
+		effect = {
+			85 = {
+				add_center_of_trade_level = 1
+			}
+			38 = {
+				add_center_of_trade_level = 1
+			}
+			101 = {
+				add_center_of_trade_level = 1
+			}
+			custom_tooltip = tooltip_developed_the_bay_of_wines
+			hidden_effect = {
+				101 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				97 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				79 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				108 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				114 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				74 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				67 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				68 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				61 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				69 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+				70 = {
+					add_base_tax = 1
+					add_base_production = 1
+					add_base_manpower = 1
+				}
+			}
+		}
+	}
+
+	A15_create_the_lorentish_wine_company = {
+		icon = mission_asian_trader
+		required_missions = { A15_develop_the_bay_of_wines }
+		position = 13
+		
+		provinces_to_highlight = {
+			province_id = 101
+			OR = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				NOT = { development = 35 }
+				local_autonomy = 1
+			}
+		}
+		
+		trigger = {
+			101 = {
+				country_or_non_sovereign_subject_holds = ROOT
+				development = 35
+				NOT = { local_autonomy = 1 }
+			}
+			adm_power = 100
+			dip_power = 100
+		}
+		
+		effect = {
+			add_adm_power = -100
+			add_dip_power = -100
+			add_country_modifier = {
+				name = lorent_nationalization_of_wine_production
+				duration = -1
+			}
+			custom_tooltip = tooltip_nationalized_the_wine
+			hidden_effect = {
+				85 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}	
+				88 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				99 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				84 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				81 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				101 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				97 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				79 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				108 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				114 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				74 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				72 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				38 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				59 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				33 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+				32 = {
+					add_base_production = 1
+					add_permanent_province_modifier = {
+						name = lorent_nationalized_the_wine
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+	A15_cot_negate_the_pirate_threat = { 
+		icon = mission_establish_high_seas_navy
+		required_missions = { A15_iron_mine A15_create_the_lorentish_wine_company }
+		position = 14
+		
+		trigger = {
+			AND = {
+				num_of_light_ship = 50
+				OR = {
+					num_of_heavy_ship = 30
+					num_of_galley = 100
+				}
+			}
+		}
+		
+		effect = {
+			lencenor_region = {
+				limit = {
+					is_core = ROOT
+					has_port = yes
+					OR = {
+						province_has_center_of_trade_of_level = 1
+						development = 15
+					}
+				}
+				add_permanent_province_modifier = {
+					name = lorent_cot_piracy_defeated
+					duration = -1
+				}
+			}
+		}
+	}
+	A15_lorentish_supremacy = {
+		icon = mission_rb_grow_the_channel
+		required_missions = { A15_cot_negate_the_pirate_threat }
+		position = 15
+		
+		provinces_to_highlight = {
+		}
+		
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 20
+				region = lencenor_region
+				development = 30
+			}
+			num_of_heavy_ship = 50
+		}
+		
+		effect = {
+			add_country_modifier = {
+				name = lorent_lorentish_trade_supremacy
+				duration = 36500
+			}
+
+			country_event = { id = anb_price.7 }
+			
+			add_years_of_income = 5
+			add_mercantilism = 5
+			if = {
+				limit = { has_dlc = "Mandate of Heaven" }
+				if = {
+					limit = { in_golden_age = yes }
+					extend_golden_age = 600
+				}
+				else_if = {
+					limit = { has_had_golden_age = yes }
+					reset_golden_age = yes
+				}
+				else = { add_splendor = 800 }
+			}
+			else = {
+				add_stability_or_adm_power = yes
+				add_prestige_or_monarch_power = { amount = 50 }
+			}
+		}
+	}
+	A15_anbennar_emperor = {
+		icon = mission_rb_war_of_the_roses
+		required_missions = { A15_coming_to_rot }
+		position = 17
+		
+		trigger = {
+			is_emperor = yes
+			OR = {
+				if = {
+					limit = { has_dlc = "Emperor" }
+					OR = {
+						hre_reform_passed = emperor_erbkaisertum
+						hre_reform_passed = emperor_rechenschaft
+					}
+				}
+				else = {
+					OR = {
+						hre_reform_passed = emperor_rechenschaft
+						hre_reform_passed = erbkaisertum
+					}
+				}
+				eoa_is_dismantled = yes
+			}
+		}
+		
+		effect = {
+			add_country_modifier = {
+				name = "eng_rb_imperial_ban_mod"
+				duration = 7300
+			}
+			add_country_modifier = {
+				name = lorent_lorentish_anbennar
+				duration = -1
 			}
 		}
 	}
@@ -267,24 +733,8 @@ lorent_conquest2 = {
 		}
 		
 		effect = {
-			if = {
-				limit = { exists = A10 }
-				add_casus_belli = {
-					target = A10
-					type = cb_vassalize_mission
-					months = 300
-				}
-			}
-			else = {
-				97 = {
-					if = {
-						limit = {
-							NOT = { is_core = ROOT }
-							NOT = { is_permanent_claim = ROOT }
-						}
-						add_permanent_claim = ROOT
-					}
-				} 
+			97 = {
+				add_permanent_claim = ROOT
 			}
 			country_event = { id = flavour_eilisin.1 }
 		}
@@ -303,7 +753,12 @@ lorent_conquest2 = {
 		}
 		
 		trigger = {
-			owns_or_non_sovereign_subject_of = 97
+			OR = {
+				owns_or_non_sovereign_subject_of = 97
+				A10 = {
+					historical_friend_with = ROOT
+				}
+			}
 		}
 		
 		effect = {
@@ -362,6 +817,9 @@ lorent_conquest2 = {
 					NOT = { is_permanent_claim = ROOT }
 				}
 				add_permanent_claim = ROOT
+			}
+			101 = {
+				add_base_production = 2
 			}
 		}
 	}
@@ -425,6 +883,7 @@ lorent_conquest2 = {
 					name = eilisin_mage_wing_construction
 					duration = 5475
 				}
+				add_building = mage_tower
 			}
 		}
 	}
@@ -482,8 +941,12 @@ lorent_conquest2 = {
 				magic_school_level_up = { type = ruler school = transmutation }
 				increase_ruler_witch_king_points = { size = small }
 			}
+			if = {
+				limit = { is_ruler_transmutation_level_3 = yes }
+				add_mil_power = 200
+			}
 			custom_tooltip = better_reshape_terrain_tt
-			set_country_flag = better_reshape_terrain
+			set_country_flag = better_reshape_terrain 
 		}
 	}
 	
@@ -532,6 +995,187 @@ lorent_conquest2 = {
 			add_country_modifier = {
 				name = eilisin_dark_rose_blooms
 				duration = -1
+			}
+		}
+	}
+	A15_renovating_lorentaine = {
+		icon = mission_city_prosperity
+		required_missions = { A15_coming_to_bear }
+		position = 10
+		
+		provinces_to_highlight = {
+			province_id = 79
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { has_trade_building_trigger = yes }
+				NOT = { has_tax_building_trigger = yes }
+				NOT = { has_production_building_trigger = yes }
+			}
+		}
+		
+		trigger = {
+			79 = {
+				owned_by = ROOT
+				OR = { 
+					has_tax_building_trigger = yes
+					has_building = regional_tax_collector 
+					has_building = provincial_tax_collector
+					has_building = grand_tax_collector
+				}
+				OR = {
+					has_production_building_trigger = yes
+					has_building = grand_workshop
+					has_building = small_manufactory
+					has_building = steam_manufactory
+				}
+			}
+		}
+		
+		effect = {
+			79 = {
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+				# add_province_modifier = {
+					# name = "lorent_cot_renovated_lorentaine"
+					# duration = 7300 #20 years
+				# }
+			}
+		}
+	}
+	
+	A15_bottlemaking_monopoly = {
+		icon = mission_hanseatic_city
+		required_missions = { A15_renovating_lorentaine }
+		position = 11
+		
+		provinces_to_highlight = {
+			province_id = 86
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { has_manufactory_trigger = yes }
+				NOT = { base_production = 10 }
+			}
+		}
+		
+		trigger = {
+			86 = {	#Bottlepoint
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+				base_production = 10
+			}
+		}
+		
+		effect = {
+			86 = {
+				add_permanent_province_modifier = {
+					name = lorent_bottlemaking_monopoly
+					duration = -1
+				}
+			}
+		}
+	}
+
+	A15_the_arsenal_of_bottlepoint = {
+		icon = mission_early_game_buildings
+		required_missions = { A15_bottlemaking_monopoly }
+		position = 12
+		
+		provinces_to_highlight = {
+			province_id = 86
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { has_shipyard_building_trigger = yes }
+			}
+		}
+		
+		trigger = {	
+			86 = {
+				owned_by = ROOT
+				has_shipyard_building_trigger = yes
+			}
+			treasury = 200
+			dip_power = 100
+		}
+		
+		effect = {
+			86 = {
+				add_base_tax = 1
+				add_base_production = 2
+				add_base_manpower = 3
+				add_permanent_province_modifier = {
+					name = lorent_oldport_arsenal
+					duration = -1
+				}
+			}	
+			add_treasury = -200
+			add_dip_power = -100
+		}
+	}
+	A15_iron_mine = {
+		icon = mission_smith
+		required_missions = { A15_the_arsenal_of_bottlepoint }
+		position = 13
+		
+		provinces_to_highlight = {
+			province_id = 61
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { base_production = 10 }
+			}
+		}
+		
+		trigger = {
+			is_year = 1510
+			61 = {
+				owned_by = ROOT
+				base_production = 10
+			}	
+		}
+		
+		effect = {
+			61 = {
+				change_trade_goods = iron
+				add_province_modifier = {
+					name = lorent_new_iron_mine
+					duration = 7300
+				}
+			}
+		}
+	}
+	
+	A15_the_foundry_of_lorenith = {
+		icon = mission_rb_build_furnaces
+		required_missions = { A15_iron_mine }
+		position = 14
+		
+		provinces_to_highlight = {
+			province_id = 61
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { trade_goods = coal }
+				NOT = { has_building = furnace }
+			}
+		}
+		
+		trigger = {
+			61 = {
+				owned_by = ROOT
+				trade_goods = coal
+				has_building = furnace
+			}
+		}
+		
+		effect = {
+			61 = {
+				add_permanent_province_modifier = {
+					name = lorent_foundry_of_lorenith
+					duration = -1
+				}				
+			}
+			add_country_modifier = {
+				name = lorent_the_foundry_of_lorenith
+				duration = 18250
 			}
 		}
 	}
@@ -601,6 +1245,10 @@ wine_buildup = {
 			change_estate_land_share = {
 				estate = estate_mages
 				share = 5
+			}
+			change_estate_land_share = {
+				estate = estate_nobles
+				share = -5
 			}
 			79 = {
 				add_base_production = 2
@@ -779,6 +1427,297 @@ wine_buildup = {
 			increase_ruler_witch_king_points = { size = large }
 		}
 	}
+
+	A15_fate_of_rubyhold = {
+		icon = mission_mechanical_mining
+		required_missions = {
+			A15_coming_to_bear
+		}
+		position = 10
+
+		trigger = {
+			OR = {
+				owns_core_province = 62
+				alliance_with = A20
+				62 = {
+					country_or_subject_holds = ROOT
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = { 
+					owns_core_province = 62
+				}
+				62 = { 
+					restored_hold = yes
+					province_event = { id = diggy.12 }
+				}
+			}
+			else_if = {
+				limit = {
+					alliance_with = A20
+				}
+				add_country_modifier = {
+					name = A15_rubyhold_alliance
+					duration = -1
+				}
+			}
+			else_if = {
+				limit = {
+					62 = {
+						country_or_subject_holds = ROOT
+					}
+				}
+				A20 = {
+					add_country_modifier = {
+						name = A15_military_support
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+	A15_dameshead_desire = {
+		icon = mission_new_dawn
+		required_missions = {
+			A15_fate_of_rubyhold
+		}
+		position = 11
+
+		trigger = {
+			owns_core_province = 15
+			owns_core_province = 10
+			owns_core_province = 17
+			owns_core_province = 28
+			owns_core_province = 13
+			13 = {
+				has_building = shipyard
+			}
+			10 = {
+				has_building = shipyard
+			}
+			28 = {
+				has_building = shipyard
+			}
+			15 = {
+				has_owner_religion = yes
+			}
+			17 = {
+				has_owner_religion = yes
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = A15_dameshead_control
+				duration = 9131
+			}
+			18 = {
+				add_permanent_claim = ROOT
+			}
+			156 = {
+				add_permanent_claim = ROOT
+			}
+			154 = {
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+	A15_trawling_trout = {
+		icon = mission_fleet_arrival
+		required_missions = {
+			A15_dameshead_desire
+			A15_the_arsenal_of_bottlepoint
+		}
+		position = 13
+
+		trigger = {
+			owns_core_province = 18
+			owns_core_province = 156
+			owns_core_province = 154
+			18 = {
+				NOT = {
+					local_autonomy = 26
+				}
+			}
+			156 = {
+				NOT = {
+					local_autonomy = 26
+				}
+			}
+			154 = {
+				NOT = {
+					local_autonomy = 26
+				}
+			}
+		}
+
+		effect = {
+			13 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+			10 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+			28 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+			18 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+			156 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+			154 = {
+				change_trade_goods = fish
+				add_permanent_province_modifier = {
+					name = A15_trout_trade
+					duration = -1
+				}
+			}
+		}
+	}
+	A15_halfling_harvest = {
+		icon = mission_skull
+		required_missions = {
+			A15_trawling_trout
+			A15_blood_transmutation
+		}
+		position = 14
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 8
+				region = small_country_region
+			}
+			num_of_owned_provinces_with = {
+				value = 30
+				OR = {
+					has_building = temple
+					has_building = cathedral
+					has_building = provincial_tax_collector
+					has_building = regional_tax_collector
+					has_building = grand_tax_collector
+				}
+			}
+		}
+
+		effect = {
+			every_owned_province = {
+				limit = {
+					region = small_country_region
+				}
+				add_base_manpower = -2
+				add_base_production = -2
+				add_base_tax = -2
+			}
+			change_trade_goods = wine 
+			add_permanent_province_modifier = {
+				name = A15_blood_wine
+				duration = -1
+			}
+		}
+	}
+	A15_coming_to_rot = {
+		icon = mission_dark_ritual
+		required_missions = {
+			A15_halfling_harvest
+			A15_necromantik
+			A15_lorentish_supremacy
+		}
+		position = 16
+
+		trigger = {
+			has_ruler_flag = has_spoken_with_dead
+			79 = {
+				has_province_modifier = transmutation_1_plant_growth_local_mod # Plant Growth
+			}
+			num_of_owned_provinces_with = {
+				value = 25
+				has_building = mage_tower
+			}
+			OR = {
+				ruler_is_immortal = yes
+				67 = {
+					base_manpower = 16
+				}
+			}
+		}
+
+		effect = {
+			if = {
+				limit = {
+					ruler_is_immortal = yes
+				}
+				add_adm_power = 200
+				add_mil_power = 200
+				add_dip_power = 200
+			}
+			else = {
+				67 = {
+					add_base_manpower = -15
+				}
+				make_ruler_immortal = yes
+			}
+			79 = {
+				remove_province_modifier = A15_inhumanity_3
+				add_permanent_province_modifier = {
+					name = A15_inhumanity_4
+					duration = -1
+				}
+			}
+			67 = {
+				add_devastation = 50
+			}
+		}
+	}
+
+	A15_gut_gawed = {
+		icon = mission_fire_judgement
+		required_missions = {
+			A15_coming_to_rot
+		}
+		position = 17
+
+		trigger = {
+			221 = {
+				controlled_by = ROOT
+			}
+		}
+
+		effect = {
+			221 = {
+				add_base_tax = -8
+				add_base_production = -8
+				add_base_manpower = -8
+				add_devastation = 25
+			}
+			add_years_of_income = 5
+			add_mil_power = 150
+		}
+	}
 }
 
 carneter_conquest1 = {
@@ -845,45 +1784,21 @@ carneter_conquest1 = {
 		position = 2
 		
 		provinces_to_highlight = {
-			province_id = 20
-			NOT = { owned_by = ROOT }
+
 		}
 		
 		trigger = {
-			20 = {
-				OR = {
-					owned_by = ROOT
-					owner = {
-						has_spy_network_from = {
-							value = 50
-							who = ROOT
-						}
-					}
-				}
-			}
+			grown_by_development = 100
+			mil_tech = 5
+			monthly_income = 15
 		}
 		
 		effect = {
-			20 = {
-				add_province_modifier = {
-					name = eilisin_ordoin_contacts
-					duration = 18250
-				}
-				custom_tooltip = eilisin_ordoin_rebel
-				hidden_effect = {
-					if = {
-						limit = { 
-							NOT = { owned_by = ROOT }
-						}
-						owner = {
-							add_spy_network_from = {
-								value = -50
-								who = ROOT
-							}
-						}
-					}
-				}
+			add_country_modifier = {
+				name = eilisin_ordoin_contacts
+				duration = 9125
 			}
+			add_mil_power = 50
 		}
 	}
 	
@@ -893,6 +1808,35 @@ carneter_conquest1 = {
 			A15_ordoin_contacts
 		}
 		position = 3
+		
+		provinces_to_highlight = {
+			
+		}
+		
+		trigger = {
+			army_size = A01
+			estate_loyalty = {
+                estate = estate_burghers
+                loyalty = 65
+            }
+			mil_power = 50
+		}
+		
+		effect = {
+			add_mil_power = -50
+			declare_war_with_cb = {
+				who = A01
+				casus_belli = cb_annex
+			}
+		}
+	}
+	
+	A15_recover_the_duchy = {
+		icon = mission_rb_control_electors
+		required_missions = {
+			A15_the_great_liberation
+		}
+		position = 4
 		
 		provinces_to_highlight = {
 			OR = {
@@ -916,6 +1860,7 @@ carneter_conquest1 = {
 					NOT = { owns = 20 }
 				}
 				offensive_war_with = A01
+				controls = 73
 			}
 			else = {
 				owns = 20
@@ -933,33 +1878,6 @@ carneter_conquest1 = {
 		}
 	}
 	
-	A15_recover_the_duchy = {
-		icon = mission_rb_control_electors
-		required_missions = {
-			A15_the_great_liberation
-		}
-		position = 4
-		
-		provinces_to_highlight = {
-			area = carneteria_area
-			NOT = { owned_by = ROOT }
-		}
-		
-		trigger = {
-			carneteria_area = {
-				type = all
-				owned_by = ROOT # No subjects
-			}
-		}
-		
-		effect = {
-			add_country_modifier = {
-				name = eilisin_recovered_the_duchy
-				duration = 9125 #25 years
-			}
-		}
-	}
-	
 	A15_woodwell_ultimatum = {
 		icon = mission_confrontation
 		required_missions = {
@@ -968,25 +1886,25 @@ carneter_conquest1 = {
 		position = 5
 		
 		provinces_to_highlight = {
-			area = woodwell_area
+			area = sornhills_area
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		
 		trigger = {
 			OR = {
-				woodwell_area = {
+				sornhills_area = {
 					country_or_non_sovereign_subject_holds = ROOT 
 					type = all
 				}
 				AND = {
-					army_size = A88
+					army_size = A09
 					is_ruler_enchantment_level_1_minimum = yes
 				}
 			}
 		}
 		
 		effect = {
-			A88 = { country_event = { id = flavour_eilisin.4 days = 7 } }
+			A09 = { country_event = { id = flavour_eilisin.4 days = 7 } }
 			57 = {
 				if = {
 					limit = {
@@ -995,6 +1913,13 @@ carneter_conquest1 = {
 					}
 					add_permanent_claim = ROOT
 				}
+			}
+			if = {
+				sornhills_area = {
+					country_or_non_sovereign_subject_holds = ROOT 
+					type = all
+				}
+				add_adm_power = 150
 			}
 		}
 	}
@@ -1008,18 +1933,16 @@ carneter_conquest1 = {
 		
 		provinces_to_highlight = {
 			OR = {
-				province_id = 57
-				area = woodwell_area
+				area = sorncost_vines_area
 			}
 			NOT = { owned_by = ROOT }
 		}
 		
 		trigger = {
-			woodwell_area = {
+			sorncost_vines_area = {
 				type = all
 				owned_by = ROOT
 			}
-			owns = 57
 		}
 		
 		effect = {
@@ -1055,19 +1978,19 @@ carneter_conquest1 = {
 				name = eilisin_prepare_carneter
 				duration = 3650
 			}
-			carneteria_area = {
+			sornhills_area = {
 				add_province_modifier = {
 					name = eilisin_survey_carneter
 					duration = 3650
 				}
 			}
-			woodwell_area = {
+			sorncost_vines_area  = {
 				add_province_modifier = {
 					name = eilisin_survey_carneter
 					duration = 3650
 				}
 			}
-			57 = {
+			86 = {
 				add_province_modifier = {
 					name = eilisin_survey_carneter
 					duration = 3650
@@ -1094,23 +2017,152 @@ carneter_conquest1 = {
 				name = eilisin_prepare_carneter
 				duration = 3650
 			}
-			carneteria_area = {
+			sornhills_area = {
 				add_province_modifier = {
 					name = eilisin_prepare_the_land
 					duration = 3650
 				}
 			}
-			woodwell_area = {
+			sorncost_vines_area = {
 				add_province_modifier = {
 					name = eilisin_prepare_the_land
 					duration = 3650
 				}
 			}
-			57 = {
+			86 = {
 				add_province_modifier = {
 					name = eilisin_prepare_the_land
 					duration = 3650
 				}
+			}
+		}
+	}
+	A15_forbidden_academy = {
+		icon = mission_mage_general
+		required_missions = {
+			A15_coming_to_bear
+		}
+		position = 10
+		
+		trigger = {
+			67 = {
+				has_great_project = {
+					type = lorentaine_mage_academy
+					tier = 3
+				}
+			}
+			estate_influence = {
+				estate = estate_mages
+				influence = 65
+			}
+		}
+
+		effect = {
+			67 = {
+				add_permanent_province_modifier = {
+					name = A15_forbidden_academy_province
+					duration = -1
+				}
+			}
+		}
+	}
+	A15_institute_of_inhumanity = {
+		icon = mission_crystal_focus
+		required_missions = {
+			A15_forbidden_academy A15_fate_of_rubyhold
+		}
+		position = 11
+		
+		trigger = {
+			62 = {
+				has_great_project = {
+					type = rubyhold_academy
+					tier = 3
+				}
+			}
+			OR = {
+				owns_core_province = 62
+				alliance_with = A20
+				62 = {
+					country_or_subject_holds = ROOT
+				}
+			}
+		}
+		
+		effect = {
+			add_adm_power = -50
+			79 = {
+				add_permanent_province_modifier = {
+					name = A15_inhumanity_1
+					duration = -1
+				}
+			}
+		}
+	}
+	A15_blood_transmutation = {
+		icon = mission_blood_sacrifice
+		required_missions = {
+			A15_institute_of_inhumanity
+			A15_vaela_judgement
+		}
+		position = 13
+		
+		trigger = {
+			67 = {
+				num_of_times_expanded_infrastructure = 4
+			}
+			79 = {
+				num_of_times_expanded_infrastructure = 2
+			}
+			62 = {
+				num_of_times_expanded_infrastructure = 3
+			}
+		}
+		
+		effect = {
+			custom_tooltip = better_plant_A15_tt
+			set_country_flag = A15_blood_transmutation_flag 
+			79 = {
+				add_permanent_province_modifier = {
+					name = A15_inhumanity_2
+					duration = -1
+				}
+				remove_province_modifier = A15_inhumanity_1
+			}
+		}
+	}
+	A15_necromantik = {
+		icon = mission_ghost_town
+		required_missions = {
+			A15_blood_transmutation 
+		}
+		position = 15
+		
+		trigger = {
+			estate_loyalty = {
+				estate = estate_mages
+				loyalty = 75
+			}
+			estate_influence = {
+				estate = estate_mages
+				influence = 70
+			}
+			is_ruler_necromancy_level_3_minimum = yes
+			treasury = 2500
+		}
+		
+		effect = {
+			add_treasury = -2500
+			increase_ruler_witch_king_points = { size = medium }
+			67 = {
+				add_base_manpower = -4
+			}
+			79 = {
+				add_permanent_province_modifier = {
+					name = A15_inhumanity_3 
+					duration = -1
+				}
+				remove_province_modifier = A15_inhumanity_2
 			}
 		}
 	}
@@ -1133,18 +2185,13 @@ carneter_conquest2 = {
 		position = 1
 		
 		provinces_to_highlight = {
-			province_id = 31
-			OR = {
-				NOT = { has_fort_building_trigger = yes }
-				NOT = { owned_by = ROOT }
-			}
+			
 		}
 		
 		trigger = {
-			31 = {
-				has_fort_building_trigger = yes
+			79 = {
+				has_building = temple 
 			}
-			owns = 31
 		}
 		
 		effect = {
@@ -1164,24 +2211,19 @@ carneter_conquest2 = {
 		
 		provinces_to_highlight = {
 			province_id = 19
-			OR = {
-				NOT = { owned_by = ROOT }
-				NOT = { has_courthouse_building_trigger = yes }
-				NOT = { development = 13 }
-			}
 		}
 		
 		trigger = {
-			19 = {
-				has_courthouse_building_trigger = yes
-				development = 13
+			79 = {
+				has_building = cathedral
+				development = 20
 				owned_by = ROOT
 			}
 		}
 		
 		effect = {
 			add_splendor = 100
-			19 = {
+			79 = {
 				add_province_modifier = {
 					name = eilisin_splendid_court
 					duration = 5475
@@ -1198,33 +2240,17 @@ carneter_conquest2 = {
 		position = 4
 		
 		trigger = {
-			emperor = {
-				has_opinion = {
-					who = ROOT
-					value = 100
-				}
-			}
-			dip_power = 100
-			employed_advisor = {
-				category = DIP
-			}
+			religion = infernal_court
+			owns_or_non_sovereign_subject_of = 101
 		}
 		
 		effect = {
-			add_dip_power = -100
-			woodwell_area = {
-				limit = {
-					NOT = { is_core = ROOT }
-					NOT = { is_permanent_claim = ROOT }
-				}
-				add_permanent_claim = ROOT
-			}
-			emperor = {
+			add_stability = 1
+			ROOT = {
 				add_country_modifier = {
 					name = eilisin_carneter_negotiation
-					duration = 18250
+					duration = 9125
 				}
-				hidden_effect = { country_event = { id = flavour_eilisin.7 } }
 			}
 		}
 	}
@@ -1249,21 +2275,8 @@ carneter_conquest2 = {
 		}
 		
 		trigger = {
-			carneteria_area = {
-				type = all
-				owned_by = ROOT
-				NOT = { local_autonomy = 5 }
-			}
-			woodwell_area = {
-				type = all
-				owned_by = ROOT
-				NOT = { local_autonomy = 5 }
-			}
-			57 = {
-				owned_by = ROOT
-				NOT = { local_autonomy = 5 }
-			}
 			army_size = emperor
+			grown_by_development = 150
 		}
 		
 		effect = {
@@ -1271,15 +2284,10 @@ carneter_conquest2 = {
 				name = eilisin_carneter_no_bow
 				duration = -1
 			}
-			carneteria_area = {
+			eastern_winebay_area = {
 				set_in_empire = no
 			}
-			woodwell_area = {
-				set_in_empire = no
-			}
-			57 = {
-				set_in_empire = no
-			}
+			add_mil_power = 50
 		}
 	}
 	
@@ -1291,44 +2299,162 @@ carneter_conquest2 = {
 		position = 8
 		
 		provinces_to_highlight = {
-			area = pearlywine_area
+			area = venail_area
 			OR = {
-				culture = pearlsedger 
-				culture = reverian
-				culture = derannic
+				culture = sea_elf
 			}
 		}
 		
 		trigger = {
-			pearlywine_area = {
+			venail_area = {
 				type = all
-				
-				NOT = {	culture = pearlsedger  }
-				NOT = {	culture = reverian }
-				NOT = { culture = derannic }
+				NOT = {	culture = sea_elf  }
 				
 			}
 		}
 		
 		effect = {
 			add_dip_power = 100
-			carneteria_area = {
+			venail_area = {
 				add_province_modifier = {
 					name = eilisin_centralized_carneter
 					duration = -1
 				}
 			}
-			pearlywine_area = {
-				add_province_modifier = {
-					name = eilisin_centralized_carneter
+		}
+	}
+	A15_magical_coup = {
+		icon = mission_heated_battle
+		required_missions = {
+			A15_coming_to_bear
+		}
+		position = 10
+		
+		provinces_to_highlight = {
+		}
+		
+		trigger = {
+			estate_loyalty = {
+				estate = estate_mages
+				loyalty = 65
+			}
+			adm_power = 200
+		}
+		
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						ruler_has_personality = mage_personality
+					}
+				}
+				define_ruler = {
+					name = "Ioriel"
+    				dynasty = "Siloriel"
+ 					adm = 3
+    				dip = 3
+    				mil = 3
+    				age = 20
+    				claim = 100
+				}
+				add_ruler_personality = mage_personality
+			67 = {
+				spawn_rebels = {
+				    type = pretender_rebels
+				    size = 5
+				    leader = rebel_preacher
+				}
+			}
+			79 = {
+				spawn_rebels = {
+				    type = pretender_rebels
+				    size = 5
+				    leader = rebel_preacher
+				}
+			}
+			89 = {
+				spawn_rebels = {
+				    type = pretender_rebels
+				    size = 5
+				    leader = rebel_preacher
+				}
+			}
+			add_adm_power = -200
+			}
+			else = {
+				add_ruler_modifier = {
+					name = A15_lorentaine_headmaster
 					duration = -1
 				}
 			}
-			woodwell_area = {
-				add_province_modifier = {
-					name = eilisin_centralized_carneter
-					duration = -1
+		}
+	}
+	A15_vaela_judgement = {
+		icon = mission_swear_fealty_knight
+		required_missions = {
+			A15_magical_coup
+		}
+		position = 12
+		
+		provinces_to_highlight = {
+		}
+		
+		trigger = {
+			OR = { 
+				is_ruler_transmutation_level_3 = yes
+				AND = {
+					adm_power = 200
+					mil_power = 200
 				}
+			}
+		}
+		
+		effect = {
+			if = {
+				limit = {
+					NOT = {
+						is_ruler_transmutation_level_3 = yes
+					}
+					add_adm_power = -200
+					add_mil_power = -200
+				}
+			}
+			custom_tooltip = A15_vaela_judgement_ttip
+			set_country_flag = A15_vaela_judgement_flag
+		}
+	}
+	A15_tyranny_of_magik = {
+		icon = mission_transmutation
+		required_missions = {
+			A15_coming_to_rot
+		}
+		position = 17
+		
+		provinces_to_highlight = {
+		}
+		
+		trigger = {
+			OR = { 
+				AND = {
+					adm = 6
+					mil = 6
+					dip = 6
+				}
+				AND = {
+					is_ruler_necromancy_level_3 = yes
+					is_ruler_transmutation_level_3 = yes
+					is_ruler_abjuration_level_3 = yes
+				}
+			}
+		}
+		
+		effect = {
+			add_adm_power = -100
+			add_dip_power = -100
+			add_mil_power = -100
+			add_country_modifier = {
+				name = A15_corrupted_ruby_crown
+				duration = -1
 			}
 		}
 	}

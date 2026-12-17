@@ -21,7 +21,7 @@ aelantir_exp_cannorian_reinforcements = {
 
 aelantir_exp_cannorian_workers = {
 	global_trade_goods_size_modifier = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 	colonist_placement_chance = 0.1
 }
 

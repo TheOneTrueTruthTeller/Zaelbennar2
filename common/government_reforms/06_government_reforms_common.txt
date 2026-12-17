@@ -3519,7 +3519,7 @@ anbennar_T5_ruinborn_fire = {
 	modifiers = {
 		#Positive
 		fire_damage = 0.1
-		infantry_fire = 0.15
+		infantry_power = 0.05
 		defensiveness = 0.1
 		#Negative
 		shock_damage_received = 0.1
@@ -5841,7 +5841,7 @@ lockean_proviso_reform = {
 		}
 	}
 	modifiers = {
-		development_cost = -0.05
+		development_cost = -0.025
 		global_trade_goods_size_modifier = 0.05
 	}
 	ai = {
@@ -6418,7 +6418,7 @@ shaz_white_stone_council = { #Shazstundihr's White Stone Council
 	modifiers = {
 		build_cost = -0.075
 		global_unrest = -2
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 
 	custom_attributes = {
@@ -6445,7 +6445,7 @@ shaz_the_amlvihte = { #Shazstundihr's Amlvihte Council
 
 	modifiers = {
 		build_cost = -0.15
-		development_cost = -0.05
+		development_cost = -0.025
 		ae_impact = -0.1
 	}
 

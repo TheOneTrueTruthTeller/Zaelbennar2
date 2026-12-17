@@ -558,7 +558,7 @@ gozlamoir_expansion_post_country = {
 
 gozlamoir_expansion_post_province = {
 	province_trade_power_modifier = 0.1
-		local_development_cost = -0.075
+		local_development_cost = -0.0375
 }
 
 centaur_patrons_of_the_arts_pre = {

@@ -33,7 +33,7 @@ ivrandir_2 = {
 		NOT = { has_church_aspect = ivrandir_2 }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15
@@ -376,7 +376,7 @@ arda_3 = {
 		NOT = { has_church_aspect = arda_3 }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15
@@ -713,7 +713,7 @@ camnaril_3 = {
 		NOT = { has_church_aspect = camnaril_3 }
 	}
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15

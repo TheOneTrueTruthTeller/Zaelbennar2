@@ -2567,7 +2567,7 @@ city_that_never_sleeps = {
 		}
 
 		province_modifiers = {	
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			province_trade_power_modifier = 0.5
 			trade_goods_size_modifier = 0.1
 		}
@@ -2598,7 +2598,7 @@ city_that_never_sleeps = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 			province_trade_power_modifier = 0.75
 			trade_goods_size_modifier = 0.25
 		}
@@ -2607,7 +2607,7 @@ city_that_never_sleeps = {
 			allowed_num_of_manufactories = 1
 			local_production_efficiency = 0.3
 			local_manpower_modifier = 0.3
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 
 			local_governing_cost = 0.5
 		}
@@ -2630,7 +2630,7 @@ city_that_never_sleeps = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.3
+			local_development_cost = -0.15
 			province_trade_power_modifier = 1
 			trade_goods_size_modifier = 0.5
 		}
@@ -2639,7 +2639,7 @@ city_that_never_sleeps = {
 			allowed_num_of_manufactories = 2
 			local_production_efficiency = 0.5
 			local_manpower_modifier = 0.5
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 
 			local_governing_cost = 1
 		}
@@ -3268,7 +3268,7 @@ gleaming_tower = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 		}
 
 		area_modifier = {
@@ -3295,7 +3295,7 @@ gleaming_tower = {
 
 		
 		province_modifiers = {
-			local_development_cost = -0.3
+			local_development_cost = -0.15
 			local_defensiveness = 0.1
 		}
 
@@ -3327,7 +3327,7 @@ gleaming_tower = {
 
 		
 		province_modifiers = {
-			local_development_cost = -0.5
+			local_development_cost = -0.25
 			local_defensiveness = 0.25
 		}
 
@@ -4189,7 +4189,7 @@ tunnels_of_renewal = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
     		local_production_efficiency = 0.1
     		supply_limit_modifier = 0.25
 		}
@@ -4233,7 +4233,7 @@ tunnels_of_renewal = {
 
 		
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
     		local_production_efficiency = 0.1
     		supply_limit_modifier = 0.25
 		}
@@ -4291,7 +4291,7 @@ tunnels_of_renewal = {
 		}
 
 		region_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
     		local_production_efficiency = 0.1
     		supply_limit_modifier = 0.25
 		}
@@ -4438,7 +4438,7 @@ mteibhar_monastery_tsharab = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 		}
 
 		area_modifier = {
@@ -4463,7 +4463,7 @@ mteibhar_monastery_tsharab = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.3
+			local_development_cost = -0.15
 		}
 
 		area_modifier = {
@@ -4494,7 +4494,7 @@ mteibhar_monastery_tsharab = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.5
+			local_development_cost = -0.25
 		}
 
 		area_modifier = {
@@ -4969,7 +4969,7 @@ blue_mountain = {
 		}
 
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 		
 		region_modifier = {
@@ -5001,7 +5001,7 @@ blue_mountain = {
 
 		
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 		
 		region_modifier = {
@@ -5035,7 +5035,7 @@ blue_mountain = {
 
 		
 		area_modifier = {
-			local_development_cost = -0.2
+			local_development_cost = -0.1
 		}
 
 		region_modifier = {
@@ -5659,7 +5659,7 @@ old_soara = {
 			local_production_efficiency = 0.25
 			local_institution_spread = 0.15
 			province_trade_power_modifier = 0.20
-			local_development_cost = -0.25
+			local_development_cost = -0.125
 			allowed_num_of_manufactories = 1
 		}
 		area_modifier = {
@@ -5776,7 +5776,7 @@ sacred_grove = {
 			factor = 1000
 		}
 		province_modifiers = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_friendly_movement_speed = 0.1
 		}
 		area_modifier = {
@@ -5841,7 +5841,7 @@ sacred_grove = {
 		province_modifiers = {
 		}
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_friendly_movement_speed = 0.1
 		}
 		country_modifiers = {
@@ -5879,7 +5879,7 @@ sacred_grove = {
 		country_modifiers = {
 		}
 		region_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 			local_friendly_movement_speed = 0.1
 		}
 		conditional_modifier = {
@@ -6252,7 +6252,7 @@ the_northern_tower_gp = {
 		province_modifiers = { }
 
 		area_modifier = {
-			local_development_cost = -0.05
+			local_development_cost = -0.025
 		}
 
 		region_modifier = { }
@@ -6280,7 +6280,7 @@ the_northern_tower_gp = {
 		province_modifiers = { }
 
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 
 		region_modifier = { }
@@ -6310,7 +6310,7 @@ the_northern_tower_gp = {
 		province_modifiers = { }
 
 		area_modifier = {
-			local_development_cost = -0.15
+			local_development_cost = -0.075
 		}
 
 		region_modifier = { }

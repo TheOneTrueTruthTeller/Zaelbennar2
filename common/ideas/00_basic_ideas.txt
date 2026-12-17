@@ -52,7 +52,7 @@ aristocracy_ideas = {
 	}
 	serfdom = {
 		global_manpower_modifier = 0.15
-		development_cost = -0.05
+		development_cost = -0.025
 		effect = { on_idea_taken_effect = yes }
 		removed_effect = { on_idea_removed_effect = yes }
 	}
@@ -176,7 +176,7 @@ plutocracy_ideas = {
 	}
 	free_cities = {
 		caravan_power = 0.25
-		development_cost = -0.05
+		development_cost = -0.025
 		effect = { on_idea_taken_effect = yes }
 		removed_effect = { on_idea_removed_effect = yes }
 	}
@@ -311,7 +311,7 @@ theocracy_gov_ideas = {
 		legitimacy = 0.5
 		horde_unity = 0.5
 		republican_tradition = 0.15
-		development_cost = -0.05
+		development_cost = -0.025
 		effect = { on_idea_taken_effect = yes }
 		removed_effect = { on_idea_removed_effect = yes }
 	}
@@ -391,7 +391,7 @@ indigenous_ideas = {
 
 	indigenous_bountiful_land = {
 		tribal_development_growth = 0.015
-		development_cost = -0.05
+		development_cost = -0.025
 		effect = { on_idea_taken_effect = yes }
 		removed_effect = { on_idea_removed_effect = yes }
 	}
@@ -2406,7 +2406,7 @@ infrastructure_ideas = { #1.35
 	
 
 	bonus = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	state_efficiency = {

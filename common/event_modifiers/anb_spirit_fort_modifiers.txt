@@ -33,7 +33,7 @@ exalted_fortress_skarkaophe = {
 exalted_fortress_khabtei_teleni = {
 	local_garrison_damage = 0.25
 	local_garrison_size = 0.15
-	development_cost = -0.05
+	development_cost = -0.025
 	trade_value = 0.15
 
 	picture = "bom_fort_exalted"

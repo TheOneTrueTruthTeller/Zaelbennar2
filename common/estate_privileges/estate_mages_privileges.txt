@@ -4950,7 +4950,7 @@ estate_mages_vacyntassi_order = { #Eduz-Vacyn
 	penalties = {
 	}
 	benefits = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	ai_will_do = {
@@ -5814,7 +5814,7 @@ estate_mages_I69_codification_of_our_consensus = {
 			has_country_flag = I69_irdu_1
 		}
 		modifier = { 
-			development_cost = -0.1
+			development_cost = -0.05
 		}
 	}
 

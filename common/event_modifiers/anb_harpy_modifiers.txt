@@ -1,6 +1,6 @@
 harpy_roost_mod_roost_fledgling = {
 	picture = "harpy_roost_fledgling"
-    local_development_cost = -0.1
+    local_development_cost = -0.05
     province_trade_power_value = 1
     local_governing_cost_increase = -3
 }
@@ -8,7 +8,7 @@ harpy_roost_mod_roost_fledgling = {
 harpy_roost_mod_roost_flourishing_active = {
 	picture = "harpy_roost_flourishing"
 
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 3
     local_governing_cost_increase = -20
 }
@@ -20,11 +20,11 @@ harpy_roost_mod_roost_flourishing_inactive = {
 # For instructions on how to allow roosts to be built in new types of terrain, see harpy_roost_st_terrain_is_valid
 # in common\scripted_triggers\and_scripted_triggers_for_harpies.txt.
 harpy_roost_mod_roost_terrain_offset_highlands = {
-    local_development_cost = -0.20
+    local_development_cost = -0.10
 }
 harpy_roost_mod_roost_terrain_offset_hills = {
-    local_development_cost = -0.25
+    local_development_cost = -0.125
 }
 harpy_roost_mod_roost_terrain_offset_mountain = {
-    local_development_cost = -0.35
+    local_development_cost = -0.175
 }

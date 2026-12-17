@@ -1,6 +1,6 @@
 
 dig_1 = {
-	local_development_cost = -0.1 #30
+	local_development_cost = -0.05 #30
 	trade_goods_size = 0.05
 	local_state_maintenance_modifier = 0.1
 	local_defensiveness = 0.05
@@ -10,7 +10,7 @@ dig_1 = {
 }
 
 dig_2 = {
-	local_development_cost = -0.5 #40
+	local_development_cost = -0.25 #40
 	trade_goods_size = 0.15
 	local_tax_modifier = 0.1
 	local_state_maintenance_modifier = 0.2
@@ -21,7 +21,7 @@ dig_2 = {
 }
 
 dig_3 = {
-	local_development_cost = -1.5 #50
+	local_development_cost = -0.75 #50
 	trade_goods_size = 0.3
 	local_tax_modifier = 0.2
 	local_state_maintenance_modifier = 0.3
@@ -33,7 +33,7 @@ dig_3 = {
 }
 
 dig_4 = {
-	local_development_cost = -3.5 #60
+	local_development_cost = -1.75 #60
 	trade_goods_size = 0.5
 	local_tax_modifier = 0.3
 	local_state_maintenance_modifier = 0.4
@@ -46,7 +46,7 @@ dig_4 = {
 }
 
 dig_5 = {
-	local_development_cost = -5 #70
+	local_development_cost = -2.5 #70
 	trade_goods_size = 0.75
 	local_tax_modifier = 0.4
 	local_state_maintenance_modifier = 0.5
@@ -59,7 +59,7 @@ dig_5 = {
 }
 
 dig_6 = {
-	local_development_cost = -7 #80
+	local_development_cost = -3.5 #80
 	trade_goods_size = 1
 	local_tax_modifier = 0.5
 	local_state_maintenance_modifier = 0.6
@@ -72,7 +72,7 @@ dig_6 = {
 }
 
 dig_7 = {
-	local_development_cost = -9.5 #90
+	local_development_cost = -4.75 #90
 	trade_goods_size = 1.5
 	local_tax_modifier = 0.6
 	local_state_maintenance_modifier = 0.7
@@ -85,7 +85,7 @@ dig_7 = {
 }
 
 dig_8 = {
-	local_development_cost = -11.5 #100
+	local_development_cost = -5.75 #100
 	trade_goods_size = 2
 	local_tax_modifier = 0.7
 	local_state_maintenance_modifier = 0.8
@@ -98,7 +98,7 @@ dig_8 = {
 }
 
 dig_9 = {
-	local_development_cost = -15 #110
+	local_development_cost = -7.5 #110
 	trade_goods_size = 2.5
 	local_tax_modifier = 0.8
 	local_state_maintenance_modifier = 0.9
@@ -111,7 +111,7 @@ dig_9 = {
 }
 
 dig_10 = {
-	local_development_cost = -18.5 #120
+	local_development_cost = -9.25 #120
 	trade_goods_size = 3.5
 	local_tax_modifier = 1
 	local_state_maintenance_modifier = 1
@@ -124,7 +124,7 @@ dig_10 = {
 }
 
 dig_11 = {
-	local_development_cost = -22.5 #130
+	local_development_cost = -11.25 #130
 	trade_goods_size = 5
 	local_tax_modifier = 1.25
 	local_state_maintenance_modifier = 1.25
@@ -185,7 +185,7 @@ hold_being_restored = {
 
 old_hold = {
 	trade_goods_size = 1.5
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	picture = "old_hold"
 }
 
@@ -320,7 +320,7 @@ engineer_manufactory = {
 
 hold_farm = {
 	trade_goods_size = 2.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.5
 	global_manpower_modifier = 0.05
 	picture = "hold_farm"
@@ -328,7 +328,7 @@ hold_farm = {
 
 hold_farm_2 = {
 	trade_goods_size = 4
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_manpower_modifier = 0.75
 	global_manpower_modifier = 0.075
 	picture = "hold_farm_2"
@@ -336,7 +336,7 @@ hold_farm_2 = {
 
 high_gardens = {
 	trade_goods_size = 4
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	global_manpower_modifier = 0.10	
 	prestige = 0.5
 	picture = "hold_high_gardens"
@@ -395,7 +395,7 @@ dwarovar_rail = {
 restored_rail = {
 	local_institution_spread = 0.5
 	local_friendly_movement_speed = 0.3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 2
 	local_state_maintenance_modifier = 1.5
 	local_governing_cost = -0.5
@@ -406,7 +406,7 @@ restored_rail = {
 advanced_rail = {
 	local_institution_spread = 1.5
 	local_friendly_movement_speed = 0.75
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 4
 	local_governing_cost = -0.5
 	statewide_governing_cost = -0.1
@@ -418,7 +418,7 @@ advanced_rail = {
 rocket_rail = {
 	local_institution_spread = 2
 	local_friendly_movement_speed = 1
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	province_trade_power_value = 7.5
 	local_governing_cost = -0.75
 	statewide_governing_cost = -0.2
@@ -446,7 +446,7 @@ flooded_province_inactive = {
 }
 efficient_irrigation = {
 	trade_goods_size = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	
 	picture = "efficient_irrigation"
 }
@@ -575,7 +575,7 @@ the_reformist = {
 	innovativeness_gain = 0.5
 	global_unrest = -2
 	inflation_reduction = 0.15
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 cure_bringer = {
@@ -652,7 +652,7 @@ curtail_reform = {
 
 fallen_great_excavation = {
 	local_state_maintenance_modifier = 0.5
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 strange_rumors = {
@@ -733,8 +733,8 @@ haraz_path = {
 }
 
 dwarovar_granary = {
-	development_cost = -0.05
-	local_development_cost = -0.15
+	development_cost = -0.025
+	local_development_cost = -0.075
 	picture = "dwarovar_granary"
 }
 
@@ -935,177 +935,177 @@ diggy_autonomy_concessions = {
 
 runelink_upkeep_1 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_2 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_3 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_4 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_5 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_6 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 runelink_upkeep_7 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 runelink_upkeep_8 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 runelink_upkeep_9 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 runelink_upkeep_10 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 }
 
 runelink_upkeep_11 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -1
+	local_development_cost = -0.5
 }
 
 runelink_upkeep_12 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -1
+	local_development_cost = -0.5
 }
 
 runelink_upkeep_13 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -1.5
+	local_development_cost = -0.75
 }
 
 runelink_upkeep_14 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -1.8
+	local_development_cost = -0.9
 }
 
 runelink_upkeep_15 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -1.8
+	local_development_cost = -0.9
 }
 
 runelink_upkeep_16 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -2.2
+	local_development_cost = -1.1
 }
 
 runelink_upkeep_17 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -2.8
+	local_development_cost = -1.4
 }
 
 runelink_upkeep_18 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -3.5
+	local_development_cost = -1.75
 }
 
 runelink_upkeep_19 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -4
+	local_development_cost = -2
 }
 
 runelink_upkeep_20 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -4.2
+	local_development_cost = -2.1
 }
 
 runelink_upkeep_21 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -4.8
+	local_development_cost = -2.4
 }
 
 runelink_upkeep_22 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -5.2
+	local_development_cost = -2.6
 }
 
 runelink_upkeep_23 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -6
+	local_development_cost = -3
 }
 
 runelink_upkeep_24 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -6.5
+	local_development_cost = -3.25
 }
 
 runelink_upkeep_25 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -7
+	local_development_cost = -3.5
 }
 
 runelink_upkeep_26 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -7.5
+	local_development_cost = -3.75
 }
 
 runelink_upkeep_27 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -8
+	local_development_cost = -4
 }
 
 runelink_upkeep_28 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -8.5
+	local_development_cost = -4.25
 }
 
 runelink_upkeep_29 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -9
+	local_development_cost = -4.5
 }
 
 runelink_upkeep_30 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -10
+	local_development_cost = -5
 }
 
 runelink_upkeep_31 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -11
+	local_development_cost = -5.5
 }
 
 runelink_upkeep_32 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -12
+	local_development_cost = -6
 }
 
 runelink_upkeep_33 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -12
+	local_development_cost = -6
 }
 
 runelink_upkeep_34 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -13
+	local_development_cost = -6.5
 }
 
 runelink_upkeep_35 = {
 	picture = "runelink_upkeep"
-	local_development_cost = -14
+	local_development_cost = -7
 }
 
 runelink_crumble = {
@@ -1210,7 +1210,7 @@ remnant_legacy = {
 }
 
 remnant_dig = {
-	development_cost = -0.1
+	development_cost = -0.05
 	global_tax_income = 24
 }
 
@@ -1229,7 +1229,7 @@ remnant_army = {
 }
 
 remnant_dig_small = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 remnant_colonial_small = {
@@ -1444,7 +1444,7 @@ tunnel_precursor_hate = {
 ##################################
 
 easy_rock = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 hard_rock = {
 	local_development_cost = 0.2
@@ -1691,7 +1691,7 @@ dwarovar_safe_colony = {
 }
 
 dwarovar_promising_veins = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 dwarovar_heresy_eradicated = {
@@ -1706,7 +1706,7 @@ dwarovar_heresy_tolerated = {
 
 dwarovar_pilgrimage_center = {
 	local_tax_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 dwarovar_veladklufar_dye = {
@@ -2098,7 +2098,7 @@ dwarovar_room_for_expansion = {
 
 dwarovar_soldiers_households = {
 	local_manpower_modifier = 0.5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 dwarovar_bunker_adm_tech = {

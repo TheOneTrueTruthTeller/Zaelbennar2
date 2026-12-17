@@ -13,23 +13,23 @@ g27_iron_elves = {
 g27_argan_mines = {
 	trade_goods_size = 1.5
 	trade_goods_size_modifier = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 g27_argan_mines_2 = {
 	trade_goods_size = 3
 	trade_goods_size_modifier = 0.2
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 g27_brelari_watermills = {
 	build_cost = -0.15
 	build_time = -0.2
-	development_cost = -0.2
+	development_cost = -0.1
 }
 
 g27_up_mill_down_mine = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 g27_marbleworks = {
@@ -40,7 +40,7 @@ g27_marbleworks = {
 
 g27_malacynn_canal = {
 	trade_value_modifier = 0.1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 g27_great_forge = {
@@ -206,7 +206,7 @@ g27_the_northward_port = {
 }
 
 g27_local_architects = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_great_project_upgrade_cost = -0.25
 }
 
@@ -253,7 +253,7 @@ g27_riverway_progress_2 = {
 }
 
 g27_riverway_progress_3 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.1
 }
 
@@ -345,12 +345,12 @@ g27_village_elections = {
 
 g27_worker_influx = {
 	local_unrest = 5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 g27_marble_mutton = {
 	local_monthly_devastation = -0.25
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 g27_new_brefineis = {
@@ -415,7 +415,7 @@ g27_strong_settlements = {
 
 g27_extended_argan_mines = {
 	trade_goods_size = 0.5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 g27_shepherd_colonies = {
@@ -505,12 +505,12 @@ g27_knights_of_dome = {
 
 g27_teal_restoration = {
 	local_great_project_upgrade_cost = -0.25
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 g27_amstenur_walls = {
 	local_build_cost = -0.15
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 g27_golden_lords = {
@@ -543,7 +543,7 @@ g27_traditional_warfare = {
 
 g27_home_high_priests = {
 	local_great_project_upgrade_cost = -0.25
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 g27_trade_in_ideas = {

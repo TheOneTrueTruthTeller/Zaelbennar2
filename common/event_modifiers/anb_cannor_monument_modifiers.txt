@@ -16,11 +16,11 @@ court_on_the_high_peak = {
 }
 
 revitalization_of_castonath = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 revitalization_of_castonath_2 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_production_efficiency = 0.10
 }
 
@@ -50,16 +50,16 @@ they_watch_in_the_dark = {
 }
 
 estate_burghers_forest_expansion_ancient_forest = {
-	local_development_cost = -0.20
-}
-grave_forest_forest = {
 	local_development_cost = -0.10
 }
+grave_forest_forest = {
+	local_development_cost = -0.05
+}
 grave_forest_wood = {
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 }
 grave_forest_ancient_forest = {
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 }
 
 imperial_palace_modifier_tier_3 = {
@@ -163,7 +163,7 @@ sacred_grove_2 = {
 
 sacred_grove_3 = {
 	land_morale = -0.10
-	development_cost = -0.05
+	development_cost = -0.025
 	tribal_development_growth = 0.05
 	global_prosperity_growth = 0.1
 }

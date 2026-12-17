@@ -556,11 +556,11 @@ bal_dostan = {
 
 		province_modifiers = {
 			local_defensiveness = 0.25
-			local_development_cost = -0.1 
+			local_development_cost = -0.05 
 		}
 
 		area_modifier = {
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 
 		country_modifiers = {
@@ -3316,7 +3316,7 @@ jag_radash_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 			local_hostile_movement_speed = -0.15
 		}
 
@@ -3341,7 +3341,7 @@ jag_radash_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 			local_hostile_movement_speed = -0.15
 		}
 
@@ -3372,7 +3372,7 @@ jag_radash_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 			local_hostile_movement_speed = -0.15
 		}
 
@@ -3704,7 +3704,7 @@ rainbow_hall_north_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 		}
 
 		area_modifier = {
@@ -3748,7 +3748,7 @@ rainbow_hall_north_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.20
+			local_development_cost = -0.10
 			local_production_efficiency = 0.25
 		}
 
@@ -3792,7 +3792,7 @@ rainbow_hall_north_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.33
+			local_development_cost = -0.165
 			local_production_efficiency = 0.50
 		}
 
@@ -3952,7 +3952,7 @@ rainbow_hall_south_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.10
+			local_development_cost = -0.05
 		}
 
 		area_modifier = {
@@ -3996,7 +3996,7 @@ rainbow_hall_south_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.20
+			local_development_cost = -0.10
 			local_production_efficiency = 0.25
 		}
 
@@ -4040,7 +4040,7 @@ rainbow_hall_south_monument = {
 		}
 
 		province_modifiers = {
-			local_development_cost = -0.33
+			local_development_cost = -0.165
 			local_production_efficiency = 0.50
 		}
 
@@ -4177,7 +4177,7 @@ humacs_tomb = {
 
 		province_modifiers = {
 			local_tax_modifier = 0.5
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 
 		area_modifier = {
@@ -4218,7 +4218,7 @@ humacs_tomb = {
 
 		province_modifiers = {
 			local_tax_modifier = 1
-			local_development_cost = -0.1
+			local_development_cost = -0.05
 		}
 
 		area_modifier = {

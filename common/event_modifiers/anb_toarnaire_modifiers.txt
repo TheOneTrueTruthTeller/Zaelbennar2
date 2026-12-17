@@ -3,7 +3,7 @@ toarnaire_architectural_boom = {
 	build_time = -0.5
 }
 toarnaire_revived_vioraine = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 toarnaire_underground_wineries = {
 	trade_goods_size = 0.3
@@ -31,7 +31,7 @@ toarnaire_city_envy = {
 	picture = "icon_great_city"
 }
 toarnaire_wine_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_hostile_attrition = 1
 }
 toarnaire_archive = {
@@ -45,6 +45,6 @@ toarnaire_many_thorns = {
 	local_sailors = 200
 }
 toarnaire_toarnaire_mage_tower = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_hostile_attrition = 1
 }

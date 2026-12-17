@@ -88,7 +88,7 @@ adventurers_hired_mercs = {
 }
 
 adventurers_city_development = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 
@@ -201,7 +201,7 @@ owns_anbenncost = {
 }
 
 corveld_regional_capitol = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_state_maintenance_modifier = -0.50
 	statewide_governing_cost = -0.50
 	local_autonomy = -0.15
@@ -249,7 +249,7 @@ mythical_conqueror_modifier = {
 	
 	#Economy
 	interest = -3
-	development_cost = -0.15
+	development_cost = -0.075
 	build_cost = -0.5
 	build_time = -0.5
 	global_tax_modifier = 0.25
@@ -293,7 +293,7 @@ great_conqueror_modifier = {
 	
 	#Economy
 	interest = -2
-	development_cost = -0.15
+	development_cost = -0.075
 	build_cost = -0.2
 	global_tax_modifier = 0.25
 	global_autonomy = -0.2
@@ -311,7 +311,7 @@ legacy_of_great_conqueror = {
 	
 	#Economy
 	interest = -1
-	development_cost = -0.1
+	development_cost = -0.05
 	build_cost = -0.25
 	global_autonomy = -0.2
 	global_unrest = -1
@@ -392,7 +392,7 @@ livestock_boost_frontier = {
 }
 
 frontier_republic_steppe_expansion = {
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 }
 
 war_artificery = {
@@ -434,7 +434,7 @@ deliberative_design_failed_parliament = {
 }
 
 deliberative_design_successful_parliament = {
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 
 production_efficiency_from_strategic_goods_1 = {

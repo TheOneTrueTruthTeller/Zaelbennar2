@@ -568,14 +568,14 @@ gnomish_majority_primary = {
 halfling_minority_oppressed_small = {
 	local_unrest = 1
 	
-	local_development_cost = -0.05				#The abundance and versatility of halflings make them suited for any odd jobs that thrive in an urban setting
+	local_development_cost = -0.025				#The abundance and versatility of halflings make them suited for any odd jobs that thrive in an urban setting
 	picture = "pop_icon_halfling_so"
 }
 
 halfling_minority_oppressed_large = {
 	local_unrest = 2
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "pop_icon_halfling_lo"
 }
 
@@ -583,7 +583,7 @@ halfling_minority_coexisting_small = {
 	local_unrest = 1
 	local_state_maintenance_modifier = 0.1
 	
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.05		#Halfling wares and stores pop-up
 	picture = "pop_icon_halfling_sa"
 }
@@ -592,7 +592,7 @@ halfling_minority_coexisting_large = {
 	local_unrest = 2
 	local_state_maintenance_modifier = 0.25
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	picture = "pop_icon_halfling_la"
 }
@@ -601,7 +601,7 @@ halfling_minority_integrated_small = {
 	local_state_maintenance_modifier = 0.3
 	local_autonomy = 0.025
 	
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.05		#Halfling wares and stores pop-up
 	supply_limit_modifier = 0.1
 	picture = "pop_icon_halfling_si"
@@ -611,7 +611,7 @@ halfling_minority_integrated_large = {
 	local_state_maintenance_modifier = 0.5
 	local_autonomy = 0.05
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	supply_limit_modifier = 0.25				#halfling runners and networks
 	picture = "pop_icon_halfling_li"
@@ -620,7 +620,7 @@ halfling_minority_integrated_large = {
 #Halfling Majority
 halfling_majority_oppressed = {
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	
 	local_culture_conversion_cost = -0.25
 	local_culture_conversion_time = -0.25
@@ -629,7 +629,7 @@ halfling_majority_oppressed = {
 
 halfling_majority_coexisting = {
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	
 	local_culture_conversion_cost = 0.25
@@ -638,7 +638,7 @@ halfling_majority_coexisting = {
 
 halfling_majority_integrated = {
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	supply_limit_modifier = 0.25				#halfling runners and networks
 	
@@ -649,7 +649,7 @@ halfling_majority_integrated = {
 
 halfling_majority_primary = {
 	
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	supply_limit_modifier = 0.25
 	local_missionary_strength = 0.01
@@ -679,7 +679,7 @@ human_minority_coexisting_small = {
 	local_state_maintenance_modifier = 0.1
 	
 	local_manpower_modifier = 0.05			
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "pop_icon_human_sa"
 }
 
@@ -688,7 +688,7 @@ human_minority_coexisting_large = {
 	local_state_maintenance_modifier = 0.25
 	
 	local_manpower_modifier = 0.1			
-	local_development_cost = -0.1				#There's a reason why humans have huge cities and are the most powerful
+	local_development_cost = -0.05				#There's a reason why humans have huge cities and are the most powerful
 	picture = "pop_icon_human_la"
 }
 
@@ -697,7 +697,7 @@ human_minority_integrated_small = {
 	local_autonomy = 0.025
 	
 	local_manpower_modifier = 0.05			
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_sailors_modifier = 0.1
 	picture = "pop_icon_human_si"
 }
@@ -707,7 +707,7 @@ human_minority_integrated_large = {
 	local_autonomy = 0.05
 	
 	local_manpower_modifier = 0.1			
-	local_development_cost = -0.1				#There's a reason why humans have huge cities and are the most powerful
+	local_development_cost = -0.05				#There's a reason why humans have huge cities and are the most powerful
 	local_sailors_modifier = 0.2
 	picture = "pop_icon_human_li"
 }
@@ -725,7 +725,7 @@ human_majority_oppressed = {
 human_majority_coexisting = {
 
 	local_manpower_modifier = 0.1			
-	local_development_cost = -0.1				#There's a reason why humans have huge cities and are the most powerful
+	local_development_cost = -0.05				#There's a reason why humans have huge cities and are the most powerful
 	
 	local_culture_conversion_cost = 0.25
 	picture = "pop_icon_human_ma"
@@ -734,7 +734,7 @@ human_majority_coexisting = {
 human_majority_integrated = {
 	
 	local_manpower_modifier = 0.1			
-	local_development_cost = -0.1				#There's a reason why humans have huge cities and are the most powerful
+	local_development_cost = -0.05				#There's a reason why humans have huge cities and are the most powerful
 	local_sailors_modifier = 0.2
 	
 	local_missionary_strength = 0.01
@@ -745,7 +745,7 @@ human_majority_integrated = {
 human_majority_primary = {
 	
 	local_manpower_modifier = 0.1			
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_sailors_modifier = 0.2
 	local_missionary_strength = 0.01
 	
@@ -868,7 +868,7 @@ half_elven_minority_coexisting_small = {
 	local_state_maintenance_modifier = 0.1
 	
 	local_tax_modifier = 0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "pop_icon_half_elf_sa"
 }
 
@@ -877,7 +877,7 @@ half_elven_minority_coexisting_large = {
 	local_state_maintenance_modifier = 0.25
 	
 	local_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "pop_icon_half_elf_la"
 }
 
@@ -886,7 +886,7 @@ half_elven_minority_integrated_small = {
 	local_autonomy = 0.025
 	
 	local_tax_modifier = 0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_core_creation = -0.1
 	picture = "pop_icon_half_elf_si"
 }
@@ -896,7 +896,7 @@ half_elven_minority_integrated_large = {
 	local_autonomy = 0.05
 	
 	local_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_core_creation = -0.2
 	picture = "pop_icon_half_elf_li"
 }
@@ -914,7 +914,7 @@ half_elven_majority_oppressed = {
 half_elven_majority_coexisting = {
 	
 	local_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	
 	local_culture_conversion_cost = 0.25
 	picture = "pop_icon_half_elf_ma"
@@ -923,7 +923,7 @@ half_elven_majority_coexisting = {
 half_elven_majority_integrated = {
 
 	local_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_autonomy = -0.2 		#they are diplomats so they can argue your case, in anbennar they are signs of legitimacy
 	
 	local_missionary_strength = 0.01
@@ -934,7 +934,7 @@ half_elven_majority_integrated = {
 half_elven_majority_primary = {
 
 	local_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_autonomy = -0.2 
 	local_missionary_strength = 0.01
 	

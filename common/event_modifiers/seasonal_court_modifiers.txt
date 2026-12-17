@@ -194,7 +194,7 @@ neutral_satyrs_festival = {
 }
 
 neutral_treants_festival = {
-	development_cost = -0.1 
+	development_cost = -0.05 
 }
 
 neutral_hags_cooldown = {
@@ -227,7 +227,7 @@ eordellon_winter_festival = {
 #objetives rewards
 
 eordand_spring_obj1 = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 eordand_spring_obj2 = {

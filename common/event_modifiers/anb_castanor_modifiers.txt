@@ -15,10 +15,10 @@ castanor_dragonforge_built_already = {
 }
 castanor_modernized_the_dragonforge = {
 	fire_damage = 0.1
-	infantry_fire = 0.1
+	infantry_power = 0.05
 }
 castanor_toward_a_bright_future = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_time = -0.15
 	local_build_cost = -0.15
 }
@@ -56,7 +56,7 @@ castanor_pride_4_mod = {
 castanor_from_the_ashes = {
 	local_build_cost = -0.2
 	local_build_time = -0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_autonomy = -0.05
 }
 castanor_outfitting_a_proper_navy = {
@@ -114,19 +114,19 @@ castanor_canal_building_and_river_dredging_effort_country = {
 	global_trade_goods_size_modifier = 0.1
 }
 castanor_canal_building_and_river_dredging_effort_province = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 10
 }
 castanor_north_citadel_aqueduct = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_defensiveness = 0.25
 }
 castanor_fed_by_the_aqueduct = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_prosperity_growth = 0.1
 }
 castanor_south_citadel_restored = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	prestige = 0.5
 }
 castanor_first_and_final_empire_businori = {
@@ -142,7 +142,7 @@ castanor_first_and_final_empire_dostanorian = {
 	num_accepted_cultures = 4
 }
 castanor_first_and_final_empire_anbennarian = {
-	all_power_cost = -0.05
+	all_power_cost = -0.025
 	num_accepted_cultures = 15
 }
 castanor_first_and_final_empire_gerudian = {
@@ -151,7 +151,7 @@ castanor_first_and_final_empire_gerudian = {
 	num_accepted_cultures = 4
 }
 castanor_first_and_final_empire_divenori = {
-	development_cost = -0.1
+	development_cost = -0.05
 	num_accepted_cultures = 6
 }
 castanor_first_and_final_empire_bulwari = {
@@ -304,7 +304,7 @@ castanor_lake_fed_trade_lake_fed = {
 }
 castanor_northern_pass_trade_posts_prov = {
 	province_trade_power_value = 5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 castanor_northern_pass_trade_posts_country = {
 	trade_efficiency = 0.1
@@ -539,12 +539,12 @@ castanor_from_barbarism_and_evil = {
 	ae_impact = -0.1
 }
 castanor_well_defended_core = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -1
 	local_tax_modifier = 0.15
 }
 castanor_very_well_defended_core = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_unrest = -2
 	local_tax_modifier = 0.30
 }
@@ -589,7 +589,7 @@ castanor_verdant_link_weakened = {
 	picture = castanor_verdant_link_weakened
 }
 castanor_castonath_frenzied_development = {
-	local_development_cost = -1.5
+	local_development_cost = -0.75
 	local_build_cost = -0.5
 	local_build_time = -0.5
 	trade_goods_size_modifier = -0.5
@@ -624,7 +624,7 @@ castanor_castonath_crags_influx_of_workers = {
 	build_cost = -0.1
 	local_build_cost = -0.1
 	local_unrest = 4
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 castanor_fold_in_escanni_temp_mod = {
 	local_missionary_strength = 0.05
@@ -735,7 +735,7 @@ castanor_rejuvanated_by_the_sorrow = {
 	heir_chance = 0.5
 }
 castanor_deepwoods_repopulation = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 castanor_fortress_castonath_solid = {
 	local_defensiveness = 1
@@ -922,7 +922,7 @@ castanor_succession_war_show_me_the_money = {
 	recover_army_morale_speed = 0.5
 }
 castanor_south_citadel_expedition_result_bad = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 castanor_reneged_on_support_mod = {
 	diplomatic_reputation = -2
@@ -942,7 +942,7 @@ castanor_dominion_buff_adm = {
 }
 castanor_dominion_buff_dip = {
 	trade_goods_size_modifier = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 castanor_dominion_buff_mil = {
 	discipline = 0.05
@@ -956,10 +956,10 @@ castanor_edhardrachon_unrest = {
 	min_local_autonomy = 10
 }
 castanor_finished_modernizing_castonath_best = {
-	all_power_cost = -0.03
+	all_power_cost = -0.015
 }
 castanor_finished_modernizing_castonath = {
-	all_power_cost = -0.02
+	all_power_cost = -0.01
 }
 castanor_finished_modernizing_castonath_worst = {
 	all_power_cost = -0.01
@@ -977,7 +977,7 @@ castanor_toward_a_bright_future_country = {
 }
 castanor_castonath_artificery_revolution = {
 	local_production_efficiency = 0.5
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	local_unrest = 4
 }
 castanor_trapped_city = {

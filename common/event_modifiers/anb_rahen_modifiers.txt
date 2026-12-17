@@ -166,7 +166,7 @@ rahen_curtailed_courts = {
 	yearly_corruption = -0.1
 }
 raj_raja_delegation = {
-	development_cost = -0.10
+	development_cost = -0.05
 	global_prosperity_growth = 0.5
 }
 raj_raja_neglected = {
@@ -810,7 +810,7 @@ command_reacclimatising_to_the_surface = {
 	global_unrest = 1
 }
 command_enthusiasm_for_life = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 command_shifting_standards = {
 	idea_cost = -0.1
@@ -870,7 +870,7 @@ command_reform_d = {
 
 # }
 command_reform_f = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_manpower_modifier = -0.05
 }
 # command_reform_g = {
@@ -890,7 +890,7 @@ command_the_ten_reforms = {
 	global_autonomy = -0.02
 	stability_cost_modifier = -0.05
 	max_absolutism = 5
-	development_cost = -0.05
+	development_cost = -0.025
 	global_manpower_modifier = -0.05
 	envoy_travel_time = -0.2
 	governing_capacity_modifier = 0.1
@@ -1063,7 +1063,7 @@ command_sarisung_pacified = {
 	local_unrest = -10
 }
 command_secure_teimarji_supply = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.25
 }
 command_besieged_river_fleet = {
@@ -1080,7 +1080,7 @@ command_starry_eye = {
 }
 command_radiant_sun = {
 	global_manpower_modifier = 0.05
-	development_cost = -0.05
+	development_cost = -0.025
 }
 command_orange_sash = {
 	yearly_corruption = -0.05
@@ -1493,7 +1493,7 @@ command_legacy_of_the_revolt = {
 	local_core_creation = -0.5
 }
 command_picking_through_ruin = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 three_commands_war_mod = {
 	land_maintenance_modifier = -0.5
@@ -1509,7 +1509,7 @@ lion_command_kuens_influence = {
 wolf_command_no_move = {
 	local_hostile_movement_speed = -0.75
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_fort_maintenance_modifier = -0.1
 }
 estate_gerunanin_neighbor_reporting_program_scaling = {
@@ -1866,10 +1866,10 @@ rahen_raj_mandate_raja_3_vizier_peace_mod = {
 	improve_relation_modifier = 0.1
 }
 rahen_raj_mandate_raja_3_senaptia_peace_mod = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 rahen_raj_mandate_raja_3_prabhia_peace_mod = {
-	development_cost = -0.1
+	development_cost = -0.05
 	global_unrest = -2	
 }
 rahen_raj_mandate_raja_4_raja_mod = {	#Declaration of Harmony
@@ -2156,6 +2156,6 @@ R00_return_of_lohanparayan = {
 }
 
 rahen_monument_to_glory = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = 0.75
 }

@@ -5,7 +5,7 @@ feiten_port_facilities_built = {
 }
 feiten_dual_harbors = {
 	local_sailors_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 feiten_local_trade_monopoly = {
 	trade_value = 1
@@ -50,7 +50,7 @@ feiten_chasing_whale_migrations = {
 }
 feiten_state_investment = {
 	trade_value = 0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 feiten_whaling_base_bountiful = {
 	province_trade_power_value = 10
@@ -193,7 +193,7 @@ feiten_luminescent_coast_prov_great = {
 	trade_goods_size_modifier = 0.5
 	province_trade_power_modifier = 1
 	local_tax_modifier = 1
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 feiten_luminescent_coast_prov = {
 	allowed_num_of_manufactories = 1
@@ -201,7 +201,7 @@ feiten_luminescent_coast_prov = {
 	trade_goods_size_modifier = 0.33
 	province_trade_power_modifier = 0.5
 	local_tax_modifier = 0.5
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 }
 feiten_luminescent_coast_country = {
 	global_prosperity_growth = 0.5
@@ -211,7 +211,7 @@ feiten_university_row = {
 }
 feiten_university_row_prov = {
 	local_institution_spread = 0.5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_prosperity_growth = 1
 	local_unrest = 4
 }
@@ -379,19 +379,19 @@ feiten_refused_to_step_back = {
 	idea_cost = 0.1
 }
 feiten_specialized_construction_arms_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 feiten_specialized_construction_arms_mod_upgraded = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 feiten_long_rockets_mod = {
 	is_rajput_modifier = yes
-	infantry_fire = 0.15
+	infantry_power = 0.025
 	fire_damage = 0.1
 }
 feiten_long_rockets_mod_upgraded = {
 	is_rajput_modifier = yes
-	infantry_fire = 0.25
+	infantry_power = 0.05
 	fire_damage = 0.1
 }
 feiten_electroplated_armor_mod = {
@@ -627,7 +627,7 @@ feiten_of_pistons_and_steam_mod = {
 feiten_the_steam_engine_railroads = {
 	global_prosperity_growth = 0.1
 	trade_company_investment_cost = -0.2
-	development_cost = -0.1
+	development_cost = -0.05
 }
 feiten_the_steam_engine_ironclads = {
 	global_prosperity_growth = 0.1
@@ -681,7 +681,7 @@ feiten_age_of_silk_debuff = {
 	adventurers_loyalty_modifier = -0.1
 }
 feiten_embracing_new_world_crops = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_trade_goods_size_modifier = 0.05
 }
 feiten_embrace_traditional_crops = {

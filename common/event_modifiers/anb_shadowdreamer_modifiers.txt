@@ -79,7 +79,7 @@ H83_dream_council = {
 	build_cost = 0.05
 	mil_tech_cost_modifier = -0.05
 	production_efficiency = 0.05
-	development_cost = -0.025
+	development_cost = -0.0125
 	dip_tech_cost_modifier = 0.05
 	advisor_cost = 0.05
 }
@@ -109,7 +109,7 @@ H83_first_orcish_hold = {
 }
 H83_seeding_stone = {
 	trade_goods_size_modifier = -1
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 H83_goblin_expertise = {
 	trade_goods_size_modifier = 0.2
@@ -122,7 +122,7 @@ H83_shattered_brass = {
 	artillery_power = 0.15
 }
 H83_goblin_tree_of_stone_dev = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 H83_with_an_iron_fist = {
 	trade_goods_size_modifier = 0.15
@@ -180,7 +180,7 @@ H83_dreamfire_crusade_at_war_with_dwarf = {
 	fire_damage_received = -0.05
 }
 M01_H83_room_for_expansion = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 H83_dreamfire_dominion_at_war_with_dwarf = {
 	monthly_dreamfire = 0.5
@@ -273,13 +273,13 @@ H83_religious_conscription = {
 	local_manpower_modifier = 0.15
 }
 H83_dream_coming_to_close = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_defensiveness = 0.25
 	local_unrest = -5
 }
 H83_a_dream_fulfilled = {
 	local_missionary_strength = -0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_unrest = -5
 	local_production_efficiency = 0.1
 }
@@ -295,7 +295,7 @@ H83_fought_xazors_minions = {
 divination_1_deposit_divination_local_mod_H83_upgrade = {
 	trade_goods_size_modifier = 0.2
 	local_regiment_cost = -0.25
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	picture = "divination_mod_icon_spell_modifier"
 }
 H83_scrying_traps = {
@@ -313,5 +313,5 @@ H83_please_colonize_greedy_grin = {
 	colony_cost_modifier = -0.66
 }
 H83_dev_cavern = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }

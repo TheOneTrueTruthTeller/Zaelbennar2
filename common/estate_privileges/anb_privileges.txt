@@ -1722,7 +1722,7 @@ estate_adventurers_allclan_bestiary_purple_worm = {
 	}
 
 	benefits = {
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 
 	on_granted = {
@@ -3858,7 +3858,7 @@ xhazobkult_organized_sacrifices = {
 	conditional_modifier = {
 		trigger = { mission_completed = F71_a_silent_strike }
 		modifier = { 
-			development_cost = -0.1
+			development_cost = -0.05
 			global_unrest = 1
 		}
 	}
@@ -4012,7 +4012,7 @@ xhazobkult_organized_sacrifices_clergy = {
 	conditional_modifier = {
 		trigger = { mission_completed = F71_a_silent_strike }
 		modifier = { 
-			development_cost = -0.1
+			development_cost = -0.05
 			global_unrest = 1
 		}
 	}
@@ -4204,7 +4204,7 @@ xhazobkult_ritualized_cleansing = {
 			ai = yes
 			check_variable = { gnoll_tributary_bonus_count = 5 }
 		}
-		modifier = { technology_cost = -0.1 development_cost = -0.05 }
+		modifier = { technology_cost = -0.1 development_cost = -0.025 }
 	}
 	conditional_modifier = {
 		trigger = { 
@@ -4274,7 +4274,7 @@ xhazobkult_ritualized_cleansing = {
 			NOT = { ai = yes }
 			check_variable = { gnoll_tributary_bonus_count = 10 }
 		}
-		modifier = { technology_cost = -0.1 development_cost = -0.05 }
+		modifier = { technology_cost = -0.1 development_cost = -0.025 }
 	}
 	ai_will_do = {
 		factor = 100
@@ -4359,7 +4359,7 @@ xhazobkult_ritualized_cleansing_clergy = {
 			ai = yes
 			check_variable = { gnoll_tributary_bonus_count = 5 }
 		}
-		modifier = { technology_cost = -0.1 development_cost = -0.05 }
+		modifier = { technology_cost = -0.1 development_cost = -0.025 }
 	}
 	conditional_modifier = {
 		trigger = { 
@@ -4429,7 +4429,7 @@ xhazobkult_ritualized_cleansing_clergy = {
 			NOT = { ai = yes }
 			check_variable = { gnoll_tributary_bonus_count = 10 }
 		}
-		modifier = { technology_cost = -0.1 development_cost = -0.05 }
+		modifier = { technology_cost = -0.1 development_cost = -0.025 }
 	}
 	ai_will_do = {
 		factor = 100
@@ -10709,7 +10709,7 @@ estate_nobility_gakhakaya_mutation = {
 	}
 	benefits = {
 		trade_efficiency = 0.05
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	conditional_modifier = {
 		trigger = {
@@ -10776,7 +10776,7 @@ estate_nobility_gakhakaya_upgraded_mutation = { #Rayaz MT
 	}
 	benefits = {
 		trade_efficiency = 0.1
-		development_cost = -0.1
+		development_cost = -0.05
 	}
 	conditional_modifier = {
 		trigger = {
@@ -10840,7 +10840,7 @@ estate_burghers_khtashhana_mutation = {
 		trade_efficiency = -0.1
 	}
 	benefits = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	conditional_modifier = {
 		trigger = {
@@ -11694,7 +11694,7 @@ estate_noble_azzazats_mutation = {
 	}
 
 	benefits = {
-		infantry_fire = 0.5
+		infantry_power = 0.05
 		morale_damage_received = -0.1
 	}
 	conditional_modifier = {
@@ -11772,7 +11772,7 @@ estate_church_naga_administrative_privileges = {
 	}
 	modifier_by_land_ownership = {
 		tolerance_own = 4
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 	}
 	penalties = {
 	}
@@ -15485,7 +15485,7 @@ estate_church_rayaz_delegates_of_the_prophecy_get_upgraded_333 = {
 	}
 	modifier_by_land_ownership = {
 		tolerance_own = 4
-		all_power_cost = -0.1
+		all_power_cost = -0.05
 	}
 	influence_scaled_conditional_modifier = {	#Modifier that are applied if the specified conditions are true. At 100% Influence you gain 100% of the modifier. SCALES BEYOND 100% INFLUENCE
 		trigger = {

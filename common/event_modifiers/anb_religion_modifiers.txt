@@ -211,7 +211,7 @@ ravelian_commoners_in_the_society = {
 ravelian_literacy_classes = {
 	local_production_efficiency = -0.5
 	local_institution_spread = 0.25
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 ravelian_absent_rectors = {
@@ -345,7 +345,7 @@ dookan_gather_great_host = {
 	manpower_recovery_speed = -0.5
 }
 dookan_anointed_slave_herd = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 
@@ -403,7 +403,7 @@ dookans_guidance_war = {
 }
 dookans_guidance_peace = {
 	stability_cost_to_declare_war = 2
-	development_cost = -0.2
+	development_cost = -0.1
 	global_tax_modifier = 0.15
 	global_trade_goods_size_modifier = 0.1
 }
@@ -811,7 +811,7 @@ RC_emulant_falah_1 = {
 	religion = yes
 }
 RC_emulant_falah_2 = {
-	development_cost = -0.1
+	development_cost = -0.05
 	religion = yes
 }
 RC_emulant_nerat_1 = {
@@ -831,7 +831,7 @@ RC_emulant_nathalyne_2 = {
 	religion = yes
 }
 RC_emulant_begga_1 = {
-	development_cost = -0.1
+	development_cost = -0.05
 	religion = yes
 }
 RC_emulant_begga_2 = {
@@ -1214,7 +1214,7 @@ nsc_ai_took_vassal_decision = { }
 nsc_pledge_great_success = {
 	stability_cost_modifier = -0.05
 	trade_efficiency = 0.10
-	development_cost = -0.10
+	development_cost = -0.05
 	warscore_cost_vs_other_religion = -0.10
 }
 
@@ -1512,7 +1512,7 @@ nsc_both_relics = {
 }
 
 nsc_state_relics = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 nsc_conceded_artificery = {
@@ -1526,7 +1526,7 @@ nsc_restricted_artificery = {
 
 nsc_teaching_the_one_god = {
 	local_institution_spread = 1
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 nsc_drolas_missionaries_expelled = {
@@ -1565,7 +1565,7 @@ nsc_ravelian_society = {
 	local_institution_spread = 0.15
 	local_unrest = 3
 	local_missionary_strength = -0.01
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	picture = "ravelian_society"
 }
 
@@ -1698,7 +1698,7 @@ nsc_sitandu_activated = {
 }
 
 nsc_asra_enu_activated = {
-	all_power_cost = -0.10
+	all_power_cost = -0.05
 }
 
 nsc_medinavan_effect = {
@@ -1908,7 +1908,7 @@ primary_vortzo_laukuno_cult = {
 
 primary_vortza_krpa_cult = {
 	trade_efficiency = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 	religion = yes
 }
 
@@ -2113,7 +2113,7 @@ junior_vortzo_laukuno_cult = {
 
 junior_vortza_krpa_cult = {
 	trade_efficiency = 0.05
-	development_cost = -0.025
+	development_cost = -0.0125
 	religion = yes
 }
 
@@ -2384,7 +2384,7 @@ fey_court_unaligned_modifier_3 = {
 }
 
 fey_court_unaligned_fey_boon = {
-	development_cost = -0.05
+	development_cost = -0.025
 	production_efficiency = 0.05
 }
 
@@ -2408,7 +2408,7 @@ fey_court_raging_satyr_parties = {
 }
 
 fey_court_protected_pixies = {
-	local_development_cost= -0.10
+	local_development_cost= -0.05
 }
 
 fey_court_trying_treant = {
@@ -2534,7 +2534,7 @@ jaghut_chad_dipar = {
 }
 
 gunjit_empower_others = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	lowercastes_loyalty_modifier = 0.10
 }
 
@@ -2596,12 +2596,12 @@ digatha_uncertainty = {
 
 nermali_wise_treatments = {
 	global_prosperity_growth = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 nermali_ease_death = {
 	global_prosperity_growth = 0.2
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 nermali_nier = {
@@ -3111,7 +3111,7 @@ yenbenmirra_the_fightback_mod = {
 	morale_damage = 0.002
 }
 yenbenmirra_festival_of_flame_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 mechanim_war_expertise = {
 	army_tradition = 1
@@ -3207,7 +3207,7 @@ sages_of_deep_shadow_mod = {
 }
 
 dvp_temple_devcost = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 origin_of_the_devouring_path = {
@@ -3286,7 +3286,7 @@ uelos_eternal_jellyfish = {
 }
 
 uelos_endless_coral = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 uelos_coral_used = {
@@ -3371,10 +3371,10 @@ heretic_levaajan_monastery = {
 	picture = "levajaan_modifier_heretic"
 }
 renovating_the_monasteries_local_mod = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 renovating_the_monasteries_country_mod = {
-	development_cost = -0.1
+	development_cost = -0.05
 	religion = yes
 }
 golden_mask_local_mod = {
@@ -3385,7 +3385,7 @@ golden_mask_country_mod = {
 	religion = yes
 }
 sealed_gaze_local_mod = {
-	local_attacker_dice_roll_bonus = 1
+	siege_ability = 0.15
 }
 sealed_gaze_country_mod = {
 	assault_fort_ability = 0.15
@@ -3491,7 +3491,7 @@ vt_taga_ala_province_dip_order_trade_modifier = {
 
 vt_innward_focus = {
 	global_unrest = -1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 vt_may_recruit_explorers_and_conquistadors = {

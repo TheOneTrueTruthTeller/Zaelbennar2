@@ -7,7 +7,7 @@ deepwoods_verdant_pact = {
 }
 
 deepwoods_settled_refugee = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 1
 	trade_goods_size = 1
 }
@@ -78,7 +78,7 @@ cyranvar_renaissance = {
 }
 
 cyranvar_develop_infrastructure = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 cyranvar_advisor = {
@@ -106,7 +106,7 @@ cyranvar_the_model_elf = {
 	land_morale = 0.05
 	global_trade_goods_size_modifier = 0.05
 	global_unrest = -1
-	development_cost = -0.1
+	development_cost = -0.05
 	num_accepted_cultures = -3
 	core_creation = 1
 }
@@ -228,9 +228,9 @@ emerald_orc_black_hearth = {
 }
 
 green_orc_black_hearth = {
-	infantry_fire = 0.5
+	infantry_power = 0.1
 	trade_goods_size = -3
-	development_cost = -0.33
+	development_cost = -0.165
 }
 
 # girl in the forest
@@ -258,7 +258,7 @@ deepwoods_harrowing_bonehoarders = {
 	local_unrest = 1
 }
 deepwoods_ciranmyna_expansion = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 deepwoods_chroniclers_studying_bone_grove = {
 	local_institution_spread = 0.1
@@ -433,7 +433,7 @@ sapchopper_into_the_shadows_conquest_reward = {
 sapchopper_bloodytusks = {
 	min_local_autonomy = 15
 	local_manpower_modifier = 0.2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 # Silentblade modifiers
@@ -514,7 +514,7 @@ unlimited_traps_goblin = {
 }
 
 no_more_traps_goblin = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_defensiveness = -0.15
 }
 
@@ -669,7 +669,7 @@ salla_cenag_bodies_and_bones = {
 }
 
 salla_cenag_uneasy_peace_reward = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_prosperity_growth = 0.1
 }
 
@@ -886,11 +886,11 @@ I28_herald_drawback = {
 }
 
 I28_rainbow_rebirth = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 I28_rainbow_rebirth_2 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 I28_fey_futility = {
@@ -917,7 +917,7 @@ I28_reinforce_lattice = {
 #Spiked Log
 #Permanent country modifiers
 spiked_log_treecutters_cartel = {
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.05
 }
 
@@ -994,7 +994,7 @@ spiked_log_brambleskinner_vassals = {
 spiked_log_makeshift_fortifications = {
 	fort_level = 1
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_production_efficiency = -0.5
 }
 

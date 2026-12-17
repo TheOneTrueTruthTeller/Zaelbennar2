@@ -554,7 +554,7 @@ jasienes_daughters_order = {
         }
     }
     modifier = {
-        local_development_cost = -0.1
+        local_development_cost = -0.05
         local_monthly_devastation = -0.1
         local_manpower_modifier = -0.15
     }
@@ -717,7 +717,7 @@ jasienes_daughters_order_upgraded = {
         }
     }
     modifier = {
-        local_development_cost = -0.1
+        local_development_cost = -0.05
         local_monthly_devastation = -0.1
     }
     ai_priority = {
@@ -2520,7 +2520,7 @@ schaal_onitheia_order_level_3 = {
     modifier = {
         local_tax_modifier = 0.25
         local_monthly_devastation = -0.05
-        local_development_cost = -0.05
+        local_development_cost = -0.025
     }
     ai_priority = {
         factor = 10
@@ -3576,7 +3576,7 @@ yollonana_order = {
     }
     modifier = {
         local_center_of_trade_upgrade_cost = -0.25
-        local_development_cost = -0.05
+        local_development_cost = -0.025
     }
     ai_priority = {
         factor = 10

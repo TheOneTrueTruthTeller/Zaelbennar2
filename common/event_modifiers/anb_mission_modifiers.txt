@@ -218,7 +218,7 @@ deranne_elven_craft_2 = {
 }
 
 deranne_gateway_west = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.15
 	allowed_num_of_buildings = 2
 }
@@ -236,14 +236,14 @@ deranne_world_shipyard_dlc = {
 }
 
 deranne_lencenor_heart = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.10
 	local_build_time = -0.10
 	local_production_efficiency = 0.10
 }
 
 deranne_lencenor_heart_westport = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_build_cost = -0.15
 	local_build_time = -0.15
 	local_production_efficiency = 0.15
@@ -273,14 +273,14 @@ deranne_dtc_headquarters = {
 	min_local_autonomy = 20
 	province_trade_power_value = 15
 	trade_goods_size_modifier = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 deranne_dtc_headquarters_upgrade = {
 	min_local_autonomy = 20
 	province_trade_power_value = 25
 	trade_goods_size_modifier = 0.20
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	trade_efficiency = 0.05
 }
 
@@ -448,7 +448,7 @@ deranne_revival_hegemon = {
 }
 
 deranne_western_haven = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.15
 }
 
@@ -532,12 +532,12 @@ deranne_rosepeace_tale_modifier_upgrade = {
 
 deranne_westport_tale_modifier = {
 	global_trade_power = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 deranne_westport_tale_modifier_upgrade = {
 	global_trade_power = 0.20
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 deranne_establishing_dominion_modifier = {
@@ -601,7 +601,7 @@ deranne_ramping_up_clove_production = {
 deranne_dtc_havens = {
 	local_unrest = -3
 	production_efficiency = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 deranne_dalaire_industry = {
@@ -676,7 +676,7 @@ lencori_shipyard_of_lament_upgrade = {
 	local_has_man_of_war = yes
 	province_trade_power_value = 1
 	local_ship_repair = 0.6
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	amount_of_man_of_war = 10
 	local_sailors = 1000
 	allowed_num_of_buildings = -1
@@ -693,7 +693,7 @@ eborthil_stonegaze_toll = {
 	local_institution_spread = 0.10
 	province_trade_power_value = 10
 	naval_forcelimit = 2.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_sailors_modifier = 0.50
 	picture = "province_trade_power_value"
 }
@@ -702,7 +702,7 @@ eborthil_lion_toll = {
 	local_institution_spread = 0.10
 	province_trade_power_value = 10
 	naval_forcelimit = 2.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_sailors_modifier = 0.50
 	picture = "province_trade_power_value"
 }
@@ -724,7 +724,7 @@ eborthil_conversion_campaign = {
 
 eborthil_banks_invest_in_the_arts = {
 	prestige_decay = -0.01
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	nobles_influence_modifier = 0.05
 }
 
@@ -733,7 +733,7 @@ eborthil_trade_fleet = {
 }
 
 eborthil_centralized_investments = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 eborthil_the_eborthili_arsenal = {
@@ -781,7 +781,7 @@ eborthil_bombs_away = {
 
 eborthil_space_cleared_out = {
 	allowed_num_of_buildings = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 eborthil_tower_of_tef = {
@@ -913,15 +913,15 @@ ourdi_experienced_traders = {
 }
 
 ourdi_rebuilding_ourdia_1 = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 ourdi_rebuilding_ourdia_2 = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 ourdi_rebuilding_ourdia_3 = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 
 ourdi_bustling_trade = {
@@ -990,7 +990,7 @@ adv_forcelimit_modifier = {
 
 adv_colonist_modifier = {
 	tribal_development_growth = 0.03
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 adv_war_ork_modifier = {
@@ -1012,7 +1012,7 @@ adv_big_forge = {
 }
 
 adv_dev = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 adv_guild_integrated = {
@@ -1082,31 +1082,31 @@ magic_upsurge = {
 }
 
 mag_tower_base = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 mag_tower_one = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.05
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 mag_tower_two = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.10
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 mag_tower_three = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.15
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 mag_tower_four = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size = 0.25
 	global_tax_modifier = 0.025
 }
@@ -1114,7 +1114,7 @@ mag_tower_four = {
 mag_tower_five = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.25
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size = 0.5
 	global_tax_modifier = 0.05
 	production_efficiency = 0.025
@@ -1124,7 +1124,7 @@ mag_tower_five = {
 mag_tower_six = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.3
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	trade_goods_size = 0.75
 	global_tax_modifier = 0.075
 	production_efficiency = 0.05
@@ -1134,7 +1134,7 @@ mag_tower_six = {
 mag_tower_seven = {
 	picture = "tower_construction"
 	local_state_maintenance_modifier = 0.35
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	trade_goods_size = 1
 	global_tax_modifier = 0.1
 	production_efficiency = 0.075
@@ -1159,7 +1159,7 @@ magisterium_same_dynast_buff = {
 }
 
 mag_breakthrought = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 mage_stash = {
@@ -1183,7 +1183,7 @@ F21_modern_artillery_mod = {
 F21_state_harbour = {
 	naval_forcelimit = 5
 	trade_value = 10
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 F21_osc_crushed = {
@@ -1227,7 +1227,7 @@ F21_cultural_efficiency_4 = {
 
 F21_central_administration = {
 	local_tax_modifier = 0.5
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	governing_capacity_modifier = 0.1
 }
 
@@ -1240,7 +1240,7 @@ F21_harpy_march = {
 }
 
 F21_heartland_dev = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 F21_not_proving_yourself = {
@@ -1303,7 +1303,7 @@ nimscodd_kobold_cores = {
 }
 
 hierarchy_rebuild_oddansbay_modifier = {
-	development_cost = -0.15
+	development_cost = -0.075
 	administrative_efficiency = -0.3
 }
 
@@ -1416,7 +1416,7 @@ alariandel_impulse = {
 }
 
 capital_influx = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 land_drained = {
@@ -1496,7 +1496,7 @@ aelnar_commoner_quarter = {
 
 aelnar_arca_ore = {
 	local_defensiveness = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	governing_capacity_modifier = 0.1
 	prestige = 0.5
 }
@@ -1934,12 +1934,12 @@ aelnar_covent_total_control = {
 }
 
 aelnar_covent_the_covenant = {
-	all_power_cost = -0.075
+	all_power_cost = -0.025
 	min_autonomy_in_territories = -0.075
 }
 
 aelnar_covent_all_seeing_eye = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	min_autonomy_in_territories = -0.1
 }
 
@@ -2229,7 +2229,7 @@ jaddari_cash_influx = {
 
 jaddari_harpy_march = {
 	hostile_attrition = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	heir_chance = 0.25
 	manpower_recovery_speed = 0.1
 }
@@ -2310,13 +2310,13 @@ jaddari_anbennarian_administration = {
 
 jaddari_sunset_gazers = {
 	tax_income = 6
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_missionary_strength = -0.03
 }
 
 jaddari_sunrise_gazers = {
 	tax_income = 6
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_missionary_strength = -0.03
 }
 
@@ -2505,7 +2505,7 @@ jaddari_glamour_of_the_fey = {
 }
 
 jaddari_banished_the_fey = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = -0.5
 }
 
@@ -2696,12 +2696,12 @@ jaddari_the_golden_thread = {
 }
 
 jaddari_the_light_of_the_rising_sun = {
-	local_development_cost = -0.75
+	local_development_cost = -0.375
 	trade_goods_size = 2
 }
 
 jaddari_the_light_of_the_setting_sun = {
-	local_development_cost = -0.75
+	local_development_cost = -0.375
 	trade_goods_size = 2
 }
 
@@ -2915,7 +2915,7 @@ orc_growing_production = {
 	trade_goods_size = 1
 }
 orc_settling_down = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 orc_rich_harvests = {
 	tribal_development_growth = 0.05
@@ -2949,7 +2949,7 @@ grombar_dookan_syncretism = {
 }
 
 grombar_growing_population = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.2
 }
 
@@ -2958,7 +2958,7 @@ grombar_resettlement_resistance = {
 }
 
 grombar_forced_settlers = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.1
 	local_unrest = 4
 }
@@ -2993,7 +2993,7 @@ grombar_loyal_subjects = {
 }
 
 grombar_new_capital = {
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 	local_build_cost = -0.25
 	local_tax_modifier = 0.1
 }
@@ -3016,14 +3016,14 @@ grombar_new_frontier = {
 
 grombar_northern_pass_city = {
 	local_defensiveness = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.25
 	province_trade_power_modifier = 0.5
 	trade_goods_size = 0.2
 }
 
 grombar_breadbasket_of_dwarovar = {
-	development_cost = -0.25
+	development_cost = -0.125
 }
 
 grombar_frozen_forge = {
@@ -3032,11 +3032,11 @@ grombar_frozen_forge = {
 }
 
 grombar_economic_growth = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 grombar_growing_city = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 grombar_celmaldorian_trade_connections = {
@@ -3212,7 +3212,7 @@ khozrugan_new_fashion_trends = {
 }
 
 khozrugan_most_desired_city_in_the_world = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 
 khozrugan_worg_cavalry = {
@@ -3245,7 +3245,7 @@ unguldavor_khozrugani_warriors = {
 }
 
 unguldavor_reconstruction_of_castonath = {
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 }
 
 unguldavor_civil_district = {
@@ -3287,7 +3287,7 @@ unguldavor_building_new_cities = {
 }
 
 unguldavor_growing_population = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 unguldavor_advanced_farming = {
@@ -3311,7 +3311,7 @@ barumand_army_of_the_willing_modifier = {
 }
 
 barumand_interest_in_vernham_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 barumand_tamashrug_armouries_modifier = {
@@ -3389,7 +3389,7 @@ barumand_gold_chains_modifier = {
 barumand_tamashrug_university_modifier = {
 	technology_cost = -0.075
 	local_institution_spread = 0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 barumand_escanni_monopoly_modifier = {
@@ -3469,13 +3469,13 @@ barumand_beating_escann_modifier = {
 barumand_stony_city_silo_modifier = {
 	province_trade_power_modifier = 0.1
 	trade_value_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	global_trade_goods_size_modifier = 0.1
 }
 
 barumand_smaller_beat_modifier = {
 	local_governing_cost = -0.35
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	province_trade_power_value = 10
 }
 
@@ -3510,7 +3510,7 @@ karashar_war_preparations = {
 }
 
 karashar_religious_center_modifier = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = 0.25
 	local_missionary_strength = -0.05
 }
@@ -3525,7 +3525,7 @@ karashar_crathanor_conquered = {
 }
 
 karashar_restored_irrigation_system = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 karashar_granary_of_sarhal_modifier = {
@@ -3552,7 +3552,7 @@ karashar_the_forgiveness_modifier = {
 	land_morale = 0.10
 	tolerance_own = 3
 	stability_cost_modifier = -0.25
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 karashar_deserd_roads_secured = {
@@ -3759,7 +3759,7 @@ verne_martao_deal = { #Martao Deal
 	trade_efficiency = 0.05
 }
 verne_international_investment = { #Verne A10
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 verne_corinite_synchretism = {
 	local_missionary_strength = -1
@@ -3944,27 +3944,27 @@ verne_network_of_adventure_tier_5 = {
 	cb_on_overseas = yes
 }
 verne_vernissage_tier1 = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	prestige = 0.50
 	local_institution_spread = 0.33
 	free_land_leader_pool = 1
 }
 verne_vernissage_tier2 = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	prestige = 1.00
 	local_institution_spread = 0.50
 	free_land_leader_pool = 1
 	monthly_splendor = 2
 }
 verne_vernissage_tier3 = {
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 	prestige = 2.00
 	institution_growth = 10
 	free_land_leader_pool = 2
 	monthly_splendor = 3
 }
 verne_vernissage_tier4 = {
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 	prestige = 2.00
 	institution_growth = 10
 	free_land_leader_pool = 2
@@ -3973,7 +3973,7 @@ verne_vernissage_tier4 = {
 	trade_value_modifier = 0.50
 }
 verne_impecable_groundwork = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 verne_tourism_economy = {
 	local_tax_modifier = 1.00
@@ -4010,7 +4010,7 @@ arakeprun_warmth_of_the_last_days = {
 	land_attrition = -0.1
 }
 arakeprun_thawing_of_glaciers = {
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 	trade_goods_size = 0.1
 }
 arakeprun_randrunnse_trade = {
@@ -4052,7 +4052,7 @@ eor_expedition_underway = {
 	range = 0.15
 }
 eor_cadcimn_1 = { #Cadhcimn, the city unearthed
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_build_cost = -0.15
 	local_production_efficiency = 0.15
 	local_tax_modifier = 0.15
@@ -4060,7 +4060,7 @@ eor_cadcimn_1 = { #Cadhcimn, the city unearthed
 }
 eor_cadcimn_2 = { #Cadhcimn Hall of Records
 	technology_cost = -0.05
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 eor_cadcimn_3 = { #Haunting of Cadhcimn
 	local_development_cost = 0.1
@@ -4071,11 +4071,11 @@ eor_cadcimn_4 = { #Armory
 	local_defensiveness = 0.3
 	local_manpower_modifier = 0.25
 	shock_damage_received = -0.05
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 eor_cadcimn_5 = { #Treasury
 	trade_goods_size = 3
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 eor_spring_equinox = {
 	legitimacy = 1
@@ -4095,7 +4095,7 @@ elchos_reign_goldtree = {
 	core_creation = -0.1
 }
 kairncal_urdea_samrad_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 	province_trade_power_modifier = 0.2
 	local_unrest = -5
@@ -4203,7 +4203,7 @@ pelomar_arakeprun_border = {
 	garrison_size = 0.1
 }
 pelomar_gannag = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_goods_size_modifier = 0.1
 }
 pelomar_fortress_of_four = {
@@ -4251,14 +4251,14 @@ caamas_integrating_haraf = {
 	colonist_placement_chance = 0.05
 }
 caamas_urdea_samrad_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 	province_trade_power_modifier = 0.2
 	local_unrest = -5
 }
 murdkather_billel_elarbarc_toll = {
 	province_trade_power_value = 10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 murdkather_rebellious_peitar = {
 	local_defensiveness = 0.1
@@ -4268,7 +4268,7 @@ murdkather_rebellious_peitar = {
 murdkather_randrunnse_ports1 = {
 	trade_steering = 0.15
 	trade_range_modifier = 0.25
-	development_cost = -0.05
+	development_cost = -0.025
 }
 murdkather_fur_trade = {
 	local_production_efficiency = 0.1
@@ -4366,7 +4366,7 @@ tuathak_loyal_snecboth = {
 }
 tuathak_copper_rush = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 tuathak_the_northern_march = {
 	manpower_recovery_speed = 0.1
@@ -4376,7 +4376,7 @@ tuathak_the_northern_march = {
 tuathak_festival_preparations = {
 	global_tax_modifier = -0.05
 	improve_relation_modifier = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 tuathak_bartering_cannorian = {
 	technology_cost = -0.2
@@ -4547,7 +4547,7 @@ arannen_subjugated_busilar = {
 }
 
 arannen_developing_arannen = {
-		local_development_cost = -0.1
+		local_development_cost = -0.05
 }
 
 arannen_recently_invested_in_the_countryside = {
@@ -4567,7 +4567,7 @@ arannen_source_of_iron = {
 }
 
 arannen_grand_developers_of_the_east = {
-		development_cost = -0.05
+		development_cost = -0.025
 		global_own_trade_power = 0.05
 }
 
@@ -4652,7 +4652,7 @@ vanbury_guild_cleaved_sea_controlled = {
 }
 
 vanbury_guild_cities_of_kheionai = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 vanbury_guild_precursor_relic_monopoly = {
@@ -4663,7 +4663,7 @@ vanbury_guild_precursor_relic_monopoly = {
 ghankedhen_many_children = {
 	manpower_recovery_speed = 0.2
 	heir_chance = 0.5
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 ghankedhen_education_of_the_heir = {
@@ -4689,7 +4689,7 @@ ghankedhen_restructured_families = {
 }
 
 ghankedhen_emergent_capital = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 ghankedhen_familial_bonds = {
@@ -4709,7 +4709,7 @@ ghankedhen_boys_to_warriors = {
 }
 
 ghankedhen_capital_attraction = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 ghankedhen_rahens_foundry = {
@@ -4780,13 +4780,13 @@ dartaxagerdim_custodian_of_brasan = {
 }
 
 dartaxagerdim_magi_sanctuary = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.25
 }
 
 dartaxagerdim_college_of_magi = {
 	local_unrest = 3
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size = 0.5
 	technology_cost = 0.05
 	all_power_cost = -0.025
@@ -4844,11 +4844,11 @@ dartaxagerdim_the_ruins_of_is_kursag_2 = {
 }
 
 dartax_bountiful_land = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 dartaxagerdim_sasur_eklu = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 dartaxagerdim_missionary_strength =  {
@@ -4868,7 +4868,7 @@ dartaxagerdim_temples = {
 }
 
 dartaxagerdim_sun = {
-	development_cost = -0.1
+	development_cost = -0.05
 	build_cost = -0.1
 }
 
@@ -4907,7 +4907,7 @@ dartaxagerdim_destroyed_spear = {
 }
 
 dartaxagerdim_gold_jewels = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size_modifier = 0.10
 }
 
@@ -4920,7 +4920,7 @@ dartaxagerdim_sebhuliam_zealots = {
 
 dartaxagerdim_unified_bahar = {
 	local_production_efficiency = 0.10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_build_cost = -0.1
 }
 
@@ -5137,7 +5137,7 @@ dartax_invitation_serpent_modifier = {
 
 dartaxagerdim_caretakers_of_the_garden = {
 	global_missionary_strength = 0.02
-	development_cost = -0.10
+	development_cost = -0.05
 	global_unrest = -2
 }
 
@@ -5304,7 +5304,7 @@ F78_artificers_wish_study_advised = { #aqatbar
 #invention province mods
 F78_artifice_order_inscribed_forges = {
 	trade_goods_size_modifier = 0.2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_artifice_machine_inscribers = {
 	trade_goods_size_modifier = 0.2
@@ -5324,12 +5324,12 @@ F78_cannorian_traders_mod = {
 }
 
 F78_harpy_upper_cities_mod = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.05
 }
 
 F78_dam_infrastructure_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.15
 }
 
@@ -5344,14 +5344,14 @@ F78_mausoleum_to_the_fallen = {
 	num_accepted_cultures = 1
 }
 F78_trade_investments = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 #voltoj special buildings
 F78_small_voltoj_academy = {
 	picture = "russian_modernization_gain_modifier"
 	local_governing_cost = -0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = 0.1
 	trade_value = 0.01
 }
@@ -5365,7 +5365,7 @@ F78_small_voltoj_academy_hold = {
 F78_medium_voltoj_academy = {
 	picture = "russian_modernization_gain_modifier"
 	local_governing_cost = -0.3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_centralize_state_cost = -0.15
 	local_tax_modifier = 0.2
 	num_accepted_cultures = 1
@@ -5383,7 +5383,7 @@ F78_medium_voltoj_academy_hold = {
 F78_large_voltoj_academy = {
 	picture = "russian_modernization_gain_modifier"
 	local_governing_cost = -0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_centralize_state_cost = -0.25
 	local_tax_modifier = 0.4
 	num_accepted_cultures = 1
@@ -5417,7 +5417,7 @@ f78_academy_privs = {
 	allowed_num_of_buildings = 1
 }
 f78_overboss_investing = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 #chief advisor visible tags
@@ -5456,90 +5456,90 @@ F78_grand_officer_university = { #re-uyel
 	general_cost = -0.1
 	local_regiment_cost = -0.6
 	regiment_recruit_speed = -0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_segbandal_hq = { #seghdihr
 	general_cost = -0.1
 	local_regiment_cost = -0.6
 	regiment_recruit_speed = -0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_marble_carving_guilds = { #shazstundihr
 	province_trade_power_modifier = 0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj dwarven buildings
 F78_bal_ouord_modernization = { #bal ouord
 	local_defensiveness = 0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_dwarven_caravanserais = { #azka-sur
 	province_trade_power_modifier = 0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj inscription buildings
 F78_hammer_head_co = {
 	local_ship_repair = 0.6
 	ship_recruit_speed = -0.6
 	local_ship_cost = -0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj ravelian buildings
 F78_temples_of_eduz = { #eduz vacyn
 	local_tax_modifier = 0.5
 	province_trade_power_value = 20
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj artificery buildings
 F78_greysheep_company = { #gelkalis
 	trade_goods_size_modifier = 0.2
 	province_trade_power_value = 20
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_ash_office = { #sareyand
 	local_state_maintenance_modifier = -0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_university_dwarovar = { #orlghelovar
 	local_institution_spread = 0.3
 	innovativeness_gain = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_artificers_wish_study = { #aqatbar
 	local_institution_spread = 0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj light buildings
 F78_baazar_by_the_sea = { #brasan
 	province_trade_power_modifier = 0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_gold_bank = { #verkal gulan
 	trade_goods_size_modifier = 0.2
 	province_trade_power_value = 20
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_ministry_divine_judges = { #azkabar
 	local_state_maintenance_modifier = -0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_warding_gates = { #verkal skomdihr
 	local_defensiveness = 0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 #voltoj order buildings
 F78_elemental_draw_bridges = { #bulwar
 	province_trade_power_modifier = 0.5
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_water_powered_mills = { #medurubar
 	trade_goods_size_modifier = 0.3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 F78_grand_palace_overboss = { #ekluzagnu
 	local_institution_spread = 0.3
 	reform_progress_growth = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 #province modifiers
@@ -5554,7 +5554,7 @@ F78_sponsored_dwarven_settlement_mod = {
 }
 
 F78_sponsored_kobold_settlement_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 F78_sponsored_goblin_settlement_mod = {
@@ -5570,7 +5570,7 @@ F78_new_dwarven_miners = {
 }
 
 F78_marble_dwarf_influx = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 F78_mad_religions_folk = {
@@ -5668,7 +5668,7 @@ rajnadhaga_head_ligue_shamakhad = {
 	ae_impact = -0.15
 }
 rajnadhaga_raheni_refugees = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 rajnadhaga_ancient_bonds = {
 	diplomatic_annexation_cost = -0.2
@@ -5751,7 +5751,7 @@ telgeir_buyout_of_esmaraine_mod = {
 }
 
 telgeir_dwarven_mining = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 telgeir_drill = {
@@ -5767,7 +5767,7 @@ telgeir_calasanni_trade_secrets = {
 }
 
 telgeir_urban_development = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 telgeir_gawed_throne_restored_mod = {
@@ -5804,7 +5804,7 @@ ayarallen_manpower_recovery = {
 }
 
 firanya_lake_farms = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 ayarallen_manpower_increase = {
@@ -5813,7 +5813,7 @@ ayarallen_manpower_increase = {
 
 origin_of_the_harpies = {
 	prestige = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 ayarallen_garrison_growth = {
@@ -5847,13 +5847,13 @@ bjarnrik_great_troll_hunt = {
 	land_attrition = -0.2
 }
 bjarnrik_gullmork_gold = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_production_efficiency = 0.2
 	local_build_cost = -0.2
 	local_unrest = 2
 }
 bjarnrik_autonomous_troll_clans = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_manpower_modifier = 0.3
 	local_unrest = -1
 	local_missionary_strength = -0.075
@@ -5886,7 +5886,7 @@ bjarnrik_stormfleet = {
 	range = 0.25
 }
 bjarnrik_stalwart_outpost = {
-	local_development_cost = -0.70
+	local_development_cost = -0.35
 	local_defensiveness = 0.2
 	allowed_num_of_buildings = 1
 }
@@ -5972,7 +5972,7 @@ urviksten_prepared_for_war = {
 	land_morale = 0.1
 }
 urviksten_cleanse = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.1
 }
 urviksten_bpc_dalr_construction = {
@@ -5991,7 +5991,7 @@ urviksten_olavish_warriors = {
 	global_unrest = -2
 }
 urviksten_castletown = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_modifier = 0.2
 }
 urviksten_giants_tears_settlement = {
@@ -6013,7 +6013,7 @@ urviksten_bpc_logging = {
 	local_production_efficiency = 0.10
 }
  urviksten_bpc_dalr_construction = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.2
 }
 urviksten_subservant_skalds = {
@@ -6072,15 +6072,15 @@ urviksten_rebuilt_western_forts = {
 }
 urviksten_castonborg = {
 	local_build_cost = -0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.2
 }
 urviksten_the_iron_mountains = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_production_efficiency = 0.1
 }
 urviksten_tvillingarna_mod = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 urviksten_veins_of_steel_mod = {
 	local_production_efficiency = 0.1
@@ -6088,7 +6088,7 @@ urviksten_veins_of_steel_mod = {
 }
 urviksten_ebonfrost_trials = {
 	allowed_num_of_buildings = 1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 urviksten_restored_cities = {
  	global_own_trade_power = 0.25
@@ -6124,7 +6124,7 @@ urviksten_avenger_of_castanor = {
 
 #Sareyand
 sareyand_cooperative_landlords = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 sareyand_new_manors = {
@@ -6188,7 +6188,7 @@ city_of_ideas_brasan_upgrade = {
 sareyand_sareyandi_patronage = {
 	local_monthly_devastation = -0.5
 	trade_goods_size = 2
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 sareyand_dlc_children_of_ash = {
@@ -6271,13 +6271,13 @@ xia_path_desert_fire_mod_2 = {
 #Beepecks
 
 beepeck_house_stacking = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_build_time = 0.2
 }
 
 integrating_new_halflings = {
 	culture_conversion_cost = -0.2
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 beepeck_new_market = { # could be used as a generic modifier for other missions. "New Market" is the name
@@ -6337,7 +6337,7 @@ small_country_tobacco = {
 
 small_country_greymill = {
 	local_production_efficiency = 0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 small_country_hardwood = {
@@ -6346,7 +6346,7 @@ small_country_hardwood = {
 }
 
 small_country_coppertown_industry = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	allowed_num_of_buildings = 1
 }
 
@@ -6402,7 +6402,7 @@ busilar_busilari_copper_mines = {
 	local_production_efficiency = 0.05
 }
 busilar_busilari_stone_lion = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 busilar_modern_busilari_arsenal = {
 	naval_forcelimit = 10
@@ -6567,7 +6567,7 @@ phoenix_empire_mantle_of_the_conqueror = {
 	administrative_efficiency = 0.05
 }
 phoenix_empire_bulwari_population_boom = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_manpower_modifier = 0.25
 }
 phoenix_empire_prosperous_bulwary_city = {
@@ -6626,7 +6626,7 @@ phoenix_empire_complete_palace_large = {
 	picture = "phoenix_palace"
 	prestige = 1
 	global_spy_defence = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	yearly_absolutism = 1
 	max_absolutism = 5
 	yearly_corruption = 0.1
@@ -6636,7 +6636,7 @@ phoenix_empire_complete_palace_massive = {
 	picture = "phoenix_palace"
 	prestige = 1
 	global_spy_defence = 0.2
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	yearly_absolutism = 1
 	max_absolutism = 10
 	yearly_corruption = 0.2
@@ -6715,7 +6715,7 @@ phoenix_empire_palace_gardens_paradisial = {
 }
 phoenix_empire_palace_gardens_watergardens = {
 	picture = "phoenix_palace_gardens"
-	development_cost = -0.05
+	development_cost = -0.025
 }
 phoenix_empire_palace_gardens_statues = {
 	picture = "phoenix_palace_gardens"
@@ -6837,7 +6837,7 @@ ormam_slave_market = {
 
 #Kherka
 G48_expansion_efforts = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	trade_goods_size_modifier = -0.5
 	local_production_efficiency = -0.5
 }
@@ -6914,13 +6914,13 @@ G48_blue_friend = {
 }
 
 G48_influx_of_capital = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = -0.2
 	trade_goods_size_modifier = -0.1
 }
 
 G48_influx_of_capital_2 = {
-	local_development_cost = -0.50
+	local_development_cost = -0.25
 	local_production_efficiency = -0.4
 	trade_goods_size_modifier = -0.2
 }
@@ -6931,7 +6931,7 @@ G48_odegaster_cogemos = {
 }
 
 G48_new_mines = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 G48_master_of_metallu = {
@@ -7268,7 +7268,7 @@ sugamber_integrate_arannese = {
 }
 sugamber_twin_stars_province = {
 	local_production_efficiency = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_modifier = 0.2
 }
 sugamber_arms_arannese_industry = {
@@ -7280,7 +7280,7 @@ sugamber_build_a_fleet = {
 }
 sugamber_reclaim_the_folly = {
 	local_build_cost = -0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 sugamber_local_defensiveness = {
 	local_defensiveness = 0.20
@@ -7564,7 +7564,7 @@ blademarches_fertile_lands = {
 }
 
 blademarches_rebuilding_process = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 blademarches_new_settlements = {
@@ -7635,7 +7635,7 @@ adenica_valour = {
 }
 adenica_diligence = {
 	build_cost = -0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 adenica_faith = {
 	legitimacy = 1
@@ -7671,7 +7671,7 @@ adenica_vow_duty = {
 }
 adenica_vow_diligence = {
 	build_cost = -0.05
-	development_cost = -0.05
+	development_cost = -0.025
 }
 adenica_vow_faith = {
 	legitimacy = 0.5
@@ -7973,7 +7973,7 @@ corvuria_cunning_diplomacy = {
 	ae_impact = -0.2
 }
 corvuria_safe = {
-	development_cost = -0.2
+	development_cost = -0.1
 	state_maintenance_modifier = -0.3
 }
 corvuria_taxing = {
@@ -7983,11 +7983,11 @@ corvuria_livestock = {
 	trade_goods_size = 1
 }
 corvuria_gablaine = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.5
 }
 corvuria_village = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_build_cost = -0.15
 }
 corvuria_asheniande_slandered = {
@@ -8070,10 +8070,10 @@ corvuria_folly3 = {
 }
 corvuria_folly4 = {
 	global_own_trade_power = 0.20
-	development_cost = -0.15
+	development_cost = -0.075
 }
 corvuria_folly_healing = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	province_trade_power_value = 3
 }
 corvuria_artificer_military = {
@@ -8150,7 +8150,7 @@ roilsard_west_march = {
 }
 
 roilsard_state_dev_cost = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 roilsard_tariffs = {
@@ -8201,28 +8201,28 @@ roilsard_relations = {
 roilsard_1 = {
 	trade_goods_size_modifier = 0.20
 	local_unrest = -1
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.05
 }
 
 roilsard_2 = {
 	trade_goods_size_modifier = 0.25
 	local_unrest = -1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_manpower_modifier = 0.10
 }
 
 roilsard_3 = {
 	trade_goods_size_modifier = 0.25
 	local_unrest = -2
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_manpower_modifier = 0.15
 }
 
 roilsard_4 = {
 	trade_goods_size_modifier = 0.30
 	local_unrest = -2
-	local_development_cost = -0.30
+	local_development_cost = -0.15
 	local_defensiveness = 0.33
 	local_manpower_modifier = 0.20
 }
@@ -8230,7 +8230,7 @@ roilsard_4 = {
 roilsard_5 = {
 	trade_goods_size_modifier = 0.30
 	local_unrest = -2
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 	local_defensiveness = 0.33
 	local_manpower_modifier = 0.33
 }
@@ -8238,7 +8238,7 @@ roilsard_5 = {
 roilsard_6 = {
 	trade_goods_size_modifier = 0.50
 	local_unrest = -3
-	local_development_cost = -0.50
+	local_development_cost = -0.25
 	local_defensiveness = 0.33
 	local_manpower_modifier = 0.50
 }
@@ -8253,7 +8253,7 @@ roilsard_overseas_roilsardi_settlement = {
 }
 
 roilsard_developing_the_company = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_company_investment_cost = -0.1
 	local_build_cost = -0.20
 }
@@ -8267,7 +8267,7 @@ roilsard_thoarns_of_the_seas = {
 roilsard_bankers_investment = {
 	monthly_gold_inflation_modifier = -0.5
 	gold_depletion_chance_modifier = -0.3
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 roilsard_traderouts_of_the_south = {
@@ -8754,7 +8754,7 @@ giberd_artificers_of_cannor_modifier = {
 	artificers_research_time = -0.20
 }
 giberd_deluge_of_investment = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 giberd_language_of_esmar = {
@@ -8816,7 +8816,7 @@ irrliam_no_dlc = {
 	global_monthly_devastation = -0.1
 }
 irrliam_subject_boost_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 	liberty_desire = -10
 }
@@ -8877,7 +8877,7 @@ marrhold_griffon_breeding_dlc = {
 }
 
 marrhold_back_fields = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 marrhold_adventurer_allies = {
@@ -9067,7 +9067,7 @@ castan_oath_cowardly = {
 	diplomatic_reputation = 1.5
 }
 estate_castonath_patricians_free_building_permits_modifier = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_autonomy = 0.03
 	local_unrest = 2
 	local_build_cost = -0.25
@@ -9079,12 +9079,12 @@ estate_castonath_patricians_increased_levies = {
 	local_autonomy = 0.03
 }
 estate_castonath_patricians_center_of_an_empire_mod = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_governing_cost = -0.33
 	local_state_maintenance_modifier = -0.25
 }
 estate_castonath_patricians_exclusive_trade_rights_mod = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	trade_value = 6
 	local_autonomy = 0.03
 }
@@ -9162,7 +9162,7 @@ castonath_curtailed_officials = {
 	local_state_maintenance_modifier = 0.5
 }
 castonath_patricians_wiped = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 	local_build_time = -0.2
 	local_culture_conversion_cost = -1
@@ -9175,7 +9175,7 @@ castonath_patricians_less_shit_down_shitfall_healthier_pop = {
 	local_unrest = -2
 }
 castonath_patricians_investment = {
-	development_cost = -0.1
+	development_cost = -0.05
 	stability_cost_modifier = -0.1
 }
 castonath_patricians_give_demands_country = {
@@ -9183,7 +9183,7 @@ castonath_patricians_give_demands_country = {
 	local_autonomy = 0.05
 }
 castonath_patricians_give_demands_province = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_tax_modifier = 0.15
 	trade_goods_size_modifier = 0.15
 	local_autonomy = -0.05
@@ -9195,11 +9195,11 @@ castonath_patricians_increased_defensive_investment = {
 }
 patrician_control_of_monetary_affairs = {
 	trade_efficiency = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 	interest = -0.5
 }
 castonath_patricians_shoring_up_the_crags = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = -0.15
 }
 castonath_patricians_crags_stagnation = {
@@ -9229,7 +9229,7 @@ cestirbridge_liquor_production = {
 }
 
 dostanor_in_good_hands = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 dreams_realized_tech = {
@@ -9237,7 +9237,7 @@ dreams_realized_tech = {
 }
 
 breadbasket_of_the_empire = {
-	development_cost = -0.1
+	development_cost = -0.05
 	idea_cost = -0.05
 }
 
@@ -9247,7 +9247,7 @@ ravenhill_gambling_revenue1 = {
 
 ravenhill_gambling_revenue2 = {
 	global_tax_income = 20
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	yearly_corruption = 0.01
 }
 
@@ -9310,7 +9310,7 @@ escann_trade_steer = {
 }
 
 ravenhill_redistrict = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_state_maintenance_modifier = -0.2
 	local_build_cost = -0.2
 }
@@ -9320,12 +9320,12 @@ ravenhill_cabaret_buff = {
 	global_tax_income = 48
 	improve_relation_modifier = 0.1
 	yearly_corruption = 0.03
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 the_central_capital = {
 	local_institution_spread = 0.4
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 unification_sentiment = {
@@ -9375,7 +9375,7 @@ varamhar_the_varamhar_academy = {
 }
 
 varamhar_influx_of_magical_talent = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 }
 
 varamhar_light_shed_on_issues = {
@@ -9387,7 +9387,7 @@ varamhar_availability_of_magical_artefacts = {
 }
 
 varamhar_magical_infrastructure_development = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 varamhar_light_research = {
@@ -9502,7 +9502,7 @@ varamhar_phoenix_empire_restored = {
 # Anbenncost
 
 anbenncost_city_for_all_men = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 anbenncost_city_for_empire = {
@@ -9530,7 +9530,7 @@ anbenncost_modern_anbenncost = {
 	local_tax_modifier = 0.1
 	province_trade_power_value = 5
 	local_defensiveness = 0.33
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 anbenncost_forgeway = {
@@ -9550,7 +9550,7 @@ anbenncost_equal_anbenncost = {
 	local_tax_modifier = 0.1
 	province_trade_power_value = 5
 	local_defensiveness = 0.33
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.1
 	ship_recruit_speed = -0.25
 	army_tradition_decay = -0.01
@@ -9562,7 +9562,7 @@ anbenncost_center_anbennar = {
 	local_tax_modifier = 0.1
 	province_trade_power_value = 5
 	local_defensiveness = 0.33
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.1
 	ship_recruit_speed = -0.25
 	army_tradition_decay = -0.01
@@ -9584,7 +9584,7 @@ anbenncost_city_of_worlds_desire = {
 	local_tax_modifier = 0.1
 	province_trade_power_value = 5
 	local_defensiveness = 0.33
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.1
 	ship_recruit_speed = -0.25
 	army_tradition_decay = -0.01
@@ -9629,7 +9629,7 @@ anbenncost_imperial_patronage_modifier = {
 }
 
 anbenncost_expand_city_limits_modifier = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 anbenncost_emigration = {
@@ -9687,7 +9687,7 @@ wineport_rubenaire_trade = {
 }
 
 wineport_madalaire_dev_cost = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 wineport_eilisin_goods = {
@@ -9697,7 +9697,7 @@ wineport_eilisin_goods = {
 united_wine_lords = {
 	trade_goods_size_modifier = 0.1
 	province_trade_power_value = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_value_modifier = 0.05
 }
 
@@ -9992,11 +9992,11 @@ arbaran_horsemeat_trade = {
 }
 
 arbaran_greentide_refugees = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 arbaran_calascandar_the_great = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.1
 	allowed_num_of_buildings = 1
 }
@@ -10107,7 +10107,7 @@ arbaran_vanguard_against_evil = {
 }
 
 arbaran_industrial_revolution = {
-	development_cost = -0.05
+	development_cost = -0.025
 	production_efficiency = 0.1
 }
 
@@ -10125,7 +10125,7 @@ arbaran_clstc_loyalty_3 = {
 
 arbaran_imperial_economic_heartland = {
 	local_institution_spread = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 arbaran_conquerors_of_damescrown = {
@@ -10351,13 +10351,13 @@ A24_belly_of_the_beast = {
 }
 
 A24_clan_manor = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower = 0.5
 }
 
 A24_upgraded_clan_manor = {
 	fort_level = 1
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_manpower = 1.5
 }
 
@@ -10373,7 +10373,7 @@ A24_the_high_way = {
 }
 
 A24_clan_capital = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_manpower_modifier = 0.1
 	local_tax_modifier = 0.1
 	local_production_efficiency = 0.1
@@ -10405,12 +10405,12 @@ malacnar_warrior_culture = {
 	culture_conversion_cost = -0.3
 }
 malacnar_southern = {	#Arverynn garrison, perma
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_autonomy = -0.15
 	local_governing_cost = -0.75
 }
 malacnar_ynn = {		#Road, perma
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_friendly_movement_speed = 0.15
 }
 malacnar_school = {
@@ -10492,7 +10492,7 @@ malacnar_honorable_companion = {
 	improve_relation_modifier = 0.3
 }
 malacnar_meeting = {	#Bosancovac, perma
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_institution_spread = 1
 }
 malacnar_rush = {		#Bosancovac, temp
@@ -10544,18 +10544,18 @@ adshaw_return_of_the_king_m = {
 }
 
 adshaw_woodsman_depot = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 adshaw_tempting_the_wolf_m = { }	# Increases the weight for separatist rebels in Gawed
 
 Z26_timber_barons = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_goods_size_modifier = 0.1
 }
 
 Z26_royal_capital = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.15
 }
 
@@ -10565,7 +10565,7 @@ Z26_crovis_drill = {
 }
 
 vrorenwood_company = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size_modifier = 0.1
 }
 
@@ -10672,13 +10672,13 @@ Z26_silferhall = {
 }
 
 Z26_jewel_of_the_black_reach = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_value = 10
 }
 
 Z26_high_clan_seat = {
 	min_local_autonomy = 50
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 Z26_clan_council = {
@@ -10701,7 +10701,7 @@ Z26_ashen_arsenal = {
 Z26_immigration_program = {
 	global_tax_modifier = -0.15
 	global_unrest = 7.5
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 Z26_little_kobildzan = {
@@ -10883,7 +10883,7 @@ obrtrol_troll_deal_accepted = {
 
 obrtrol_troll_deal_declined = {
 	global_colonial_growth = -30
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 obrtrol_magic_construction = {
@@ -10991,17 +10991,17 @@ obrtrol_old_enemy = {
 }
 
 obrtrol_dalr_prosperity = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.1
 }
 
 obrtrol_gerudian_coast_prosperity = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_friendly_movement_speed = 0.15
 }
 
 obrtrol_gerudian_prosperity = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size_modifier = 0.05
 }
 
@@ -11090,7 +11090,7 @@ obrtrol_yummy_soup = {
 }
 
 obrtrol_draell_labour = {
-	local_development_cost = -0.65
+	local_development_cost = -0.325
 }
 
 obrtrol_expanded_infrastructure = {
@@ -11166,7 +11166,7 @@ wex_wexkeep_2 = {
 	local_build_cost = -0.2
 	local_build_time = -0.2
 	allowed_num_of_buildings = 2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 wex_industrial_breakthroughs = {
@@ -11265,7 +11265,7 @@ ibevar_the_ibevari_diplomat = {
 }
 
 ibevar_prosperous_ibevar = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 ibevar_the_western_wall = {
@@ -11319,7 +11319,7 @@ ibevar_casna_aesa_1 = {
 	land_morale = 0.05 #mil
 	all_power_cost = -0.01 #mage
 	mages_loyalty_modifier = 0.1
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 }
 
 ibevar_casna_aesa_2 = {
@@ -11346,13 +11346,13 @@ ibevar_casna_aesa_4 = {
 
 ibevar_casna_aesa_5 = {
 	land_morale = 0.05 #mil
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 	trade_efficiency = 0.1 #trade
 }
 
 ibevar_casna_aesa_6 = {
 	land_morale = 0.05 #mil
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 	prestige = 1 #royal
 	legitimacy = 1
 }
@@ -11360,7 +11360,7 @@ ibevar_casna_aesa_6 = {
 ibevar_casna_aesa_7 = {
 	all_power_cost = -0.01 #mage
 	mages_loyalty_modifier = 0.1
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 	prestige = 1 #royal
 	legitimacy = 1
 }
@@ -11368,7 +11368,7 @@ ibevar_casna_aesa_7 = {
 ibevar_casna_aesa_8 = {
 	all_power_cost = -0.01 #mage
 	mages_loyalty_modifier = 0.1
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 	trade_efficiency = 0.1 #trade
 }
 
@@ -11381,7 +11381,7 @@ ibevar_casna_aesa_9 = {
 }
 
 ibevar_casna_aesa_10 = {
-	development_cost = -0.05 #adm
+	development_cost = -0.025 #adm
 	prestige = 1 #royal
 	legitimacy = 1
 	trade_efficiency = 0.1 #trade
@@ -11402,7 +11402,7 @@ ibevar_internal_preparation = {
 
 #Eilisin
 eilisin_replanted_fields = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 eilisin_defended_carnter = {
@@ -11475,7 +11475,7 @@ eilisin_4 = {
 eilisin_5 = {
 	trade_goods_size = 5
 	trade_goods_size_modifier = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 eilisin_reduced_plant_growth = {
@@ -11551,7 +11551,7 @@ A31_military_training = {
 }
 
 A31_damerian_development = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 
 A31_auxillaries_istralore = {
@@ -11734,7 +11734,7 @@ A31_modern_guns = {
 }
 
 A31_haven_school_arificery = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	production_efficiency = 0.2
 	innovativeness_gain = 0.25
 }
@@ -11971,7 +11971,7 @@ Y58_lot_dekkhang_teplinbasiet1 = {
 	prestige = 0.5
 	army_tradition = 0.5
 	local_unrest = -2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = necropolis
 }
 
@@ -11979,7 +11979,7 @@ Y58_lot_dekkhang_teplinbasiet2 = {
 	prestige = 1
 	army_tradition = 0.5
 	local_unrest = -4
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	picture = necropolis
 }
 
@@ -12094,7 +12094,7 @@ Y98_daxugo_reforms_promised = {
 }
 
 Y98_jiangyang_pacified = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 Y98_beikling_pacified = {
@@ -12115,7 +12115,7 @@ Y98_naamjyut_pacified = {
 }
 
 Y98_maskbreaker_legacy = {
-	development_cost = -0.05
+	development_cost = -0.025
 	production_efficiency = 0.1
 	trade_efficiency = 0.1
 	heavy_ship_power = 0.1
@@ -12171,7 +12171,7 @@ Y98_inward_perfection = {
 }
 
 Y98_favor_the_cities = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.05
 }
 
@@ -12343,7 +12343,7 @@ Y98_noozg_tai_fanwang = {
 	min_local_autonomy = 5
 	local_state_maintenance_modifier = -0.25
 	local_unrest = -2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 Y98_joolgin_khon_fanwang = {
@@ -12476,7 +12476,7 @@ Y85_xia_lessons = {
 }
 
 Y85_kobold_mountainbuilding = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_defensiveness = 0.25
 	allowed_num_of_buildings = 1
 }
@@ -12794,7 +12794,7 @@ Y85_balkhangfa_infrastructure = {
 
 Y85_balkhangfa_infrastructure2 = {
 	local_build_cost = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 Y85_reformed_clan_military_system = {
@@ -12866,7 +12866,7 @@ Y85_golden_tongue_golden_sage = {
 Y85_teeming_arm_golden_sage = {
 	burghers_influence_modifier = 0.05
 	burghers_loyalty_modifier = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 	production_efficiency = 0.1
 	global_prosperity_growth = 0.1
 	build_cost = -0.1
@@ -12888,7 +12888,7 @@ Y85_united_guilds_president = {
 	stability_cost_to_declare_war = 1
 	burghers_influence_modifier = 0.05
 	burghers_loyalty_modifier = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 	production_efficiency = 0.1
 	global_prosperity_growth = 0.1
 	build_cost = -0.1
@@ -12926,7 +12926,7 @@ Y85_lanjinhui_national_party_president = {
 
 Y85_president_bias = {
 	local_unrest = -2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 	min_local_autonomy = 10
 }
@@ -13080,10 +13080,10 @@ U18_integrate_elves = {
 	discipline = 0.05
 }
 U18_terraced_vineyards = {
-	local_development_cost = -0.30
+	local_development_cost = -0.15
 }
 U18_terraced_vineyards_2 = {
-	local_development_cost = -0.30
+	local_development_cost = -0.15
 	trade_goods_size = 1
 }
 U18_dwarven_miners = {
@@ -13122,13 +13122,13 @@ U18_temple_of_temples = {
 	missionaries = 1
 }
 U18_influx_old_believers = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 U18_reclaimed_land = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 U18_shared_expertise = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 U18_sunset_temple = {
 	tolerance_own = 1
@@ -13136,7 +13136,7 @@ U18_sunset_temple = {
 }
 U18_local_administration = {
 	state_maintenance_modifier = -0.25
-	development_cost = -0.1
+	development_cost = -0.05
 }
 U18_goblin_wealth = {
 	global_tax_income = 12
@@ -13314,7 +13314,7 @@ surakes_lane_modifier = {
 }
 
 surakes_registry_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 
@@ -13329,7 +13329,7 @@ surakes_stone_modifier = {
 
 surakes_land_modifier = {
 	local_unrest = -2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 surakes_colonies_modifier = {
@@ -13338,16 +13338,16 @@ surakes_colonies_modifier = {
 }
 
 surakes_capital_modifier = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.15
 }
 
 surakes_hold_modifier = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 surakes_elvencity_modifier = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_build_cost = -0.15
 }
 
@@ -13364,7 +13364,7 @@ surakes_anthem3_modifier = {
 }
 
 surakes_anthem4_modifier = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 surakes_anthem5_modifier = {
@@ -13567,7 +13567,7 @@ surakes_nationalized_modifier = {
 }
 
 surakes_paradise_garden = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_governing_cost = -0.15
 	local_unrest = -1
 }
@@ -13728,7 +13728,7 @@ Y51_necropolis_1 = {
 	local_defensiveness = 0.1
 	garrison_size = 0.05
 	mages_loyalty_modifier = 0.05
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = necropolis
 }
 
@@ -13736,7 +13736,7 @@ Y51_necropolis_2 = {
 	local_defensiveness = 0.15
 	garrison_size = 0.1
 	mages_loyalty_modifier = 0.05
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	picture = necropolis
 }
 
@@ -13744,7 +13744,7 @@ Y51_necropolis_3 = {
 	local_defensiveness = 0.35
 	garrison_size = 0.25
 	mages_loyalty_modifier = 0.1
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	picture = necropolis
 }
 
@@ -13803,7 +13803,7 @@ Y51_tomb_power_medium = {
 }
 
 Y51_tomb_power_high = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	global_tax_income = -48
 }
 
@@ -13855,7 +13855,7 @@ A90_mighty_minuet = {
 }
 
 A90_notestock_2 = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 A90_notestock_3 = {
@@ -13863,7 +13863,7 @@ A90_notestock_3 = {
 }
 
 A90_rebuild_songbridges = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 A90_bardic_college_1 = {
@@ -13965,7 +13965,7 @@ A90_swansong_abroad = {
 #Elikhand
 elikhand_homeland_influx = { #1
 	global_colonial_growth = 30
-	development_cost = -0.15
+	development_cost = -0.075
 	global_tax_income = 24
 }
 elikhand_bazaars = {
@@ -14071,14 +14071,14 @@ elikhand_khet_unity = {
 	promote_culture_cost = -0.25
 }
 elikhand_steel = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 elikhand_power = {
 	mages_loyalty_modifier = 0.2
 	mages_influence_modifier = 0.1
 }
 elikhand_provider = {
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.05
 }
 elikhand_renouncer = {
@@ -14236,7 +14236,7 @@ goblin_orcish_influx = {
 }
 
 goblin_rebuild_old_cities = {
-	development_cost = -0.10
+	development_cost = -0.05
 	build_cost = -0.10
 }
 
@@ -14254,7 +14254,7 @@ goblin_room_to_grow = {
 }
 
 goblin_settling_down = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 goblin_flying_hound_legacy = {
@@ -14430,7 +14430,7 @@ azka_evran_kaltan_ambition = {
 }
 
 azka_evran_restitutor_baharis_modifier = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 azka_evran_jaher_spiritual_heir = {
@@ -14453,7 +14453,7 @@ azka_evran_well_run_realm_modifier = {
 
 azka_evran_entrepot_of_bulwar_modifier = {
 	province_trade_power_modifier = 0.20
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 azka_evran_aben_ail_lighthouse = {
@@ -14515,7 +14515,7 @@ azka_evran_books_copies_from_qasri_aqoon = {
 }
 
 azka_evran_books_copies_from_wezinmesig = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 azka_evran_books_copies_from_muhaqaar = {
@@ -14665,15 +14665,15 @@ moredhal_ibevar_temple_three = {
 	picture = "moredhal_mesner_3"
 }
 moredhal_ardent_temple_one = {
-	development_cost = -0.1
+	development_cost = -0.05
 	picture = "moredhal_ildran_1"
 }
 moredhal_ardent_temple_two = {
-	development_cost = -0.2
+	development_cost = -0.1
 	picture = "moredhal_ildran_2"
 }
 moredhal_ardent_temple_three = {
-	development_cost = -0.3
+	development_cost = -0.15
 	picture = "moredhal_ildran_3"
 }
 moredhal_alenath_temple_one = {
@@ -14740,7 +14740,7 @@ moredhal_reclamation_army = {
 	global_regiment_recruit_speed = -0.15
 }
 moredhal_reclaimed_mire = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 moredhal_military_readiness = {
 	army_tradition_decay = -0.02
@@ -14985,7 +14985,7 @@ yangcheng_dour_affair = {
 	monthly_favor_modifier = 0.15
 }
 yangcheng_pulse_bonus = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 #Bennon Havoral
@@ -15007,12 +15007,12 @@ bennon_ancestral_homecoming = {
 }
 
 bennon_tales_from_yore = {
-	development_cost = -0.10
+	development_cost = -0.05
 	prestige = 0.5
 }
 
 bennon_hamlet_development = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.10
 }
 
@@ -15051,7 +15051,7 @@ havoral_riverland_consolidation = {
 }
 
 havoral_riverland_prosperity = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.10
 }
 
@@ -15072,7 +15072,7 @@ havoral_mountainfolk_consolidation = {
 
 havoral_mountainfolk_stronghold = {
 	local_defensiveness = 0.25
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 havoral_havoric_vanguard_core = {
@@ -15103,7 +15103,7 @@ havoral_corinite_preachers_river_party = {
 
 havoral_havoric_riverfolk_settling_down = {
 	local_culture_conversion_cost = -0.25
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 havoral_goatlord_fashion_insulted = {
@@ -15123,7 +15123,7 @@ eor_herbs_pixie = {
 	mages_loyalty_modifier = 0.1
 }
 eord_fograc_tolerance = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -2
 }
 eord_fograc_exploitation = {
@@ -15150,7 +15150,7 @@ eord_repairing_qanats = {
 	all_power_cost = 0.05
 }
 eord_haraf_restored = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size_modifier = 0.15
 	supply_limit_modifier = 0.2
 }
@@ -15346,7 +15346,7 @@ eord_gpwar = {
 	naval_morale = 0.05
 }
 eord_broken_sea = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_ship_repair = 0.2
 }
 eord_dolindhan_mounts = {
@@ -15383,7 +15383,7 @@ eord_oak = {
 	stability_cost_modifier = -0.15
 }
 eord_mushrooms = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 eord_succulents = {
 	global_unrest = -2
@@ -15483,18 +15483,18 @@ eord_safer_woods = {
 	global_unrest = -2
 }
 eord_domandrod_development = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 eord_dwarven_cooperation = {
 	merc_maintenance_modifier = -0.1
 	production_efficiency = 0.1
 }
 eord_winds_of_growth = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 eord_vernal_wellspring = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.15
 }
 eord_winds_of_prosperity = {
@@ -15601,37 +15601,37 @@ eord_jade_tunnel = {
 	local_friendly_movement_speed = 2
 }
 eord_spring_glade = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size_modifier = 0.1
 }
 eord_spring_city = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	trade_goods_size_modifier = 0.25
 }
 eord_summer_glade = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_value_modifier = 0.2
 }
 eord_summer_city = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_tax_modifier = 0.25
 	trade_value_modifier = 0.5
 }
 eord_autumn_glade = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.2
 }
 eord_autumn_city = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_manpower_modifier = 0.5
 	local_regiment_cost = -0.25
 }
 eord_winter_glade = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -3
 }
 eord_winter_city = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_unrest = -8
 	local_state_maintenance_modifier = -0.33
 }
@@ -15714,7 +15714,7 @@ black_ibevar_in_the_army = {
 black_damescrown_riches = {
 	trade_value_modifier = 0.2
 	province_trade_power_value = 15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 black_the_black_mark_bad = {
@@ -15754,7 +15754,7 @@ black_the_slave_river = {
 black_flow_of_black_workers = {
 	local_manpower_modifier = 0.2
 	local_build_cost = -0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 black_core_citizen = {
@@ -15844,7 +15844,7 @@ black_trade_center = {
 black_anbencost_riches = {
 	trade_value_modifier = 0.2
 	trade_goods_size = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	monthly_splendor = 1
 }
 
@@ -15927,7 +15927,7 @@ black_politics = {
 
 black_far_and_wide = {
 	possible_policy = 1
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	mages_ruler_experience_mod = 1
 }
 
@@ -16217,18 +16217,18 @@ acolyte_subject = {
 # Corintar
 corintar_reconstruction = {
 	fort_maintenance_modifier = -0.30
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 corintar_reconstruction_improved = {
 	fort_maintenance_modifier = -0.30
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.05
 }
 
 corintar_reconstruction_permanent = {
 	fort_maintenance_modifier = -0.30
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.05
 }
 
@@ -16255,7 +16255,7 @@ corintar_farmland_boom = {
 corintar_influx_of_settlers = {
 	local_unrest = 4
 	trade_goods_size = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 corintar_martial_education = {
@@ -16318,7 +16318,7 @@ corintar_tension_abroad = {
 
 corintar_a_safe_haven = {
 	leader_cost = -0.10
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 corintar_theological_debate = {
@@ -16564,7 +16564,7 @@ bhuvauri_great_ishudhen_cyclone_mod = {
 
 bhuvauri_gatehouse_of_rahen = {
 	local_own_coast_naval_combat_bonus = 1
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 }
 
 bhuvauri_fleet_of_teak_mod = {
@@ -16574,7 +16574,7 @@ bhuvauri_fleet_of_teak_mod = {
 
 bhuvauri_site_of_rebuilding = {
 	local_build_cost = -0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 bhuvauri_cyclone_recovery = {
@@ -16593,7 +16593,7 @@ bhuvauri_bloodstained_order = {
 }
 
 bhuvauri_baashidi_merchants = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 bhuvauri_slave_export_station = {
@@ -16630,7 +16630,7 @@ bhuvauri_shackled_infantry = {
 }
 
 bhuvauri_isle_of_chains = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower = 2.5
 }
 
@@ -16678,7 +16678,7 @@ bhuvauri_synthetic_enlightenment = {
 }
 
 bhuvauri_estate_lowercastes_development_of_temples_mod = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	allowed_num_of_buildings = 1
 }
 
@@ -16712,7 +16712,7 @@ bhuvauri_textile_monopoly = {
 bhuvauri_cinnabar_bridge_system = {
 	idea_cost = -0.1
 	reform_progress_growth = -0.1
-	development_cost = -0.05
+	development_cost = -0.025
 	expand_infrastructure_cost_modifier = -0.25
 }
 
@@ -16761,7 +16761,7 @@ bhuvauri_mechanical_production_practices = {
 }
 
 bhuvauri_urban_center = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 bhuvauri_sarkhashabid_weapons_guild_hq = {
@@ -16852,7 +16852,7 @@ bhuvauri_magics = {
 }
 
 bhuvauri_the_great_waterways = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_monthly_devastation = -0.25
 	local_production_efficiency = 0.1
 }
@@ -17093,14 +17093,14 @@ azkare_modifier_fenghuang_foundation = {
 	tax_income = -60
 }
 azkare_modifier_small_landowners = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 azkare_modifier_production_boom = {
 	local_production_efficiency = 0.25
 }
 azkare_modifier_sunrise_convocation = {
 	local_tax_modifier = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 azkare_modifier_benevolent_empire = {
 	ae_impact = -0.1
@@ -17144,7 +17144,7 @@ azkare_modifier_prosperous_xianjie = {
 	local_production_efficiency = 0.1
 }
 azkare_modifier_demon_hills_mining = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 azkare_modifier_fenghuang_hobgoblin_soldiers = {
@@ -17996,16 +17996,16 @@ azkare_ghankedhen_bonus_small = {
 	manpower_recovery_speed = 0.05
 }
 azkare_pasindesh_bonus_massive = {
-	development_cost = -0.1
-}
-azkare_pasindesh_bonus_big = {
-	development_cost = -0.075
-}
-azkare_pasindesh_bonus_medium = {
 	development_cost = -0.05
 }
-azkare_pasindesh_bonus_small = {
+azkare_pasindesh_bonus_big = {
+	development_cost = -0.0375
+}
+azkare_pasindesh_bonus_medium = {
 	development_cost = -0.025
+}
+azkare_pasindesh_bonus_small = {
+	development_cost = -0.0125
 }
 azkare_rabhidarubsad_bonus_massive = {
 	technology_cost = -0.10
@@ -18781,7 +18781,7 @@ ghavaanaj_a_festival_of_all_colours = {
 	prestige = 1
 }
 ghavaanaj_the_peace_of_rahen = {
-	development_cost = -0.25
+	development_cost = -0.125
 }
 ghavaanaj_trunks_in_the_dhenbasana = {
 	manpower_recovery_speed = 0.2
@@ -18789,7 +18789,7 @@ ghavaanaj_trunks_in_the_dhenbasana = {
 ghavaanaj_the_ivory_palace = {
 	local_build_cost = -0.1
 	local_build_time = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 ghavaanaj_the_grand_granaries = {
 	land_attrition = -0.2
@@ -18828,12 +18828,12 @@ bianfang_hulibao_fortified = {
 }
 
 bianfang_yan_river_secured = {
-	development_cost = -0.05
+	development_cost = -0.025
 	build_cost = -0.1
 }
 
 bianfang_urban_population_influx = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 bianfang_the_tea_harvest = {
@@ -18847,7 +18847,7 @@ bianfang_imperial_shipyard_modifier = {
 }
 
 bianfang_coastal_trade_influx = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 bianfang_urbanization = {
@@ -18891,7 +18891,7 @@ bianfang_working_with_jiangshi = {
 }
 
 bianfang_capital_1 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	monthly_splendor = 1
 }
 
@@ -19410,7 +19410,7 @@ azjakuma_silent_mist_spymasters = {
 
 azjakuma_shirgrii_shinukhorchi = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.02
 
 	picture = "shinukhorchi_shirgrii"
@@ -19418,7 +19418,7 @@ azjakuma_shirgrii_shinukhorchi = {
 
 azjakuma_shirgrii_chumijemoya = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.02
 
 	picture = "chumijemoya_shirgrii"
@@ -19426,7 +19426,7 @@ azjakuma_shirgrii_chumijemoya = {
 
 azjakuma_shirgrii_ajgriijarul = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.02
 
 	picture = "ajgriijarul_shirgrii"
@@ -19434,7 +19434,7 @@ azjakuma_shirgrii_ajgriijarul = {
 
 azjakuma_shirgrii_kabiurgarko = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.02
 
 	picture = "kabiurgarko_shirgrii"
@@ -19447,14 +19447,14 @@ azjakuma_shirgrii_ruined_khelorvalshi = {
 
 azjakuma_shirgrii_khelorvalshi = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.02
 
 	picture = "khelorvalshi_shirgrii"
 }
 
 azjakuma_expanding_infrastructure = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 azjakuma_expanded_tributary_system = {
@@ -19722,7 +19722,7 @@ Y15_zeal_liberty = {
 }
 
 Y15_cold_ice_base = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	allowed_num_of_buildings = 2
 }
 
@@ -19754,7 +19754,7 @@ Y15_defeated_piracy = {
 Y15_crossroads_haless = {
 	trade_company_investment_cost = -0.2
 	local_defensiveness = 0.25
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 Y15_victory = {
@@ -19839,7 +19839,7 @@ Y15_thalassocracy_free = {
 	trade_efficiency = 0.10
 }
 Y15_investing_profits = {
-	development_cost = -0.1
+	development_cost = -0.05
 	global_monthly_devastation = -0.2
 	global_prosperity_growth = 0.2
 	inflation_reduction = 0.1
@@ -19887,7 +19887,7 @@ Y15_light_northeast = {
 Y15_flamekeeper_arctic = {
 	local_colonial_growth = 20
 	trade_value_modifier = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 Y15_gunboat_diplo = {
 	siege_blockade_progress = 3
@@ -19921,7 +19921,7 @@ Y15_weizhen_bodojiin = {
 	election_cycle = 1
 }
 Y15_rebirth = { #5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 Y15_fruit_knowledge = {
 	global_tax_income = 48
@@ -20289,7 +20289,7 @@ mykx_ruined_sea_dominance = {
 }
 
 mykx_scourge_harbour = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	naval_forcelimit = 5
 	local_sailors = 250
 }
@@ -20413,7 +20413,7 @@ mykx_dwarven_workforce = {
 }
 
 mykx_bone_citade_workers = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	great_project_upgrade_cost = -0.10
 	great_project_upgrade_time = -0.10
 }
@@ -20646,7 +20646,7 @@ mykx_grand_ruin_harbour = {
 	trade_goods_size_modifier = 0.10
 	local_sailors_modifier = 0.30
 	allowed_num_of_buildings = 2
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_ship_cost = -0.25
 }
 
@@ -20687,7 +20687,7 @@ rogieria_silmuna_election = {
 
 rogieria_rebuilding_escin = {
 	local_unrest = -2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 rogieria_restored_caseans = {
@@ -20842,7 +20842,7 @@ rogieria_rogierian_tea_modifier = {
 }
 
 rogieria_adventurers_settling_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 rogierian_fur_modifier = {
@@ -20962,12 +20962,12 @@ rogieria_new_escanni_general = {
 }
 
 rogieria_kingdom_rogier_witch_king_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 rogieria_kingdom_rogier_good_guy_modifier = {
 	local_build_cost = -0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 rogieria_kingdom_rogier_legacy_modifier = {
@@ -21066,7 +21066,7 @@ arawkelin_modernized_navy = {
 }
 arawkelin_burgeoning_city = {
 	trade_goods_size = 2.50
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 arawkelin_countryside_conversion = {
 	local_missionary_strength = 0.03
@@ -21079,18 +21079,18 @@ arawkelin_control_shipping_lanes = {
 	galley_power = 0.1
 }
 arawkelin_expand_aksa_sanuyego = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 arawkelin_monopolized_shipping_lanes = {
 	trade_steering = 0.25
 }
 arawkelin_half_deforestation = {
 	trade_goods_size = 0.15
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 arawkelin_full_deforestation = {
 	trade_goods_size = 0.3
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 arawkelin_soil_erosion = {
 	trade_goods_size = -0.1
@@ -21099,7 +21099,7 @@ arawkelin_soil_erosion = {
 arawkelin_soil_erosion_cooldown = {}
 arawkelin_artificial_farmland = {
 	trade_goods_size_modifier = 0.4
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 }
 arawkelin_no_conversion = {
 	global_missionary_strength = -0.3
@@ -21118,7 +21118,7 @@ arawkelin_lupulan_lumber_shipyards = {
 }
 
 arawkelin_cannorian_arrivals = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 0.5
 }
 
@@ -21142,7 +21142,7 @@ arawkelin_cannorian_techniques = {
 
 arawkelin_gommo_base = {
 	technology_cost = -0.05
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.15
 }
 
@@ -21395,7 +21395,7 @@ honsai_cultural_influence_2 = {
 	innovativeness_gain = 0.5
 	diplomatic_reputation = 1.5
 	diplomatic_upkeep = 1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 honsai_cultural_influence_3 = {
@@ -21403,7 +21403,7 @@ honsai_cultural_influence_3 = {
 	innovativeness_gain = 0.75
 	diplomatic_reputation = 2
 	diplomatic_upkeep = 2
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 honsai_tolerant_state = {
@@ -21417,7 +21417,7 @@ honsai_jaya_raya_jungle_rule = {
 }
 
 honsai_postal_network = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_governing_cost = -0.25
 }
 
@@ -21652,7 +21652,7 @@ ravenmarch_late_greentide = {
 }
 ravenmarch_borderland_peasants = {
 	trade_goods_size_modifier = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 ravenmarch_nur_baldostan = {
 	manpower_recovery_speed = 0.1
@@ -21681,18 +21681,18 @@ ravenmarch_woodmarck_iron = {
 ravenmarch_demons_expelled = {
 	local_unrest = -2
 	local_monthly_devastation = -0.05
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 ravenmarch_fennfort_gaol = {
 	local_defensiveness = 0.2
 	local_hostile_attrition = 1
 }
 ravenmarch_dredging = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_state_maintenance_modifier = 0.05
 }
 ravenmarch_dostanorian_estate_rebuild = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 	local_state_maintenance_modifier = 0.2
 }
@@ -21717,7 +21717,7 @@ ravenmarch_printing_criticisms = {
 	global_unrest = 2
 }
 ravenmarch_popular_estates = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 ravenmarch_ryalan_perfumery = {
@@ -21725,7 +21725,7 @@ ravenmarch_ryalan_perfumery = {
 	trade_goods_size_modifier = 0.2
 }
 ravenmarch_undoing_folly = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_state_maintenance_modifier = 0.1
 }
 ravenmarch_undoing_folly_mages = {
@@ -21851,7 +21851,7 @@ jiantsiang_northern_riches = {
 }
 
 jiantsiang_relics = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 jiantsiang_gateway = {
@@ -21936,7 +21936,7 @@ tiltaghar_restore_the_ranks = {
 }
 
 tiltaghar_pay_off_debt = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 tiltaghar_pacify_the_provinces = {
@@ -21949,7 +21949,7 @@ tiltaghar_avoid_the_famine = {
 
 tiltaghar_calm_north = {
 	manpower_recovery_speed = 0.10
-	development_cost = -0.10
+	development_cost = -0.05
 	global_unrest = -2.00
 	global_trade_goods_size_modifier = 0.1
 }
@@ -21967,7 +21967,7 @@ tiltaghar_friendly_competition_modifier = {
 }
 
 tiltaghar_repopulate_north_modifier = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 tiltaghar_northern_capital_modifier = {
@@ -21976,12 +21976,12 @@ tiltaghar_northern_capital_modifier = {
 
 tiltaghar_northern_raj_nadimraj_modifier = {
 	core_creation = -0.1
-	development_cost = -0.05
+	development_cost = -0.025
 	land_morale = 0.05
 }
 
 tiltaghar_northern_raj_core_capital_modifier = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_institution_spread = 0.05
 	local_governing_cost = -1
 	local_state_maintenance_modifier = -0.5
@@ -22000,7 +22000,7 @@ tiltaghar_northern_raj_core_2_modifier = {
 }
 
 tiltaghar_first_pilgrimage_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 }
 
@@ -22011,7 +22011,7 @@ tiltaghar_northern_ziggurat = {
 }
 
 tiltaghar_second_pilgrimage_modifier = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_manpower_modifier = 0.05
 }
 
@@ -22101,13 +22101,13 @@ Y25_liangzhu_caste = {
 # Hammerhome
 # Column 1a
 Z36_dwarven_irrigation = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.15
 	picture = "efficient_irrigation"
 }
 
 Z36_iron_hold = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_defensiveness = 0.25
 	trade_goods_size = 0.25
 	local_state_maintenance_modifier = 0.5
@@ -22148,7 +22148,7 @@ Z36_balgaric_friendship = {
 }
 
 Z36_hold_migrants_road = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 Z36_dwarovar_industralization_modifier = {
@@ -22167,7 +22167,7 @@ Z36_protecting_the_ancient_capital = {
 
 Z36_ravelian = {
 	defensiveness = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 # Column 4a
@@ -22199,7 +22199,7 @@ Z36_surface_clans_non_monarchy = {
 }
 
 Z36_dwarf_influx = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 # Column 5a
@@ -22215,7 +22215,7 @@ Z36_the_white_gates = {
 }
 
 Z36_serpents_hall = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	global_manpower_modifier = 0.1
 	picture = "wooden_halls"
 }
@@ -22236,7 +22236,7 @@ Z36_rail_dwarf_advice = {
 }
 
 Z36_horse_rail = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_friendly_movement_speed = 0.25
 	local_institution_spread = 0.25
 	local_state_maintenance_modifier = 0.5
@@ -22246,7 +22246,7 @@ Z36_horse_rail = {
 }
 
 Z36_surface_rail = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_friendly_movement_speed = 0.5
 	local_institution_spread = 0.5
 	local_state_maintenance_modifier = 1.5
@@ -22256,7 +22256,7 @@ Z36_surface_rail = {
 }
 
 Z36_railyards = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_state_maintenance_modifier = 0.5
 	local_institution_spread = 0.5
 	province_trade_power_value = 20
@@ -22288,7 +22288,7 @@ Z36_balgaric_union_strengthened = {
 
 # Column 3b
 Z36_stone_stacking = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_time = 0.3
 	local_build_cost = -0.1
 }
@@ -22339,7 +22339,7 @@ Z36_halfling_industrialism = {
 }
 
 Z36_the_second_upheaval = {
-	development_cost = -0.1
+	development_cost = -0.05
 	production_efficiency = 0.1
 }
 
@@ -22383,7 +22383,7 @@ G35_arverynnic_feudalism = {
 G35_imperial_mint = {
 	inflation_reduction = -0.1
 	global_tax_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	interest = -0.5
 }
 G35_rapid_urbanization = {
@@ -22391,7 +22391,7 @@ G35_rapid_urbanization = {
 	local_great_project_upgrade_cost = -0.10
 }
 G35_vyced_pomemnik = {
-	development_cost = -0.1
+	development_cost = -0.05
 	diplomatic_reputation = 1
 	legitimacy = 1
 	republican_tradition = 0.3
@@ -22511,7 +22511,7 @@ G35_havak_buyovec_district_moon = {
 	trade_value_modifier = 0.05
 }
 G35_osovyr_district = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = 0.1
 }
 G35_krarhnorian_district = {
@@ -22797,7 +22797,7 @@ pomvasonn_urban_cleansing = {
 }
 # Resettlement of Dolindha
 pomvasonn_dolindhan_resettlement = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_culture_conversion_cost = -0.25
 }
 
@@ -22877,7 +22877,7 @@ bulwar_order_of_judges_seat = {
 }
 
 bulwar_population_growth = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 bulwar_fula_in_power = {
@@ -22914,7 +22914,7 @@ bulwar_suran_city = {
 }
 
 bulwar_builders = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	allowed_num_of_manufactories = 1
 }
 
@@ -22957,91 +22957,91 @@ bulwar_naqtazan_expansion = {
 
 bulwar_banking_district_1 = {
 	picture = "bulwar_banking_1"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	interest = -0.05
 }
 bulwar_banking_district_2 = {
 	picture = "bulwar_banking_2"
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	interest = -0.10
 	inflation_reduction = 0.05
 }
 bulwar_banking_district_3 = {
 	picture = "bulwar_banking_3"
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	interest = -0.15
 	inflation_reduction = 0.10
 }
 
 bulwar_temple_district_1 = {
 	picture = "bulwar_temple_1"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	stability_cost_modifier = -0.05
 }
 bulwar_temple_district_2 = {
 	picture = "bulwar_temple_2"
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	stability_cost_modifier = -0.05
 	global_missionary_strength = 0.01
 }
 bulwar_temple_district_3 = {
 	picture = "bulwar_temple_3"
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	stability_cost_modifier = -0.1
 	global_missionary_strength = 0.02
 }
 
 bulwar_kanu_district_1 = {
 	picture = "bulwar_kanu_1"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.10
 	trade_goods_size_modifier = 0.05
 }
 bulwar_kanu_district_2 = {
 	picture = "bulwar_kanu_2"
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_production_efficiency = 0.20
 	trade_goods_size_modifier = 0.10
 }
 bulwar_kanu_district_3 = {
 	picture = "bulwar_kanu_3"
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_production_efficiency = 0.30
 	trade_goods_size_modifier = 0.25
 }
 
 bulwar_schools_district_1 = {
 	picture = "bulwar_schools_1"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	idea_cost = -0.05
 }
 bulwar_schools_district_2 = {
 	picture = "bulwar_schools_2"
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	idea_cost = -0.05
 	spy_offence = 0.05
 }
 bulwar_schools_district_3 = {
 	picture = "bulwar_schools_3"
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	idea_cost = -0.10
 	spy_offence = 0.10
 }
 
 bulwar_canals_district_1 = {
 	picture = "bulwar_canals_1"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_steering = 0.10
 }
 bulwar_canals_district_2 = {
 	picture = "bulwar_canals_2"
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	trade_steering = 0.10
 	caravan_power = 0.10
 }
 bulwar_canals_district_3 = {
 	picture = "bulwar_canals_3"
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_steering = 0.15
 	caravan_power = 0.15
 }
@@ -23242,7 +23242,7 @@ gelkalis_unconquerable_people = {
 	#max_hostile_attrition = 1
 }
 gelkalis_eternal_peace = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_trade_goods_size_modifier = 0.1
 	global_prosperity_growth = 0.5
 }
@@ -23262,7 +23262,7 @@ gelkalis_harpy_conversion = {
 	global_missionary_strength = 0.02
 }
 gelkalis_pastoral_love = {
-	development_cost = -0.1
+	development_cost = -0.05
 	global_manpower_modifier = 0.2
 }
 gelkalis_fashion = {
@@ -23317,20 +23317,20 @@ gelkalis_enchanted_bridges = {
 }
 gelkalis_cliff_citadel_1 = {
 	local_defensiveness = 0.1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_garrison_size = 0.1
 	local_fort_maintenance_modifier = -0.1
 }
 gelkalis_cliff_citadel_2 = {
 	local_defensiveness = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 	local_garrison_size = 0.25
 	local_fort_maintenance_modifier = -0.2
 }
 gelkalis_cliff_citadel_3 = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.15
 	local_manpower_modifier = 0.1
 	local_garrison_size = 0.5
@@ -23353,10 +23353,10 @@ gelkalis_breadbasket_of_the_mountains = {
 #temporary
 gelkalis_flocks_returned = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 gelkalis_rivalry_ended = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_unrest = -3
 }
 gelkalis_state_investment = {
@@ -23368,7 +23368,7 @@ gelkalis_port_building = {
 }
 gelkalis_jorkad_lake_eco_area = {
 	local_build_cost = -0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size_modifier = 0.1
 }
 gelkalis_disrupted_eco = {
@@ -23750,7 +23750,7 @@ tluukt_generation_depleted = {
 }
 tluukt_slavedug_irrigation = {
 	local_unrest = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.5
 }
 tluukt_revitalized_slavetrade = {
@@ -23808,7 +23808,7 @@ tluukt_uak_eklu = {
 	picture = "ekluzagnu_restored"
 }
 tluukt_krahsport_host = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.2
 	local_production_efficiency = 0.2
 	local_unrest = -2
@@ -23882,7 +23882,7 @@ siadan_the_blood_pact = {
 
 siadan_burdened_by_refugees = {
 	liberty_desire = 15
-	development_cost = -0.1
+	development_cost = -0.05
 	stability_cost_modifier = 0.2
 }
 
@@ -23957,7 +23957,7 @@ siadan_harpy_population_boom = {
 
 siadan_great_harem = {
 	local_manpower_modifier = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 siadan_stormtalon_headquarters = {
@@ -23975,7 +23975,7 @@ siadan_harimari_autonomy = {
 
 siadan_the_harpy_city = {
 	local_defensiveness = 1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_modifier = 0.25
 }
 
@@ -23992,7 +23992,7 @@ siadan_barrack_brothel = {
 
 siadan_western_military_headquarters = {
 	supply_limit_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 siadan_winter_capital = {
@@ -24029,7 +24029,7 @@ siadan_triumph_over_the_command = {
 siadan_storm_talon_western_headquarters = {
 	local_defensiveness = 0.25
 	local_manpower_modifier = 0.25
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	province_trade_power_modifier = 0.1
 	local_garrison_size = 0.3
 }
@@ -24054,7 +24054,7 @@ siadan_ashes_of_an_empire = {
 
 siadan_eastern_military_headquarters = {
 	supply_limit_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 siadan_beating_heart_of_empire = {
@@ -24069,7 +24069,7 @@ siadan_comanding_ataches = {
 
 siadan_triumphal_grounds = {
 	supply_limit_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 ## New Army
@@ -24184,7 +24184,7 @@ mulen_davharral_sez_2 = {
 	min_local_autonomy = 10
 	local_unrest = -2
 	province_trade_power_value = 10
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	naval_forcelimit = 2
 	local_build_cost = -0.15
 }
@@ -24194,7 +24194,7 @@ mulen_restoring_order = {
 }
 
 mulen_people_influx = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 mulen_shock_defence = {
@@ -24253,14 +24253,14 @@ mulen_matriarch_hq = {
 	burghers_influence_modifier = 0.1
 	min_local_autonomy = 30
 	local_build_cost = -0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 }
 
 mulen_matriarch_autonomy = {
 	min_local_autonomy = 10
 	local_build_cost = -0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 mulen_land_of_skies = {
@@ -24288,7 +24288,7 @@ mulen_productive_farmers = {
 }
 
 mulen_well_supplied_valley = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 mulen_harpies_gate = {
@@ -24350,7 +24350,7 @@ mulen_hot_springs = {
 
 mulen_focus_city = {
 	local_build_cost = -0.15
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 mulen_bad_economics = {
@@ -24376,7 +24376,7 @@ mulen_good_trade = {
 
 mulen_hanging_city_foundation = {
 	picture = "castanor_legionway"
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	supply_limit = 20
 	allowed_num_of_buildings = 1
 	province_trade_power_value = 3
@@ -24385,7 +24385,7 @@ mulen_hanging_city_foundation = {
 
 mulen_hanging_city = {
 	picture = "zabyos"
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	supply_limit = 20
 	allowed_num_of_buildings = 1
 	province_trade_power_value = 5
@@ -24396,7 +24396,7 @@ mulen_hanging_city = {
 
 mulen_hanging_city_baths = {
 	picture = "ynnic_dam_modifier"
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	supply_limit = 20
 	allowed_num_of_buildings = 1
 	province_trade_power_value = 10
@@ -24407,7 +24407,7 @@ mulen_hanging_city_baths = {
 }
 
 mulen_hanging_city_gardens = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 	supply_limit = 20
 	allowed_num_of_buildings = 1
 	province_trade_power_value = 10
@@ -24419,7 +24419,7 @@ mulen_hanging_city_gardens = {
 
 mulen_hanging_city_libraries = {
 	picture = "bright_book"
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	supply_limit = 20
 	allowed_num_of_buildings = 1
 	province_trade_power_value = 10
@@ -24520,7 +24520,7 @@ A99_esmari_diplomacy = {
 }
 
 A99_self_rule = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 	min_local_autonomy = 10
 }
@@ -24549,7 +24549,7 @@ A99_early_gunpowder_production = {
 A99_our_nation_is_safe = {
 	core_creation = 0.15
 	improve_relation_modifier = 0.3
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 A99_high_quality_gunpowder = {
@@ -24561,7 +24561,7 @@ A99_elven_collaboration = {
 }
 
 A99_controlled_river_flow = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 
@@ -24638,7 +24638,7 @@ A99_the_academy_development = {
 	innovativeness_gain = 0.50
 	technology_cost = -0.1
 	production_efficiency = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 A99_the_academy_warfare = {
@@ -24757,7 +24757,7 @@ A99_booming_alchemical_industry = {
 
 A99_conservation_efforts = {
 	local_unrest = -2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 A99_chemical_apotheosis = {
@@ -24814,7 +24814,7 @@ A99_prototype_trollskin_potion_II = {
 
 A99_well_maintained_bridges = {
 	local_friendly_movement_speed = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 A99_prototype_flight_potion_I = {
@@ -24974,13 +24974,13 @@ newshire_tipple = {
 	prestige = 0.25
 }
 newshire_woodcutting = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 newshire_irrigation = {
 	trade_goods_size = 1
 }
 newshire_rockbreaking = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 newshire_monument = {
 	prestige = 0.25
@@ -25380,47 +25380,47 @@ Y63_grand_rune_krakdhum = {
 }
 
 Y63_grand_rune_haln = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 Y63_grand_rune_haln_1 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 Y63_grand_rune_haln_2 = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 
 Y63_grand_rune_haln_3 = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 Y63_grand_rune_haln_4 = {
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 }
 
 Y63_grand_rune_haln_5 = {
-	local_development_cost = -1
+	local_development_cost = -0.5
 }
 
 Y63_grand_rune_haln_6 = {
-	local_development_cost = -1.2
+	local_development_cost = -0.6
 }
 
 Y63_grand_rune_haln_7 = {
-	local_development_cost = -1.4
+	local_development_cost = -0.7
 }
 
 Y63_grand_rune_haln_8 = {
-	local_development_cost = -1.6
+	local_development_cost = -0.8
 }
 
 Y63_grand_rune_haln_9 = {
-	local_development_cost = -1.8
+	local_development_cost = -0.9
 }
 
 Y63_grand_rune_haln_10 = {
-	local_development_cost = -2
+	local_development_cost = -1
 }
 
 Y63_engraving_rune = {
@@ -25453,7 +25453,7 @@ Y63_gates_of_the_sky = {
 	local_garrison_size = 0.15
 	local_hostile_attrition = 1
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 Y63_focal_point_modifier = {
@@ -25477,7 +25477,7 @@ G59_the_great_kheion_of_the_sea = {
 	trade_goods_size = 1
 }
 G59_a_growing_kheion = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = 0.1
 }
 G59_admiralty_influence_small = {
@@ -25580,7 +25580,7 @@ H33_concord_zanlib_influence = {
 }
 
 H33_concord_isobelin_influence = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 H33_concord_thilvis_influence = {
@@ -25611,7 +25611,7 @@ H33_domestic_textile_industry = {
 }
 
 H33_nationalized_DTC_holdings = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 H33_trollsbay_urbanization = {
@@ -25680,7 +25680,7 @@ H33_ynnsmouth_connection = {
 
 H33_united_in_purpose = {
 	possible_policy = 1
-	development_cost = -0.15
+	development_cost = -0.075
 	global_trade_goods_size_modifier = 0.1
 	build_cost = -0.1
 	technology_cost = -0.05
@@ -25765,7 +25765,7 @@ H51_pilgrimage_site = {
 }
 
 H51_growth_of_the_capital = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_institution_spread = 0.1
 }
 
@@ -25821,7 +25821,7 @@ H51_feast_of_muroga = {
 }
 
 H51_port_of_furs = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_value = 10
 }
 
@@ -25830,7 +25830,7 @@ H51_gnomish_innovation = {
 }
 
 H51_an_influx_of_grombari = {
-	development_cost = -0.20
+	development_cost = -0.10
 	manpower_recovery_speed = 0.20
 }
 
@@ -25845,7 +25845,7 @@ H51_varbuks_dream_fulfilled = {
 	legitimacy = 1
 	republican_tradition = 0.3
 	devotion = 1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 U14_province_scouted = {
@@ -26053,7 +26053,7 @@ Y26_shrine_of_hundred_thousand_temples = {
 }
 
 Y26_tribute_tax = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 Y26_acquirement_of_moshugong_blades = {
@@ -26067,7 +26067,7 @@ Y26_jellyfish_lights = {
 
 Y26_brewing_monasteries = {
 	trade_goods_size = 2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 Y26_pilgrimage_tax = {
@@ -26080,7 +26080,7 @@ Y26_yanhe_secured = {
 }
 
 Y26_blessing_of_the_huli_jing_1 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 Y26_blessing_of_the_huli_jing_2 = {
@@ -26234,7 +26234,7 @@ Y26_reunion_of_huli_jing_and_gumiho = {
 # Amgremos
 
 amgremos_refugees = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 amgremos_greatest_fleet = {
@@ -26242,7 +26242,7 @@ amgremos_greatest_fleet = {
 }
 
 amgremos_wood_industry = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 amgremos_wood_surplus = {
@@ -26450,7 +26450,7 @@ G55_vorerka = {
 G55_iron_mountain = {
 	trade_goods_size = 1.5
 	trade_goods_size_modifier = 0.25
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 G55_degakheioni_merchant_influence = {
 	global_own_trade_power = -0.3
@@ -26480,7 +26480,7 @@ G55_defended_slavers_interests = {
 	local_unrest = -2
 }
 G55_rebuilding_efforts = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 G55_calmed_peasents = {
 	local_unrest = -10
@@ -26574,12 +26574,12 @@ G58_poroga_mass_production_modifier = {
 	trade_goods_size_modifier = 0.1
 	trade_value_modifier = 0.2
 	province_trade_power_value = 5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "trade_value_modifier"
 }
 
 G58_coastal_urbanization_modifier = {
-	local_development_cost= -0.1
+	local_development_cost= -0.05
 	province_trade_power_modifier = 0.1
 	allowed_num_of_buildings = 1
 	local_build_cost = -0.1
@@ -26588,7 +26588,7 @@ G58_coastal_urbanization_modifier = {
 }
 
 G58_coastal_urban_center_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	local_production_efficiency = 0.1
 	allowed_num_of_buildings = 2
@@ -26607,7 +26607,7 @@ G58_sugar_experimental_modifier = {
 G58_sugar_cold_resistant_modifier = {
 	trade_goods_size_modifier = -0.2
 	trade_value_modifier = 0.1
-	local_development_cost= -0.05
+	local_development_cost= -0.025
 	picture = "trade_goods_size_modifier"
 }
 
@@ -26615,7 +26615,7 @@ G58_sugar_cold_immune_modifier = {
 	trade_goods_size_modifier = 0.1
 	trade_goods_size = 0.4
 	trade_value_modifier = 0.2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	picture = "trade_goods_size"
 }
 
@@ -26685,7 +26685,7 @@ G58_agronomers_reform_modifier = {
 }
 
 G58_dhanam_port_modifier = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 }
 
@@ -26695,7 +26695,7 @@ G58_solo_independence_war_modifier = {
 }
 
 G58_devand_growing_province_modifier = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.25
 }
 
@@ -26861,7 +26861,7 @@ G54_caribhen_headquarters = {
 
 G54_kheinbhen_headquarters = {
 	beso_kheinbhen_influence = 0.05
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_build_cost = -0.2
 }
 
@@ -27080,7 +27080,7 @@ H57_marauder_throne_modifier = {
 }
 
 H57_havoric_homesteads_modifier = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.10
 }
 
@@ -27217,7 +27217,7 @@ gemradcurt_triumph_over_autumn_modifier = {
 }
 
 gemradcurt_frostspear_modifier = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 
@@ -27340,7 +27340,7 @@ gemradcurt_teal_port = {
 
 gemradcurt_hearthwards = {
 	local_monthly_devastation = -0.7
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.2
 	local_production_efficiency = 0.2
 	province_trade_power_value = 2
@@ -27350,7 +27350,7 @@ gemradcurt_hearthwards = {
 
 gemradcurt_greater_hearthwards = {
 	local_monthly_devastation = -0.7
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_tax_modifier = 0.3
 	local_production_efficiency = 0.3
 	province_trade_power_value = 4
@@ -27360,7 +27360,7 @@ gemradcurt_greater_hearthwards = {
 
 gemradcurt_lesser_hearthwards = {
 	local_monthly_devastation = -0.7
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.2
 	local_production_efficiency = 0.2
 	province_trade_power_value = 2
@@ -27369,7 +27369,7 @@ gemradcurt_lesser_hearthwards = {
 }
 
 gemradcurt_iron_mines_of_armonadh = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_production_efficiency = 0.15
 	trade_goods_size = 1
 }
@@ -27421,7 +27421,7 @@ gemradcurt_bloody_lady_modifier = {
 }
 
 gemradcurt_lady_mothers_tower = {
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 	local_tax_modifier = 0.33
 	local_production_efficiency = 0.33
 	local_manpower_modifier = 0.33
@@ -27431,7 +27431,7 @@ gemradcurt_lady_mothers_tower = {
 
 gemradcurt_eigenrac_reokest = {
 	local_unrest = 10
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = 0.35
 	trade_goods_size = 1
 }
@@ -27442,7 +27442,7 @@ gemradcurt_eigenrac_arrests = {
 
 gemradcurt_domandrod_plantations_modifier = {
 	trade_goods_size = 0.5
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_unrest = 4
 }
 
@@ -27453,14 +27453,14 @@ gemradcurt_respectable_power = {
 
 gemradcurt_golden_reokest = {
 	local_unrest = 10
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = 0.15
 	local_gold_depletion_chance_modifier = -0.5
 }
 
 gemradcurt_deepwods_foundry = {
 	trade_goods_size = 1
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_unrest = 6
 }
 
@@ -27473,13 +27473,13 @@ gemradcurt_rite_of_steel_and_bone_modifier = {
 }
 
 gemradcurt_dalairey_expeditions = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = 0.1
 }
 
 gemradcurt_reotcal_modifier = {
 	ship_recruit_speed = -0.5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_sailors_modifier = 0.25
 }
 
@@ -27614,13 +27614,13 @@ landshark_bahari_timber_for_ship = {
 }
 
 landshark_renewed_lands = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	supply_limit_modifier = 0.5
 	local_production_efficiency = 0.2
 }
 
 landshark_combined_miracle = {
-	development_cost = -0.05
+	development_cost = -0.025
 	improve_relation_modifier = 0.1
 	global_own_trade_power = 0.1
 }
@@ -27639,7 +27639,7 @@ landshark_gnoll_culture = {
 
 vacyntassi_birthplace_prophet_modifier = {
 	picture = "ziggurat_of_surakel_modifier"
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = 0.2
 }
 
@@ -27710,7 +27710,7 @@ vacyntassi_eduz_aras = {
 
 vacyntassi_eduz_falanzar = {
 	picture = "ziggurat_of_surakel_modifier"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = 0.1
 }
 
@@ -27720,7 +27720,7 @@ vacyntassi_expel_gnolls_modifier = {
 }
 
 vacyntassi_temple_authority_eduz_jaher_modifier = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 vacyntassi_temple_authority_eduz_meduru_modifier = {
@@ -27754,7 +27754,7 @@ vacyntassi_breath_of_surael_modifier = {
 
 vacyntassi_eternal_house_modifier = {
 	picture = "ziggurat_of_surakel_modifier"
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.1
 }
 
@@ -27872,12 +27872,12 @@ H61_stablesteppe_ranch = {
 
 H61_plum_saplings = {
 	trade_goods_size = 1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 H61_plum_orchards = {
 	trade_goods_size = 2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 H61_blooming_tribal_amicability = {
@@ -27894,14 +27894,14 @@ H61_horseback_missionaries = {
 }
 
 H61_epednar_city = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	province_trade_power_modifier = 0.1
 	regiment_recruit_speed = -0.1
 }
 
 H61_auxiliary_facilities = {
 	local_institution_spread = 0.05
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 H61_epednar_autonomy = {
@@ -28003,7 +28003,7 @@ H61_proving_of_the_plums_cooldown = {
 
 H61_deliveries_high_and_low = {
 	envoy_travel_time = -0.25
-	development_cost = -0.025
+	development_cost = -0.0125
 }
 
 H61_expedition_researchers = {
@@ -28036,7 +28036,7 @@ eltikan_island_hopping = {
 }
 
 eltikan_mountain_dev = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 eltikan_mteibhar_allies = {
@@ -28056,7 +28056,7 @@ eltikan_kheionai_unrest = {
 }
 
 eltikan_kheionai_coexistence = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.2
 	local_missionary_strength = 0.03
 }
@@ -28071,7 +28071,7 @@ eltikan_dustfort = {
 }
 
 eltikan_focused_settlement = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 eltikan_missionary = {
@@ -28144,7 +28144,7 @@ eltikan_macamairghe = {
 }
 
 eltikan_amadia_dev = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 eltikan_amadian_exploration = {
@@ -28171,7 +28171,7 @@ eltikan_clan_forges = {
 	local_production_efficiency = 0.25
 }
 eltikan_magic_forges = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.30
 	allowed_num_of_manufactories = 1
 }
@@ -28347,7 +28347,7 @@ isobelin_modifier_dockyard_dogs = {
 
 isobelin_modifier_rapid_urban_renewal = {
 	local_build_cost = -0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = -0.1
 	local_production_efficiency = -0.1
 	province_trade_power_modifier = -0.1
@@ -28355,7 +28355,7 @@ isobelin_modifier_rapid_urban_renewal = {
 
 isobelin_modifier_steady_urban_renewal = {
 	local_build_cost = -0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_tax_modifier = -0.05
 	local_production_efficiency = -0.05
 	province_trade_power_modifier = -0.05
@@ -28511,17 +28511,17 @@ isobelin_modifier_mad_tinkerers_loyalty = {
 }
 
 isobelin_modifier_refugees_deluge = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 5
 }
 
 isobelin_modifier_refugees_faith = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 5
 }
 
 isobelin_modifier_refugees_fear = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 5
 }
 
@@ -28778,21 +28778,21 @@ bosancovac_building_project = {
 }
 
 bosancovac_foundations_1 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 bosancovac_foundations_2 = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	allowed_num_of_buildings = 1
 }
 
 bosancovac_foundations_3 = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	allowed_num_of_buildings = 2
 }
 
 bosancovac_foundations_4 = {
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	allowed_num_of_buildings = 3
 }
 
@@ -28810,7 +28810,7 @@ bosancovac_docks_district = {
 bosancovac_garrison_district = {
 	local_garrison_size = 0.25
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 bosancovac_warehouse_district = {
@@ -28824,13 +28824,13 @@ bosancovac_foreign_quarter_district = {
 }
 
 bosancovac_clockwork_city = {
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	allowed_num_of_buildings = 3
 	local_sailors = 5000
 	naval_forcelimit = 2
 	local_garrison_size = 0.25
 	local_defensiveness = 0.15
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	province_trade_power_modifier = 0.25
 	local_production_efficiency = 0.25
 	local_institution_spread = 0.25
@@ -28910,7 +28910,7 @@ F23_temple_custodian_country_mod = {
 F23_secondary_hegemony_eco = {
 	min_autonomy_in_territories = -0.2
 	global_trade_goods_size_modifier = 0.25
-	development_cost = -0.05
+	development_cost = -0.025
 	cb_on_overseas = yes
 }
 F23_secondary_hegemony_naval = {
@@ -28969,18 +28969,18 @@ F23_flooded_depths = {
 	picture = "non_subterran"
 }
 F23_heartland_safety = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_governing_cost = -1
 	local_governing_cost_increase = -15
 }
 F23_copper_presence = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.1
 	local_fort_maintenance_modifier = -0.5
 }
 F23_bahari_mint = {
 	local_gold_depletion_chance_modifier = -1
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_governing_cost = -1
 	local_governing_cost_increase = -30
 }
@@ -29019,7 +29019,7 @@ F23_strongbellow_pumps_mod = {
 	local_governing_cost = -1
 }
 F23_heartbeat_of_steam = {
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_governing_cost = -1
 	local_governing_cost_increase = -30
 }
@@ -29028,7 +29028,7 @@ F23_increased_food_prices = {
 	local_tax_modifier = -0.2
 }
 F23_the_mother_grain = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 F23_copper_sheathing_price_increase = {
 	trade_value_modifier = 0.5
@@ -29044,13 +29044,13 @@ F23_strongbellow_shipyard = {
 }
 F23_precursor_dredging_center = {
 	trade_goods_size = 5
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_governing_cost = -1
 	local_governing_cost_increase = -30
 	local_religious_unity_contribution = -1
 }
 F23_temple_custodian_prov_mod = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 F23_warship_on_display = {
 	prestige = 1
@@ -29060,12 +29060,12 @@ F23_warship_on_display = {
 F23_bahari_calm_1 = {
 	local_prosperity_growth = 0.5
 	local_autonomy = -0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 F23_bahari_calm_2 = {
 	local_prosperity_growth = 1
 	local_autonomy = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 F23_steam_curios = {
 	diplomatic_reputation = 1
@@ -29090,8 +29090,8 @@ F23_improved_trading_post_3 = { province_trade_power_value =  5  min_local_auton
 F23_improved_trading_post_4 = { province_trade_power_value =  5  min_local_autonomy = -25 local_governing_cost_increase =  -30 }
 F23_improved_trading_post_5 = { province_trade_power_value =  5  min_local_autonomy = -25 local_governing_cost_increase =  -30 }
 
-F23_improved_trading_post_granary = { local_development_cost = -0.1 }
-F23_improved_trading_post_granary_improved = { local_development_cost = -0.2 }
+F23_improved_trading_post_granary = { local_development_cost = -0.05 }
+F23_improved_trading_post_granary_improved = { local_development_cost = -0.1 }
 
 # Sea Hold modifiers
 F23_no_galleys_yer_a_dwarf = {
@@ -29111,11 +29111,11 @@ F23_sea_hold_prov_mod_ramparts_4 = { local_defender_dice_roll_bonus = 1 local_de
 F23_sea_hold_prov_mod_ramparts_5 = { local_defender_dice_roll_bonus = 1 local_defensiveness = 1.25 fort_level = 5 }
 
 F23_sea_hold_prov_mod_development_0 = {  }
-F23_sea_hold_prov_mod_development_1 = { local_development_cost = -0.2 }
-F23_sea_hold_prov_mod_development_2 = { local_development_cost = -0.3 }
-F23_sea_hold_prov_mod_development_3 = { local_development_cost = -0.4 }
-F23_sea_hold_prov_mod_development_4 = { local_development_cost = -0.5 }
-F23_sea_hold_prov_mod_development_5 = { local_development_cost = -0.6 }
+F23_sea_hold_prov_mod_development_1 = { local_development_cost = -0.1 }
+F23_sea_hold_prov_mod_development_2 = { local_development_cost = -0.15 }
+F23_sea_hold_prov_mod_development_3 = { local_development_cost = -0.2 }
+F23_sea_hold_prov_mod_development_4 = { local_development_cost = -0.25 }
+F23_sea_hold_prov_mod_development_5 = { local_development_cost = -0.3 }
 
 F23_sea_hold_prov_mod_uthojdihr_0 = { }
 F23_sea_hold_prov_mod_uthojdihr_1 = { province_trade_power_value =  50 }
@@ -29370,17 +29370,17 @@ vf_polerenik = {
 }
 
 vf_tyernakrarh_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size_modifier = 0.05
 }
 
 vf_tyernakrarh_2 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size_modifier = 0.1
 }
 
 vf_tyernakrarh_3 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size_modifier = 0.2
 }
 
@@ -29527,7 +29527,7 @@ vf_fleeing = {
 
 vf_free = {
 	local_institution_spread = 0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 vf_dragonblood = {
@@ -29578,13 +29578,13 @@ G67_calling_in_favors = {
 G67_steel_scorched_ruins = {
 	trade_goods_size = 1
 	province_trade_power_value = 5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 G67_house_of_vice = {
 	tax_income = 6
 	local_tax_modifier = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 G67_cult_of_the_stormbringer_mod = {
@@ -29606,7 +29606,7 @@ G67_the_mercenary_king = {
 }
 
 G67_city_of_scrap_and_salvage_mod = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	trade_goods_size_modifier = 0.15
 	local_production_efficiency = 0.15
 	province_trade_power_value = 10
@@ -29619,7 +29619,7 @@ G67_city_of_scrap_and_salvage_mod = {
 
 G67_maize_abundant = {
 	trade_goods_size_modifier = 0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 G67_mirth_abundant = {
@@ -29753,11 +29753,11 @@ crathanor_ilatani_oversight = {
 
 crathanor_crathanori_calm_mod = {
 	local_friendly_movement_speed = 0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 crathanor_ilatani_homecoming = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -2
 	num_accepted_cultures = 2
 }
@@ -29912,7 +29912,7 @@ U07_viakkoca_aid = {
 
 U07_corsair_plantation = {
 	local_unrest = 5
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.25
 }
 
@@ -29999,7 +29999,7 @@ U07_devastated_populance = {
 
 U07_corsair_hellpits = {
 	trade_goods_size = 2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_unrest = 5
 }
 
@@ -30020,7 +30020,7 @@ U07_heart_of_the_corsair_empire = {
 
 U07_influx_of_slaves = {
 	trade_goods_size = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	local_unrest = 3
 }
 
@@ -30094,7 +30094,7 @@ G81_the_dumran_vustarvach_modifier = {
 }
 
 G81_gifts_of_the_nakadi = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 G81_city_of_violet_cloth_modifier = {
@@ -30266,7 +30266,7 @@ thangoya_home_of_all_races = {
 	global_autonomy = -0.03
 }
 
-thangoya_white_winds = { local_development_cost = -0.25 } #deserts, therefore balanced
+thangoya_white_winds = { local_development_cost = -0.125 } #deserts, therefore balanced
 
 #Look: Y58_gold_production for Phungoen Mine
 
@@ -30283,7 +30283,7 @@ free_slot_for_swallow_command = { num_accepted_cultures = 1 }
 free_slot_for_pezarangi_harpy = { num_accepted_cultures = 1 }
 
 thangoya_savannah_discount = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 #Elections
@@ -30294,16 +30294,16 @@ thangoya_thirabnir_ruler = {}
 
 #Government Towns
 anb_manufactory_discount_1 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 anb_manufactory_discount_2 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 anb_manufactory_discount_3 = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 anb_manufactory_discount_4 = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 
 L03_war_for_nyokyora = {
@@ -30382,7 +30382,7 @@ prestige = 1
 }
 
 L03_nyokyora_gamyi = {
-local_development_cost = -0.15
+local_development_cost = -0.075
 tolerance_own = 1
 missionaries = 1
 }
@@ -30507,7 +30507,7 @@ G84_cannorian_guns = {
 }
 
 G84_krahnorian_support = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 G84_beggaston = {
@@ -30606,7 +30606,7 @@ beggaston_brokering_deals = {
 }
 
 beggaston_more_than_lost = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 beggaston_the_revolts_wake = {
@@ -30659,7 +30659,7 @@ beggaston_human_aux = {
 }
 
 beggaston_center_of_bureaucracy = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 2.00
 	governing_capacity = 100
 	advisor_pool = 1
@@ -30680,7 +30680,7 @@ beggaston_melting_down = {
 
 beggaston_rural_growth = {
 	local_build_cost = -0.10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 beggaston_unbroken_circle = {
@@ -30705,7 +30705,7 @@ beggaston_surge_of_production = {
 }
 
 beggaston_golden_prosperity = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 beggaston_half_orc_acceptance = {
@@ -31019,7 +31019,7 @@ F30_bulwars_ire = {
 }
 
 F30_alusirs_bahar = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 F30_ituqattar_level_3 = {
@@ -31128,7 +31128,7 @@ pasiragha_mod_scholastic_district = {
 	local_great_project_upgrade_cost = -0.5
 	idea_cost = -0.05
 	advisor_pool = 1
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 pasiragha_mod_hall_w_state = {
@@ -31136,7 +31136,7 @@ pasiragha_mod_hall_w_state = {
 	idea_cost = -0.10
 	advisor_pool = 2
 	global_institution_spread = +0.25
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	free_policy = 1
 }
 
@@ -31177,7 +31177,7 @@ pasiragha_mod_naval_base = {
 }
 
 pasiragha_mod_foreign_quarter = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_autonomy = +0.05
 	local_institution_spread = +0.25
 }
@@ -31272,7 +31272,7 @@ pasiragha_mod_recieving_adm_assistance = {
 
 pasiragha_mod_returning_exiles = {
 	local_autonomy = +0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_build_cost = -0.10
 }
 
@@ -31383,7 +31383,7 @@ pasiragha_mod_permanent_golden_palace = {
 
 pasiragha_mod_permanent_radiant_sun = {
 	global_manpower_modifier = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 ##external scholar modifiers
@@ -31473,7 +31473,7 @@ pasiragha_mod_righteous_path_debate = {
 }
 
 pasiragha_mod_hunt_debate = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_unrest = 4
 }
 
@@ -31505,7 +31505,7 @@ duwarkani_a_blessed_dynasty = {
 }
 
 duwarkani_holy_nzeri_temple = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.3
 	statewide_governing_cost = -0.2
 }
@@ -31645,7 +31645,7 @@ L09_finding_new_routes = {
 
 L09_pirate_haven = {
 	local_unrest = 3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 5
 }
 
@@ -31712,7 +31712,7 @@ L37_mihipha_college = {
 }
 
 L37_peace_on_the_isles = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 #Tiboktsamo
@@ -31748,7 +31748,7 @@ L53_true_jakatany = {
 
 L53_sorcerers_of_jyva = {
 	mages_loyalty_modifier = 0.05
-	development_cost = -0.05
+	development_cost = -0.025
 	land_attrition = -0.1
 }
 
@@ -31777,7 +31777,7 @@ L53_finishing_their_work = {
 
 L53_a_grateful_nation = {
 	global_tax_modifier = 0.2
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 L53_divinity_undone = {
@@ -31844,7 +31844,7 @@ L53_eternal_vigil_mod = {
 	local_unrest = -2
 	local_culture_conversion_cost = -0.75
 	local_culture_conversion_time = -0.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 L53_city_of_kolo = {
@@ -32097,7 +32097,7 @@ L36_white_flowers = {
 L36_white_flower_farms = {
 	trade_goods_size = 1
 	trade_value_modifier = 0.35
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 	picture = "local_development_cost" # to ensure a consistent icon
 }
 
@@ -32108,7 +32108,7 @@ L36_international_ixora_craze = {
 }
 
 L36_the_wed_cities = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	tolerance_own = 0.50
 	global_missionary_strength = 0.005
 }
@@ -32147,7 +32147,7 @@ L36_labour_of_love = {
 }
 
 L36_temple_to_lel = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_sailors = 500
 	picture = "phoenix_palace_windows"
 }
@@ -32247,12 +32247,12 @@ U08_bringing_down_the_Swadxevir = {
 
 U08_established_sisterhood = {
 	local_build_cost = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 U08_the_kaino_port = {
 	province_trade_power_modifier = 0.15
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_missionary_strength = -1
 }
 
@@ -32281,7 +32281,7 @@ U08_Ekhasi_patronage = {
 
 silver_touched_province = {
 	local_unrest = -4
-	development_cost = -0.1
+	development_cost = -0.05
 	local_tax_modifier = 0.15
 	local_production_efficiency = 0.15
 }
@@ -32351,7 +32351,7 @@ L04_reconnecting_modifier = {
 	global_spy_defence = -0.33
 }
 L04_reclamation_modifier = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 L04_the_stewards_favorite = {
 	ae_impact = -0.1
@@ -32404,7 +32404,7 @@ L08_quagga_ranches = {
 	local_build_cost = -0.15
 }
 L08_livestock_dev_cost = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 L08_kulgiash_army_tradition_decay = {
 	army_tradition_decay = -0.01
@@ -32601,7 +32601,7 @@ imperial_armory = {
 }
 
 A77_scholars_lounge = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	mages_monthly_experience = 1
 }
 
@@ -33146,7 +33146,7 @@ avhavubhiya_not_diplomat_school = {
 	spy_offence = 0.2
 }
 avhavubhiya_irrigated_drylands = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 avhavubhiya_incorporated_mercenaries = {
 	mercenary_manpower = 0.25
@@ -33191,25 +33191,25 @@ davharral_water_shortages = {
 	local_development_cost = 0.1
 }
 davharral_temporary_solution = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 davharral_expanded_university = {
 	technology_cost = -0.05
 }
 davharral_multistory_constructions = {
 	local_build_cost = -0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 sanghariyar_improved_infrastructure = {
 	local_tax_modifier = 0.1
 	local_manpower_modifier = 0.15
 }
 davharral_great_aqueduct = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_goods_size_modifier = 0.10
 }
 davharral_lime_roofs = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_tax_modifier = 0.10
 }
 davharral_population_boom = {
@@ -33268,7 +33268,7 @@ G64_paved_new_loop = {
 G64_slave_driven_development = {
 	local_unrest = 15
 	local_governing_cost_increase = 5
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 G64_tricky_cavalry_tactics = {
@@ -33303,7 +33303,7 @@ G64_amarayana_gurhavyar_mod = {
 
 G64_larankar_reforged = {
 	no_stability_loss_on_monarch_death = yes
-	development_cost = -0.1
+	development_cost = -0.05
 	manpower_recovery_speed = 0.25
 }
 
@@ -33401,7 +33401,7 @@ L70_rule_of_the_sapphire = {
 
 L70_sapphire_party = {
 	liberty_desire = -20
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 L70_eternal_sapphire = {
@@ -33461,7 +33461,7 @@ L70_standing_our_ground = {
 }
 
 L70_prosperous_shores = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 L70_treason_of_the_cornered_rat = {
@@ -33539,12 +33539,12 @@ L70_enlightenment_by_force = {
 }
 
 L70_resplendent_sapphire = {
-	development_cost = -0.1
+	development_cost = -0.05
 	trade_steering = 0.2
 }
 
 L70_prosperous_river = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 L70_wise_as_a_whale = {
@@ -33607,7 +33607,7 @@ A75_city_of_gisden = {
 	global_tax_modifier = 0.20
 	allowed_num_of_buildings = 3
 	local_defensiveness = 0.33
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 
 A75_gisdenese_heartlands = {
@@ -33753,7 +33753,7 @@ G57_money = {
 }
 G57_amdrivos = {
 	local_friendly_movement_speed = 0.1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_goods_size = 0.1
 }
 
@@ -33778,7 +33778,7 @@ G57_upriver_ferries  = {
 
 G57_school_immigration  = {
 	envoy_travel_time = -0.25
-	local_development_cost = -0.025
+	local_development_cost = -0.0125
 }
 
 G57_school_agriculture = {
@@ -33817,7 +33817,7 @@ G79_thekvrystana_shipyard = {
 }
 
 G79_dominant_trade_route_of_taychend = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_friendly_movement_speed = 0.1
 	local_fort_maintenance_modifier = -0.5
 }
@@ -33893,7 +33893,7 @@ canal_provisions_a95 = {
 	local_build_time = 10
 	local_build_cost = 10
 	local_manpower_modifier = -0.5
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 origin_of_the_esmar = {
 	legitimacy = 1
@@ -34121,7 +34121,7 @@ a95_valen_uni = {
 }
 a95_twins_infrastructure = {
 	global_ship_repair = 0.10
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_state_maintenance_modifier = -0.25
 }
 a95_gnome_rediscovery = {
@@ -34131,7 +34131,7 @@ a95_gnome_rediscovery = {
 
 #Maghargma
 I90_monument_building = {
-	local_development_cost = -0.7
+	local_development_cost = -0.35
 	prestige = 0.1
 }
 
@@ -34141,12 +34141,12 @@ I90_goblin_refugees = {
 
 I90_goblin_arrivals = {
 	trade_goods_size = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 I90_goblin_kelaktar = {
 	trade_goods_size = 2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_defensiveness = 0.15
 	local_manpower_modifier = 0.25
 	local_religious_unity_contribution = -1
@@ -34297,7 +34297,7 @@ I90_full_bellies = {
 
 I90_industrial_farming = {
 	local_production_efficiency = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 I90_second_rule_of_giants = {
@@ -34430,7 +34430,7 @@ gophira_abundant_materials = {
 	allowed_num_of_manufactories = 1
 }
 gophira_rebirth_of_dam_city = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_center_of_trade_upgrade_cost = -0.25
 }
 gophira_warlords_mod = {
@@ -34644,7 +34644,7 @@ gushuokguan_dao_republican_tradition_buff = {
 
 gushuokguan_stronger_together = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = -2
 }
 
@@ -34739,7 +34739,7 @@ J84_building_greatness = {
 }
 
 J84_taychend_in_bloom = {
-	development_cost = -0.15
+	development_cost = -0.075
 	#25% chance to gain 2 dev points on click
 }
 
@@ -34800,7 +34800,7 @@ J84_valley_raider_camps = {
 
 J84_agricultural_revolution = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_manpower_modifier = 0.2
 }
 
@@ -35129,7 +35129,7 @@ J84_taychendi_shadow_war = {
 
 J84_ruins_of_tacenie = {
 	trade_goods_size = 2
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 }
 
 J84_ashen_skies = {
@@ -35226,7 +35226,7 @@ Z38_fungal_farm_network = {
 }
 
 Z38_the_father_returned = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 Z38_hoard_logistics_hub = {
@@ -35252,7 +35252,7 @@ Z38_seabeast_fisheries = {
 }
 
 Z38_sanctified_through_effort = {
-	local_development_cost = -0.9
+	local_development_cost = -0.45
 	local_unrest = -2
 }
 
@@ -35519,7 +35519,7 @@ L62_hunters_of_the_seas = {
 
 L62_opulent_island = {
 	province_trade_power_value = 15
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 }
 
 L62_encouraged_harimari_migration = {
@@ -35628,7 +35628,7 @@ L62_minor_slave_shortage_upgraded = {
 }
 
 L62_slave_workforce = {
-	development_cost = -0.1
+	development_cost = -0.05
 	build_cost = -0.1
 }
 
@@ -35686,7 +35686,7 @@ raithtall_cleansing_rot = {
 raithtall_golden_acres = {
 	local_prosperity_growth = 1
 	local_monthly_devastation = -0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 raithtall_disciplined = {
@@ -35827,7 +35827,7 @@ S53_understanding_amilak = {
 S53_emerald_celling = {
 	local_great_project_upgrade_cost = -0.5
 	local_great_project_upgrade_time = -0.33
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 S53_new_tricks = {
@@ -35839,7 +35839,7 @@ S53_new_arrivals = {
 }
 
 S53_children_of_beasts_fields_and_farmers = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.20
 	local_build_time = -0.20
 }
@@ -35938,13 +35938,13 @@ S53_administrative_husband_lvl1 = {
 S53_administrative_husband_lvl2 = {
 	adm_advisor_cost = -0.2
 	global_tax_modifier = 0.1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 S53_administrative_husband_lvl3 = {
 	adm_advisor_cost = -0.3
 	global_tax_modifier = 0.2
-	development_cost = -0.1
+	development_cost = -0.05
 	global_trade_goods_size_modifier = 0.025
 }
 
@@ -35986,7 +35986,7 @@ A95_pro_adean = {
 	tolerance_heretic = -4
 }
 A95_rebuild_esmaraine = { #temporary
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_missionary_strength = 0.05
 	local_build_cost = -0.2
 }
@@ -36121,16 +36121,16 @@ khadisrapur_pirvandi_estate = {
 	envoy_travel_time = -0.25
 }
 trade_escort_missions_mod = {
-	local_defender_dice_roll_bonus = 1
-	local_development_cost = -0.1
+	local_garrison_size = 0.15
+	local_development_cost = -0.05
 	regiment_recruit_speed = -0.25
 }
 uppercastes_khedarid_architecture_mod_1 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_production_efficiency = 0.1
 }
 uppercastes_khedarid_architecture_mod_2 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	monthly_splendor = 0.2
 	local_defensiveness = 0.2
 }
@@ -36138,17 +36138,17 @@ middlecastes_khedarid_architecture_mod_1 = {
 	local_friendly_movement_speed = 0.25
 }
 middlecastes_khedarid_architecture_mod_2 = {
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_build_time = -0.15
 	local_friendly_movement_speed = 0.25
 }
 middlecastes_khedarid_architecture_mod_3 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_friendly_movement_speed = 0.25
 }
 lowercastes_khedarid_architecture_mod_1 = {
 	tolerance_own = 0.5
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 lowercastes_khedarid_architecture_mod_2 = {
 	local_governing_cost = -0.15
@@ -36170,7 +36170,7 @@ khadisrapur_highlands_relocation = {
 	local_fort_maintenance_modifier = 0.25
 	local_defensiveness = 0.1
 	defensiveness = 0.1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 khadisrapur_heroes_guildhouse = {
 	possible_mil_policy = 1
@@ -36186,7 +36186,7 @@ khadisrapur_eradicate_tyranny = {
 	reduced_liberty_desire = 15
 }
 khadisrapur_never_again_mod = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 khadisrapur_redeemed = {
 	prestige_decay = -0.01
@@ -36271,24 +36271,24 @@ S57_tropical_cooling_lvl1 = {
 }
 S57_tropical_cooling_lvl2 = {
 	land_attrition = -0.15
-	development_cost = -0.05
+	development_cost = -0.025
 }
 S57_tropical_cooling_lvl3 = {
 	land_attrition = -0.20
-	development_cost = -0.10
+	development_cost = -0.05
 }
 S57_the_senidmot_holy_site = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	all_power_cost = -0.01
 }
 S57_the_leenshelok_holy_site = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	province_trade_power_modifier = 0.1
 	local_missionary_strength = -0.05
 }
 S57_the_emot_nepas_holy_site = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.1
 	local_missionary_strength = -0.05
 	monthly_church_power = 0.10
@@ -36438,7 +36438,7 @@ rezankand_jahers_duty_modifier = {
 }
 
 rezankand_founding_of_jaherdin_modifier = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_manpower_modifier = 0.25
 	local_governing_cost = -0.25
 }
@@ -36577,12 +36577,12 @@ rezankand_light_matrix_supply_upgraded = {
 }
 
 rezankand_light_matrix_logistic = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.05
 }
 
 rezankand_light_matrix_logistic_upgraded = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 
@@ -36864,7 +36864,7 @@ A49_a_new_home = {
 	manpower_recovery_speed = 0.2
 }
 A49_human_resurgence = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 A49_axatala = {
 	global_manpower_modifier = 0.25
@@ -36893,18 +36893,18 @@ A49_depletion_of_khenak_wyvern = {
 	local_build_time = -0.15
 	trade_goods_size = -1
 	local_unrest = -2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 A49_makeshift_hatchery = {
 	trade_goods_size = -1
 	local_unrest = 2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 A49_wyvern_farm = {
 	trade_goods_size = 2
 	trade_value_modifier = 0.5
 	local_unrest = 3
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 A49_artificer_barracks = {
 	trade_goods_size = 3
@@ -36918,13 +36918,13 @@ A49_hogzhaad_slaughterhouses = {
 	trade_value_modifier = 1.5
 	local_garrison_size = 0.5
 	local_governing_cost = -0.5
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 A49_hogzhaad_university = {
 	trade_goods_size = 8
 	trade_value_modifier = 2
 	local_governing_cost = -0.75
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 	artificers_capacity = 10
 	yearly_innovativeness = 0.1
 }
@@ -36932,13 +36932,13 @@ A49_mechanised_infrastructure_wyvern_farm = {
 	allowed_num_of_buildings = 1
 }
 A49_wyvern_dominion_mountain = {
-	local_development_cost = -0.175
+	local_development_cost = -0.0875
 }
 A49_wyvern_dominion_hills = {
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 }
 A49_wyvern_dominion_highlands = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 #################
@@ -37000,7 +37000,7 @@ yuanszi_broken_walls = {
 	local_defensiveness = -0.25
 }
 yuanszi_heart_palpitations = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	expand_infrastructure_cost_modifier = -0.25
 }
 yuanszi_acres_skin = {
@@ -37065,7 +37065,7 @@ yuanszi_smiling_faces = {
 }
 yuanszi_prosperity_faithful_mod = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 yuanszi_heart_alight = {
 	trade_value_modifier = 0.1
@@ -37080,7 +37080,7 @@ yuanszi_lie_wait = {
 	drill_gain_modifier = 1
 	army_tradition_decay = -0.05
 	prestige_decay = -0.05
-	development_cost = -0.1
+	development_cost = -0.05
 }
 yuanszi_mad_dash = {
 	stability_cost_to_declare_war = -4
@@ -37173,7 +37173,7 @@ yuanszi_bonus_trade_range = {
 	improve_relation_modifier = 0.2
 }
 yuanszi_ubercorrupt_temple = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	church_power_modifier = 0.2
 }
 
@@ -37212,11 +37212,11 @@ L96_reborn = {
 	development_cost_in_primary_culture = -0.1
 }
 L96_rebirth_of_irikin = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_great_project_upgrade_cost = -0.20
 }
 L96_the_irikin_spire = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 L96_sahra_glades = {
 	local_build_cost = -0.5
@@ -37412,7 +37412,7 @@ uesrennu_hc_swarm = {
 	land_morale = 0.05
 }
 uesrennu_on_swarm = {
-	development_cost = -0.05
+	development_cost = -0.025
 	production_efficiency = 0.1
 }
 uesrennu_sated_swarm = {
@@ -37431,7 +37431,7 @@ uesrennu_urban_pack = {
 	local_governing_cost = -0.25
 }
 uesrennu_new_packs = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 uesrennu_lacks_queens = {
 	local_development_cost = 0.05
@@ -37474,11 +37474,11 @@ khasa_summoned_storm = {
 	local_friendly_movement_speed = -0.15
 }
 khasa_fertile_soil_big = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	trade_goods_size = 0.5
 }
 khasa_fertile_soil_small = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 0.5
 }
 khasa_stormy_seas = {
@@ -37522,16 +37522,16 @@ I27_trusted_ceanna_mod = {
 
 # Ciranmyna monument
 I27_birthplace_of_the_deepwoods_renaissance_0 = { 
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 I27_birthplace_of_the_deepwoods_renaissance_1 = { 
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 I27_birthplace_of_the_deepwoods_renaissance_2 = { 
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 I27_birthplace_of_the_deepwoods_renaissance_3 = { 
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 }
 
 ## Temporary mods
@@ -37627,7 +37627,7 @@ I27_well_fed_hawks_upgraded_mod = {
 }
 
 frozenmaw_cult_gentle_dawn = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 frozenmaw_alenic_consolidation = {
@@ -37636,7 +37636,7 @@ frozenmaw_alenic_consolidation = {
 }
 
 frozenmaw_veterans_of_the_graytide = {
-	development_cost = -0.10
+	development_cost = -0.05
 }
 
 frozenmaw_raiding_base = {
@@ -37657,7 +37657,7 @@ frozenmaw_eastward_expansion = {
 
 frozenmaw_tarug = {
 	local_defensiveness = 0.10
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_build_cost = -0.25
 	province_trade_power_value = 5
 	trade_goods_size = 0.2
@@ -37878,11 +37878,11 @@ cursed_howl_fences_mended = {
 	yearly_absolutism = 2
 }
 333_tribal_naga_home = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 333_home_of_past_empires = {
 	local_governing_cost = -0.5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 333_arkise_legacy = {
 	global_colonial_growth = 50
@@ -37899,7 +37899,7 @@ cursed_howl_fences_mended = {
 333_thraxis_observatory_v2 = {
 	technology_cost = -0.05
 	trade_value = 5
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 khatalashya_araizary_support_modifier = {
 	may_explore = yes
@@ -37922,10 +37922,10 @@ empire_333_of_souls = {
 	governing_capacity = 200
 }
 333_laws_of_the_nagas_modifier = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 333_surge_of_production = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 333_agradent_materials = {
 	build_cost = -0.3
@@ -37956,11 +37956,11 @@ empire_333_of_souls = {
 	culture_conversion_time = -0.5
 }
 333_tchoken_farm = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_build_cost = -0.25
 }
 333_ahzdara_legacy = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 space_colony_subject_debuffed = {
 	global_tax_income = -60
@@ -38435,7 +38435,7 @@ farranean_bonds_rulers = {
 
 farranean_farrani_vision = {
 	local_unrest = -2
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 farranean_silent_repose = {
@@ -38526,7 +38526,7 @@ chaqway_condor_bad = {
 chaqway_force_capital = {
 }
 chaqway_marriage_fair = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	province_trade_power_modifier = 0.25
 }
 chaqway_govreform = {
@@ -38582,21 +38582,21 @@ U10_scavenger_talons = {
 	movement_speed = 0.1
 }
 U10_pirate_free_haven = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	province_trade_power_value = 5
 }
 U10_rampant_piracy = {
 	province_trade_power_modifier = -0.5
 }
 U10_toxazg_akaz = {
-	local_development_cost = -0.55
+	local_development_cost = -0.275
 	local_defensiveness = 0.1
 	local_hostile_attrition = 1
 	trade_goods_size = 0.5	
 }
 U10_gigantic_statue_of_brrtekuh = {
 	republican_tradition = 0.3
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_tax_modifier = 0.1
 }
 
@@ -38927,7 +38927,7 @@ U10_promotion_cooldown = {
 
 }
 U10_affluent_reclaimation = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_monthly_devastation = -0.25
 }
 
@@ -39086,7 +39086,7 @@ pashaine_haless_expedition = {
 	spy_offence = 0.1
 }
 pashaine_urban_development = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_governing_cost = -0.2
 }
 pashaine_supplying_the_guards = {
@@ -39121,13 +39121,13 @@ pashaine_businori_trade_expertise = {
 	center_of_trade_upgrade_cost = -0.5
 }
 pashaine_flames_feed_the_hearth = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 pashaine_mithril_bonus = {
 	prestige = 1
 }
 pashaine_industrial_growth = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 pashaine_foundry_of_anbennar = {
 	trade_goods_size = 3
@@ -39164,10 +39164,10 @@ pashaine_economic_hegemon_half = {
 	governing_capacity_modifier = 0.10
 }
 pashaine_baths_of_verinus_tier_2_mod = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 pashaine_baths_of_verinus_tier_3_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 aegis_of_the_state_mod = {
 	yearly_revolutionary_zeal = 1
@@ -39218,7 +39218,7 @@ J81_rattalai_workshops = {
 }
 
 J81_heart_of_the_rakulacan = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_tax_modifier = 0.15
 	local_production_efficiency = 0.15
 }
@@ -39246,7 +39246,7 @@ J81_rakulacan_tyranny = {
 }
 
 J81_heart_of_tyranny = {
-	local_development_cost = -0.33
+	local_development_cost = -0.165
 	local_tax_modifier = 0.33
 	trade_goods_size_modifier = 0.15
 	local_manpower_modifier = 1
@@ -39292,7 +39292,7 @@ S15_revenge_by_our_own_hands = {
 }
 
 S15_restoration_of_the_crater_city = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.1
 }
 
@@ -39325,7 +39325,7 @@ S15_enforced_khateshala = {
 }
 
 S15_coastal_city = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.1
 	ship_recruit_speed = -0.5
 	allowed_marine_fraction = 0.05
@@ -39342,7 +39342,7 @@ S15_halfling_legitimisation = {
 S15_resplendent_crater_city = {
 	prestige = 0.5
 	local_build_cost = -0.3
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	ship_recruit_speed = -0.5
 	allowed_marine_fraction = 0.1
 }
@@ -39463,7 +39463,7 @@ S15_aquaculture_fish_under_construction = {
 }
 
 S15_aquaculture_improvement = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	picture = "aquaculture_button"
 }
 
@@ -39513,7 +39513,7 @@ S15_pearl_exports = {
 }
 
 S15_early_karshyrian_development = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_great_project_upgrade_cost = -0.25
 }
 
@@ -39589,7 +39589,7 @@ S15_the_prosperous_isle = {
 }
 
 S15_gratitude_of_the_fahvanosy = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 S15_seabound_centre = {
@@ -39623,7 +39623,7 @@ S15_ravelian_liberty_desire = {
 }
 
 S15_karshyrian_investment = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_great_project_upgrade_cost = -0.5
 }
 
@@ -39697,7 +39697,7 @@ xiaken_temple_grounds_mod = {
 	local_manpower_modifier = 0.15
 }
 xiaken_bathed_chi_mod = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 #
 recently_was_force_converted = {
@@ -39844,7 +39844,7 @@ L68_capital_sail_cooldown = {
 L68_the_first_seat = {
 	local_governing_cost = -1 
 	min_local_autonomy = -100 
-	local_development_cost = -0.333
+	local_development_cost = -0.1665
 }
 
 L68_to_move_like_one = {
@@ -39865,13 +39865,13 @@ L68_khair_of_kunolo = {
 }
 
 L68_on_foundations_of_lessers_our_own_mistakes = {
-	local_development_cost = -0.2 
+	local_development_cost = -0.1 
 	local_defensiveness = 0.05 
 	allowed_num_of_buildings = 1 
 }
 
 L68_on_foundation_of_lessers_the_330th = {
-	local_development_cost = -0.2 
+	local_development_cost = -0.1 
 	local_defensiveness = 0.05
 	supply_limit = 7 
 }
@@ -39882,7 +39882,7 @@ L68_emperors_of_arskite = {
 }
 
 L68_free_from_snakes = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_production_efficiency = 0.15
 	local_manpower_modifier = 0.20
 }
@@ -39927,7 +39927,7 @@ L68_their_duty = {
 }
 
 L68_on_foundations_of_lessers_glass_and_coral = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	trade_goods_size_modifier = 0.25
 	trade_value_modifier = 1
 }
@@ -39944,7 +39944,7 @@ L68_the_only_empire = {
 }
 
 L68_on_foundations_of_lessers_beehive_slums = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 	local_defensiveness = 0.10
 	local_unrest = 1
 	local_sailors = 250
@@ -40715,7 +40715,7 @@ R36_friends_abroad_mod = {
 }
 
 R36_porcelain_city_upgrade_1 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 R36_cleansing_the_heart_mod = {
@@ -40765,7 +40765,7 @@ R36_the_elephant_lords_mod = {
 }
 
 R36_porcelain_city_upgrade_3 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 1
 	local_production_efficiency = 0.15
 }
@@ -40826,7 +40826,7 @@ R36_once_a_prison_now_a_home_mod = {
 }
 
 R36_kharunyanas_favorite_place_mod = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	fort_level = 1
 	institution_growth = 3.6
 	local_build_cost = -0.1
@@ -40885,102 +40885,102 @@ R36_a_quiet_day_by_the_river_mod = {
 
 R36_fish_buff_prov_1 = {
 	local_defensiveness = 0.01
-	local_development_cost = -0.01
+	local_development_cost = -0.005
 }
 
 R36_fish_buff_prov_2 = {
 	local_defensiveness = 0.02
-	local_development_cost = -0.02
+	local_development_cost = -0.01
 }
 
 R36_fish_buff_prov_3 = {
 	local_defensiveness = 0.03
-	local_development_cost = -0.03
+	local_development_cost = -0.015
 }
 
 R36_fish_buff_prov_4 = {
 	local_defensiveness = 0.04
-	local_development_cost = -0.04
+	local_development_cost = -0.02
 }
 
 R36_fish_buff_prov_5 = {
 	local_defensiveness = 0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 R36_fish_buff_prov_6 = {
 	local_defensiveness = 0.06
-	local_development_cost = -0.06
+	local_development_cost = -0.03
 }
 
 R36_fish_buff_prov_7 = {
 	local_defensiveness = 0.07
-	local_development_cost = -0.07
+	local_development_cost = -0.035
 }
 
 R36_fish_buff_prov_8 = {
 	local_defensiveness = 0.08
-	local_development_cost = -0.08
+	local_development_cost = -0.04
 }
 
 R36_fish_buff_prov_9 = {
 	local_defensiveness = 0.09
-	local_development_cost = -0.09
+	local_development_cost = -0.045
 }
 
 R36_fish_buff_prov_10 = {
 	local_defensiveness = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 R36_fish_buff_prov_11 = {
 	local_defensiveness = 0.11
-	local_development_cost = -0.11
+	local_development_cost = -0.055
 }
 
 R36_fish_buff_prov_12 = {
 	local_defensiveness = 0.12
-	local_development_cost = -0.12
+	local_development_cost = -0.06
 }
 
 R36_fish_buff_prov_13 = {
 	local_defensiveness = 0.13
-	local_development_cost = -0.13
+	local_development_cost = -0.065
 }
 
 R36_fish_buff_prov_14 = {
 	local_defensiveness = 0.14
-	local_development_cost = -0.14
+	local_development_cost = -0.07
 }
 
 R36_fish_buff_prov_15 = {
 	local_defensiveness = 0.15
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 R36_fish_buff_prov_16 = {
 	local_defensiveness = 0.16
-	local_development_cost = -0.16
+	local_development_cost = -0.08
 }
 
 R36_fish_buff_prov_17 = {
 	local_defensiveness = 0.17
-	local_development_cost = -0.17
+	local_development_cost = -0.085
 }
 
 R36_fish_buff_prov_18 = {
 	local_defensiveness = 0.18
-	local_development_cost = -0.18
+	local_development_cost = -0.09
 }
 
 R36_fish_buff_prov_19 = {
 	local_defensiveness = 0.19
-	local_development_cost = -0.19
+	local_development_cost = -0.095
 }
 
 R36_fish_buff_prov_20 = {
 	local_defensiveness = 0.20
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 R36_fish_buff_1 = {
@@ -41216,7 +41216,7 @@ H39_abolitionist_screeds = {
 }
 
 H39_the_pacified_isle = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 H39_pacified_colonial_nation = {
@@ -41306,7 +41306,7 @@ reveria_gnomish_navy = {
 }
 
 reveria_gnomish_enterprises = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 reveria_gnomish_cannons = {
@@ -41349,7 +41349,7 @@ reveria_crown = {
 }
 
 reveria_preparing_new_capital = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size_modifier = -0.2
 }
 
@@ -41359,7 +41359,7 @@ reveria_mass_exodus = {
 }
 
 reveria_developing_countryside = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 reveria_developed_countryside = {
@@ -41433,7 +41433,7 @@ reveria_defended_the_dragon_coast = {
 }
 
 reveria_countryside_development = {
-	local_development_cost = -0.20
+	local_development_cost = -0.10
 }
 
 reveria_reaver_capital = {
@@ -41481,7 +41481,7 @@ reveria_slayer_of_the_dragon = {
 }
 
 reveria_dragon_coast_no_longer = {
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 reveria_reaver_settlement = {
@@ -41701,7 +41701,7 @@ zena_nyanza_market_level_four = {
 	province_trade_power_modifier = 0.45
 	ship_recruit_speed = -0.2
 	local_governing_cost = -0.1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_build_time = -0.1
 	global_colonial_growth = 15
 	picture = "zena_nyanza_market"
@@ -41735,7 +41735,7 @@ zena_medakas_exceptional_treasures_level_three = {
 	local_monthly_devastation = -0.3
 	local_unrest = -1.5
 	local_institution_spread = 0.125
-	local_development_cost = -0.125
+	local_development_cost = -0.0625
 	religious_unity = 0.1
 	picture = "zena_sarhal_sunshine_manor_statue"
 }
@@ -41743,7 +41743,7 @@ zena_medakas_exceptional_treasures_level_four = {
 	local_monthly_devastation = -0.4
 	local_unrest = -2.5
 	local_institution_spread = 0.25
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_fort_maintenance_modifier = -0.2
 	religious_unity = 0.25
 	picture = "zena_sarhal_sunshine_manor_statue"
@@ -41841,18 +41841,18 @@ zena_effelai_forward_base = {
 zena_chosen_not_alone_max = {
 	global_trade_goods_size_modifier = 0.1
 	discipline = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 	idea_cost = -0.1
 }
 zena_chosen_not_alone_four = {
 	global_trade_goods_size_modifier = 0.1
 	discipline = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 }
 zena_chosen_not_alone_three = {
  	global_trade_goods_size_modifier = 0.1
 	discipline = 0.05
-	development_cost = -0.05
+	development_cost = -0.025
 }
 zena_chosen_not_alone_two = {
  	global_trade_goods_size_modifier = 0.05
@@ -42031,16 +42031,16 @@ zena_varghund_upgraded_marquee = {
 	picture = "zena_varghund_base"
 }
 zena_drakon_province = {
-	local_development_cost = -0.005
+	local_development_cost = -0.0025
 	province_trade_power_value = 0.02
 	picture = "zena_drakon_base"
 }
 zena_drakon_marquee = {
-	development_cost = -0.05
+	development_cost = -0.025
 	picture = "zena_drakon_base"
 }
 zena_drakon_upgraded_marquee = {
-	development_cost = -0.05
+	development_cost = -0.025
 	mages_estate_experience_mod = 0.05
 	artificers_research_time = -0.05
 	picture = "zena_drakon_base"
@@ -42116,7 +42116,7 @@ zena_kobold_traps_lvl_4 = {
 	local_fort_maintenance_modifier = -0.5
 	local_defensiveness = 0.6
 	local_hostile_attrition = 2
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	province_trade_power_value = 5
 	local_governing_cost_increase = 10
 }
@@ -42197,7 +42197,7 @@ S61_new_mengamsipe = {
 
 S61_nahezisemzi = {
 	trade_goods_size = 1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 S61_legacy_of_the_governate = {
@@ -42353,7 +42353,7 @@ B54_pmod_esthil_academy_of_magic = {
 	mages_monthly_experience = 1 
 	mages_loyalty_modifier = 0.05
 }
-B54_pmod_within_white_walls = { local_development_cost = -0.1 }
+B54_pmod_within_white_walls = { local_development_cost = -0.05 }
 B54_pmod_the_black_sepulcher = {
 	necromancy_experience_mod = 0.25
 	allowed_num_of_manufactories = 1
@@ -42420,13 +42420,13 @@ B54_cmod_necronomics_aid_construction = {
 
 # Province mods
 B54_pmod_necronomics_aid_development_1 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 B54_pmod_necronomics_aid_development_2 = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 B54_pmod_necronomics_aid_development_3 = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 # Deadmines and Reapfields mods
@@ -42581,11 +42581,11 @@ B27_werewolf_bound = {
 }
 B27_werewolf_convocation = {
 	missionaries = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 B27_home_of_the_pious = {
 	tribal_development_growth = 0.2
-	development_cost = -0.2
+	development_cost = -0.1
 }
 B27_corpse_of_dookan = {
 	land_morale = 0.1
@@ -42677,7 +42677,7 @@ B27_werewolf_army = {
 }
 B27_werewolf_exodus = {
 	province_trade_power_value = 0.02
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_monthly_devastation = 0.2
 }
 #Black Herd
@@ -42947,7 +42947,7 @@ tsukqiao_by_all_means = {
 
 tsukqiao_favor_of_the_order = {
 	local_unrest = -1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 tsukqiao_indebted_to_the_oni = {
@@ -42989,7 +42989,7 @@ tsukqiao_disaster_cooldown = {
 
 tsukqiao_imperial_quarters = {
 	governing_capacity = 100
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	eunuchs_anb_influence_modifier = 0.05
 }
 
@@ -43148,11 +43148,11 @@ tsukqiao_the_new_sri_baginda = {
 }
 
 tsukqiao_mountain_architecture_mountains = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 tsukqiao_mountain_architecture_hills = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 tsukqiao_the_return_to_emgolu = {
@@ -43162,7 +43162,7 @@ tsukqiao_the_return_to_emgolu = {
 }
 
 tsukqiao_xiongxiap_headquarters = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	province_trade_power_modifier = 0.15
 	same_culture_advisor_cost = -0.10
 }
@@ -43181,7 +43181,7 @@ tsukqiao_under_renovation = {
 tsukqiao_harpy_city_rule = {
 	picture = "harpy_roost"
 	min_local_autonomy = +10
-    local_development_cost = -0.2
+    local_development_cost = -0.1
 	governing_capacity_modifier = 0.05
 	eunuchs_anb_influence_modifier = -0.10
 }
@@ -43189,21 +43189,21 @@ tsukqiao_harpy_city_rule = {
 tsukqiao_harpy_city_mil = {
 	picture = "harpy_roost"
 	min_local_autonomy = +10
-    local_development_cost = -0.2
+    local_development_cost = -0.1
 	siege_ability = 0.10
 	eunuchs_anb_influence_modifier = -0.10
 }
 
 tsukqiao_lights_of_the_mountain = {
 	trade_goods_size_modifier = 0.05
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_prosperity_growth = 1
 	local_monthly_devastation = -0.05
 }
 
 tsukqiao_golden_shine_of_the_hills = {
 	trade_goods_size_modifier = 0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_prosperity_growth = 2
 	local_monthly_devastation = -0.1
 	allowed_num_of_buildings = 1	
@@ -43336,7 +43336,7 @@ H14_wilted_flower = {
 	transmutation_experience_mod = 0.1
 }
 H14_detritus_farms = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	church_power_modifier = 0.025
 	trade_goods_size_modifier = -0.15
 }
@@ -43377,7 +43377,7 @@ H14_end_false_visions = {
 	movement_speed = 0.20
 }
 H14_urban_reshaping = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 H14_wayward_stars = {
 	tolerance_own = 2
@@ -43471,7 +43471,7 @@ H14_inner_warmth = {
 	local_colonial_growth = 10
 }
 H14_aglow = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	supply_limit_modifier = 0.2
 	allowed_num_of_buildings = 1
 }
@@ -43491,7 +43491,7 @@ hyti_dreamer_mod = {
 	yearly_innovativeness = 0.1
 }
 hyti_bonker_mod = {
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 }
 hyti_warmongering_mod = {
 	global_manpower_modifier = 0.2
@@ -43597,7 +43597,7 @@ hyti_civil_engineer = {
 }
 hyti_best_hold = {
 	local_build_time = -0.2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 hyti_sad_hold = {
 	local_development_cost = 0.1
@@ -43641,7 +43641,7 @@ B43_pride_of_the_homeland = {
 B43_goblinic_school_of_chivalry = {
 	local_defensiveness = 0.25
 	local_fort_maintenance_modifier = -0.35
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	global_tax_income = 12
 }
 
@@ -43915,21 +43915,21 @@ F80_pmod_offset_fp_penalties = {
 	min_local_autonomy = -100
 }
 F80_pmod_western_migration_fledgling_boost = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 F80_pmod_western_migration_flourishing_boost = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 F80_pmod_western_migration_harpy_hills = {
 	local_development_cost = 0.1
 }
 F80_pmod_lifting_together = {
 	local_build_cost = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 F80_pmod_lifting_together_improved = {
 	local_build_cost = -0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 F80_pmod_lifting_together_great_project = {
 	local_great_project_upgrade_cost = -0.25
@@ -43997,7 +43997,7 @@ L80_the_true_unifier = {
 }
 
 L80_dream_of_adzalan = {
-	development_cost = -0.1
+	development_cost = -0.05
 	tolerance_own = 2
 }
 
@@ -44214,7 +44214,7 @@ B42_united_goblins_tribal = {
 }
 
 B42_united_goblins_reformed = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 B42_chivalric_outsourcing = {
@@ -44282,7 +44282,7 @@ B42_our_own_gold = {
 }
 B42_pilgrimage_site = {
 	local_tax_modifier = 0.2
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 B42_free_order = {
@@ -44330,7 +44330,7 @@ zerat_you_suck = {
 }
 
 zerat_emperor_return = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 }
 
@@ -44422,7 +44422,7 @@ zerat_the_gamyi_reclamation = {
 }
 
 zerat_the_staple_port = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	province_trade_power_modifier = 0.2
 }
 
@@ -44433,12 +44433,12 @@ zerat_river_roads = {
 
 zerat_reclaimed_the_spire = {
 	local_great_project_upgrade_cost = -0.25
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 zerat_centre_of_the_east = {
 	trade_goods_size = 1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 anzara_march_modifier = {
@@ -44558,7 +44558,7 @@ zerat_shalazar_capital_region_mod = {
 }
 
 zerat_triplet_capital = {
-	local_development_cost = -0.35
+	local_development_cost = -0.175
 	local_build_cost = -0.2
 	local_manpower_modifier = 0.25
 	trade_goods_size = 1
@@ -44601,7 +44601,7 @@ zerat_the_wealth_of_seas = {
 }
 
 zerat_mastery_of_jungle = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 zerat_shalazar_prestige_gp_build = {
@@ -44729,7 +44729,7 @@ A80_red_roses_and_yellow_tulips = {
 
 A80_something_ravenous = {
 	attrition = -2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_production_efficiency = 0.1
 }
 
@@ -44751,7 +44751,7 @@ A80_loyalty_to_the_crown_mod_2 = {
 }
 
 A80_lencenor_over_hierarchy_1 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 A80_lencenor_over_hierarchy_2 = {

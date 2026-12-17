@@ -13,12 +13,12 @@ fp_fauna_rock_crab_novice = {
 }
 
 fp_fauna_bloody_wool = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_unrest = 2
 }
 
 fp_fauna_cozy_wool = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 fp_fauna_headless_hyena = {

@@ -1,7 +1,7 @@
 # Jinqiu election modifiers
 jinqiu_zhuying_chancellor = {
 	production_efficiency = 0.1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 jinqiu_wandaoji_chancellor = {

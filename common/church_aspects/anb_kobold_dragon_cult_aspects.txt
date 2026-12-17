@@ -381,7 +381,7 @@ purple_dragon_1_base= {
 	}
 	monarch_power = adm
 	modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 	}
 	ai_will_do = {
 		factor = 15
@@ -1771,7 +1771,7 @@ purple_dragon_1_upgraded= {
 	}
     monarch_power = adm
     modifier = {
-		development_cost = -0.05
+		development_cost = -0.025
 		artillery_cost = -0.1
     }
     ai_will_do = {

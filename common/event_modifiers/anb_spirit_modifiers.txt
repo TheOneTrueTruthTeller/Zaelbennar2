@@ -172,7 +172,7 @@ spirits_blue_mist = {
 }
 
 spirits_red_mist = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	trade_goods_size_modifier = 0.2
 	local_unrest = -4
 }
@@ -346,7 +346,7 @@ spirits_baku_nightmares	= {
 }
 
 spirits_kirin_rain = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	local_production_efficiency = 0.2
 	local_prosperity_growth = 0.5
 }
@@ -358,7 +358,7 @@ spirits_kirin_storm	= {
 }
 
 spirits_wului_plenty = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_goods_size = 1
 	local_prosperity_growth = 1
 }
@@ -600,7 +600,7 @@ cinulau_suppressed_modifier = {
 
 lupulan_suppressed_modifier = {
 	legitimacy = 0.15
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 
 dhenbasana_suppressed_modifier = {
@@ -678,7 +678,7 @@ cinulau_scoured_modifier = {
 
 lupulan_scoured_modifier = {
 	legitimacy = 0.15
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 
 dhenbasana_scoured_modifier = {
@@ -726,7 +726,7 @@ hokuma_recovery_mana_drain = {
 
 kharunyana_prosperity = {
 	trade_value_modifier = 0.1
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 sponsor_festivals_rending = {

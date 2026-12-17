@@ -105,7 +105,7 @@ S45_poisoned_hearts = {
 
 S45_acquired_glassmakers = {
     trade_goods_size = 2
-    local_development_cost = -0.1
+    local_development_cost = -0.05
 }
 
 S45_mercenary_chapter = {

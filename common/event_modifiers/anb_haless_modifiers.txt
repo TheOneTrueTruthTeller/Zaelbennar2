@@ -302,14 +302,14 @@ haless_purge_injustice = {
 haless_poetry_cooldown = {}
 haless_fields_cooldown = {}
 haless_reclamation_settlement = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_autonomy = 0.05
 }
 haless_reclamation_suppressed = {
 	local_unrest = 2
 }
 haless_formal_reclamation = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 haless_martial_society = {
 	infantry_power = 0.1

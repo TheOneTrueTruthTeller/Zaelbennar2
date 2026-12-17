@@ -420,7 +420,7 @@ artist = {
 			}
 		}
 		modifier = {
-			development_cost = -0.05
+			development_cost = -0.025
 			build_cost = -0.05
 		}
 	}
@@ -440,7 +440,7 @@ artist = {
 			}
 		}
 		modifier = {
-			development_cost = -0.05
+			development_cost = -0.025
 			build_cost = -0.05
 		}
 	}
@@ -2819,7 +2819,8 @@ court_mage = {
 	}
 	
 	# Bonus
-	all_power_cost = -0.025
+	mages_estate_experience_mod = 0.1
+	mages_ruler_experience_mod = 0.1
 	
 	skill_scaled_modifier = {
 		trigger = {

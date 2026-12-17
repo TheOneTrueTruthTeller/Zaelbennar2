@@ -35,7 +35,7 @@ lilac_wars_old_ways = {
 	army_tradition = 1
 }
 lilac_wars_farms_fields = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 lilac_wars_defend_this = {
 	land_morale = 0.05

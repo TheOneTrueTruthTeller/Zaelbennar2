@@ -23,7 +23,7 @@ dadv_growing_economy = {
 	build_cost = -0.1
 }
 dadv_growing_population = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 dadv_childrens_of_the_dwarovar = {
 }
@@ -89,15 +89,15 @@ krak_icecraft_equipment_6 = {
 }
 krak_icecraft_drills_1 = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.025
+	local_development_cost = -0.0125
 }
 krak_icecraft_drills_2 = {
 	local_production_efficiency = 0.15
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 krak_icecraft_drills_3 = {
 	local_production_efficiency = 0.2
-	local_development_cost = -0.075
+	local_development_cost = -0.0375
 }
 krak_icefield = {
 	local_hostile_attrition = 2
@@ -142,7 +142,7 @@ krak_midjurdr_2 = {
 	local_defensiveness = 0.25
 }
 krak_midjurdr_3 = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	stability_cost_modifier = 0.1
 }
 krak_thundersteel = {
@@ -174,7 +174,7 @@ krak_building_cost = {
 	local_build_cost = -0.1
 }
 krak_anvil_mines = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_governing_cost = -0.25
 	trade_goods_size = 0.5
 }
@@ -211,7 +211,7 @@ krak_stone_watchers = {
 krak_kar_durghoir = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	local_garrison_size = 0.25
 }
 krak_road_building = {
@@ -222,14 +222,14 @@ krak_basic_road = {
 	supply_limit = 10
 }
 krak_repaired_irrigation = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 krak_ice_steel_foundations = {
 	local_build_cost = 0.5
 }
 krak_arctic_development = {
 	allowed_num_of_buildings = 1
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	supply_limit_modifier = 0.4
 }
 krak_quartz_empire = {
@@ -269,7 +269,7 @@ krak_nortumrod_road = {
 	supply_limit = 20
 }
 krak_lonely_mines_modifier = {
-	local_development_cost = -1
+	local_development_cost = -0.5
 	trade_goods_size_modifier = 0.1
 	local_manpower_modifier = -0.75
 }
@@ -340,7 +340,7 @@ ernatvir_advanced_alloys = {
 	build_cost = -0.1
 }
 ernatvir_transportation_boom_early = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 ernatvir_revitalized_economy = {
 	global_trade_goods_size_modifier = 0.1
@@ -461,14 +461,14 @@ verkalskomdihr_archive_knowledge = {
 	technology_cost = -0.1
 }
 verkalskomdihr_firearms_1 = {
-	infantry_fire = 0.10
+	infantry_power = 0.05
 }
 verkalskomdihr_firearms_2 = {
-	infantry_fire = 0.15
+	infantry_power = 0.75
 	infantry_cost = -0.10
 }
 verkalskomdihr_firearms_3 = {
-	infantry_fire = 0.30
+	infantry_power = 0.1
 	infantry_cost = -0.20
 }
 verkalskomdihr_ranger_training = {
@@ -503,7 +503,7 @@ verkalskomdihr_divenhal_gem = {
 	trade_value_modifier = 0.2
 }
 verkalskomdihr_cleared_pathway = {
-	local_development_cost = -0.75
+	local_development_cost = -0.375
 	local_friendly_movement_speed = 0.25
 	local_hostile_movement_speed = 0.20
 }
@@ -563,7 +563,7 @@ verkalskomdihr_deepwoods_capital = {
 	governing_capacity = 100
 }
 verkalskomdihr_deepwoods_development = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 verkalskomdihr_trade_hub = {
 	province_trade_power_value = 15
@@ -608,7 +608,7 @@ verkalgulan_well_managed_treasury = {
 verkalgulan_reclaimed_hold = {
 	local_build_cost = -0.1
 	local_build_time = -0.1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 verkalgulan_rebuilt_hold = {
 	local_production_efficiency = 0.1
@@ -634,10 +634,10 @@ verkalgulan_the_hall_of_elders = {
 	republican_tradition = 0.1
 }
 verkalgulan_finding_the_vein = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 verkalgulan_public_infrastructure_benefits = {
-	development_cost = -0.15
+	development_cost = -0.075
 }
 verkalgulan_forward_fortifications = {
 	local_defensiveness = 0.2
@@ -682,7 +682,7 @@ I25_dreaming_mission = {
 	global_unrest = -0.5
 }
 I25_dreamed_development = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_time = -0.2
 }
 I25_goblin_conversion = {
@@ -700,7 +700,7 @@ I25_mage_tower_replica = {
 	local_unrest = 2
 }
 I25_mage_tower_replica_upgraded = {
-	all_power_cost = -0.1
+	all_power_cost = -0.05
 	technology_cost = 0.1
 	country_admin_power = -1
 	local_unrest = 5
@@ -712,7 +712,7 @@ I25_own_world = {
 	administrative_efficiency = 0.1
 }
 I25_meaning_of_life = {
-	all_power_cost = -0.42
+	all_power_cost = -0.22
 }
 I25_special_relic = {
 	global_unrest = -0.5
@@ -756,7 +756,7 @@ I25_monarch_awake = {
 	discipline = 0.05
 }
 I25_education = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 I25_architects_in_capital1 = {
 	local_defensiveness = 0.25
@@ -820,7 +820,7 @@ ramsteel_large_morale_buff = {
 	land_morale = 0.10
 }
 ramsteel_home_of_the_rangers_province = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_build_cost = -0.1
 	prestige = 1
 }
@@ -832,7 +832,7 @@ ramsteel_weapons_research_goods = {
 }
 ramsteel_ancestral_fields_buff = {
 	trade_goods_size = 1
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 	local_production_efficiency = 1
 }
 ramsteel_restart_production_goods = {
@@ -851,7 +851,7 @@ ramsteel_country_production = {
 	production_efficiency = 0.1
 }
 ramsteel_grazing_lands_dev = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 ramsteel_slaughter_unrest = {
 	global_unrest = -1
@@ -980,7 +980,7 @@ ramsteel_krakd_conquer = {
 ####Ovdal Kanzad###
 ###################
 ovdalkanzad_relighting_the_forge = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 ovdalkanzad_fueled_forge = {
 	trade_goods_size = 1
@@ -1015,7 +1015,7 @@ ovdalkanzad_amber_cannons_5 = {
 	backrow_artillery_damage = 0.2
 }
 ovdalkanzad_dwarovar_resettlement = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 ovdalkanzad_the_citadel_treasury = {
 	global_tax_income = 48
@@ -1030,12 +1030,12 @@ ovdalkanzad_the_seal = {
 	local_hostile_movement_speed = -0.25
 }
 ovdalkanzad_bountiful_roots = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = 0.2
 }
 ovdalkanzad_shrine_of_halann = {
 	tax_income = 12
-	development_cost = -0.1
+	development_cost = -0.05
 	local_missionary_strength = -0.05
 }
 ovdalkanzad_contact_with_rahen = {
@@ -1093,7 +1093,7 @@ amldihr_the_kronium_glove = {
 }
 amldihr_empire_of_many_capitals = {
 	prestige = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	build_cost = -0.1
 }
 amldihr_aul_dwarov_ambitions = {
@@ -1113,14 +1113,14 @@ amldihr_sapphire_hold = {
 ###################
 mithradum_resurgance = {
 	trade_goods_size = 1
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 mithradhum_new_code = {
 	reform_progress_growth = 0.25
 	same_culture_advisor_cost = -0.15
 }
 mithradum_prospecting = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_production_efficiency = -0.25
 }
 mithradhum_serving_vow = {
@@ -1155,7 +1155,7 @@ mithradhum_surplus = {
 }
 mithradum_mithril_town = {
 	local_defensiveness = 0.2
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_institution_spread = 0.5
 	local_governing_cost = -0.25
 }
@@ -1195,7 +1195,7 @@ mithradhum_plunder = {
 }
 mithradhum_safety = {
 	fort_maintenance_modifier = -0.2
-	development_cost = -0.2
+	development_cost = -0.1
 }
 mithradhum_shield = {
 	defensiveness = 0.20
@@ -1220,7 +1220,7 @@ mithradhum_strength = {
 	army_tradition_from_battle = 0.5
 }
 mithradhum_loyal = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	min_local_autonomy = -15
 	local_build_cost = -0.1
 }
@@ -1254,7 +1254,7 @@ lodhum_settler_bonus = {
 }
 lodhum_skomdihr_wooden_door_modifier = {
 	local_build_cost = -0.1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 lodhum_greentide_modifier = {
 	land_morale = 0.1
@@ -1416,7 +1416,7 @@ lodhum_gelkalis_heights = {
 lodhum_halfling_district = {
 	local_build_cost = 0.3
 	local_build_time = 0.1
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_autonomy = 0.05
 }
 lodhum_sorncell_funding = {
@@ -1427,7 +1427,7 @@ lodhum_sorncell_funding = {
 lodhum_wine_of_love = {
 	local_unrest = -3
 	local_tax_modifier = 0.2
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 lodhum_improving_relations = {
 	improve_relation_modifier = 0.2
@@ -1517,7 +1517,7 @@ khug_credible_state = {
 }
 khug_dwarovar_industry = {
 	production_efficiency = 0.10
-	development_cost = -0.05
+	development_cost = -0.025
 }
 khug_a_cannorian_hold = {
 	dip_tech_cost_modifier = -0.10
@@ -1709,7 +1709,7 @@ orldhum_the_chainyard = {
 }
 orldhum_platinum_deposits = {
 	trade_value_modifier = 0.5
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 orldhum_orldhumic_turrets = {
 	local_defensiveness = 0.15
@@ -1818,10 +1818,10 @@ seghdihr_fast_troops = {
 	movement_speed = 0.1
 }
 seghdihr_good_roads = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 seghdihr_strong_roots = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_defensiveness = 0.25
 }
 seghdihr_golem_sentries = {
@@ -1868,7 +1868,7 @@ seghdihr_final_push = {
 	global_colonial_growth = 20
 }
 seghdihr_syndicate_boost = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	trade_value_modifier = 0.1
 	land_forcelimit_modifier = 0.25
 }
@@ -1903,12 +1903,12 @@ seghdihr_nadim_benefits = {
 	caravan_power = 0.5
 }
 seghdihr_local_porcelain = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	global_unrest = -1
 }
 seghdihr_center_world_modifier = {
 	free_dip_policy = 1
-	development_cost = -0.1
+	development_cost = -0.05
 }
 seghdihr_force_cannons = {
 	artillery_power = 0.15
@@ -2028,7 +2028,7 @@ seghdihr_incursion_chaingrasper_loot = {
 	global_tax_income = 24
 	global_colonial_growth = 25
 	colonist_placement_chance = 0.05
-	development_cost = -0.1
+	development_cost = -0.05
 	discipline = 0.05
 	technology_cost = -0.1
 }
@@ -2198,7 +2198,7 @@ krakazol_borrowed_thumbs_payments = {
 	global_tax_income = 18
 }
 krakazol_prepared_land = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 krakazol_charge = {
 	land_morale = 0.1
@@ -2244,7 +2244,7 @@ krakazol_crazy_dwarves = {
 	diplomatic_reputation = -1
 }
 krakazol_crazy_dwarves_province = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_unrest = 10
 }
 krakazol_legendary_quest = {
@@ -2261,7 +2261,7 @@ krakazol_aleteor = {
 	trade_goods_size_modifier = 1
 	trade_value_modifier = 1
 	hostile_fleet_attrition = 10
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	land_morale = 0.1
 }
 krakazol_the_alebringer = {
@@ -2363,7 +2363,7 @@ krakazol_drinking_beard_perm = {
 krakazol_drinking_digging_perm = {
 	#dig_speed = 0.1
 	core_creation = -0.15
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 krakazol_drinking_heart_perm = {
 	army_tradition = 1
@@ -2518,17 +2518,17 @@ krakazol_drinking_digging_4 = {
 krakazol_drinking_digging_5 = {
 	#dig_speed = 0.08
 	core_creation = -0.1
-	development_cost = -0.025
+	development_cost = -0.0125
 }
 krakazol_drinking_digging_6 = {
 	#dig_speed = 0.1
 	core_creation = -0.125
-	development_cost = -0.05
+	development_cost = -0.025
 }
 krakazol_drinking_digging_7 = {
 	#dig_speed = 0.1
 	core_creation = -0.15
-	development_cost = -0.075
+	development_cost = -0.0375
 }
 #2
 krakazol_drinking_heart_1 = {
@@ -2905,7 +2905,7 @@ H72_orc_men_plentitude = {
 	global_manpower_modifier = 0.20
 }
 H72_residential_farm_layer = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 H72_temple_of_dookan = {
 	church_power_modifier = 0.15
@@ -3398,7 +3398,7 @@ railskulker_the_mushroom_monopoly = {
 	}
 	
 railskulker_looking_for_the_source = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.1
 	}
 	
@@ -3407,7 +3407,7 @@ railskulker_state_backed_food_security = {
 	}
 	
 railskulker_sharp_schedules = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_build_time = -0.1
 	local_friendly_movement_speed = 0.1
 	}
@@ -3421,7 +3421,7 @@ railskulker_seat_of_major_technocrat_councils = {
 	}
 	
 railskulker_sharper_schedules = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_time = -0.15
 	local_friendly_movement_speed = 0.15
 	}
@@ -3469,7 +3469,7 @@ railskulker_ancient_dwarven_arms = {
 	
 railskulker_empty_homes = {
 	local_build_cost = -0.15
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	}
 	
 railskulker_vale_subsidies = {
@@ -3502,7 +3502,7 @@ railskulker_council_debates_adm = {
 	}	
 	
 railskulker_home_of_the_administration = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_build_cost = -0.2
 	trade_goods_size = 0.5
 	}
@@ -3581,7 +3581,7 @@ greedy_grin_mountain_of_gold = {
 }
 
 greedy_grin_mysterious_seal = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 greedy_grin_cannon_schematics = {
@@ -3620,7 +3620,7 @@ greedy_grin_serpentbloom_cartels = {
 greedy_grin_vault_guard = {
 	local_defensiveness = 0.15
 	local_manpower = 0.5
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 greedy_grin_expanded_vault_guard = {
@@ -3628,26 +3628,26 @@ greedy_grin_expanded_vault_guard = {
 	max_attrition = 1
 	local_hostile_attrition = 1
 	local_manpower = 1.5
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 greedy_grin_small_coinvault = {
 	tax_income = 48
 	inflation_reduction = 0.05
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 greedy_grin_coinvault = {
 	tax_income = 72
 	inflation_reduction = 0.1
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 }
 
 greedy_grin_great_coinvault = {
 	tax_income = 144
 	inflation_reduction = 0.15
 	local_gold_depletion_chance_modifier = -1
-	local_development_cost = -0.9
+	local_development_cost = -0.45
 }
 
 #temporary province modifiers#
@@ -3863,7 +3863,7 @@ orlghelovar_expel_mages_after = {
 	development_cost = 0.10
 }
 orlghelovar_integrate_mages_after = {
-	development_cost = -0.10
+	development_cost = -0.05
 	all_power_cost = -0.025
 	technology_cost = -0.05
 	mages_loyalty_modifier = 0.10
@@ -3905,7 +3905,7 @@ orlghelovar_sapphire_glass = { #Glass value op.
 	prestige = 0.05
 }
 orlghelovar_early_medicine = {
-	development_cost = -0.10
+	development_cost = -0.05
 	manpower_recovery_speed = 0.10
 }
 orlghelovar_shatterproof_armor = {
@@ -3964,7 +3964,7 @@ shaz_stundification = {
 	build_cost = -0.1
 }
 shaz_aqatbar_wannabe_hold = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 shaz_evran_beat = {
@@ -4079,7 +4079,7 @@ shaz_varamhar_university_tech = {
 
 shaz_marble_ry_commercial_center = {
 	global_institution_spread = 0.10
-	local_development_cost = -0.10
+	local_development_cost = -0.05
 }
 
 shaz_marble_ry_mil_academy = {
@@ -4160,7 +4160,7 @@ shaz_integrate_opposition = {
 }
 
 shaz_integrate_opposition_province = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 shaz_akal_uak_cathedral = {
@@ -4168,7 +4168,7 @@ shaz_akal_uak_cathedral = {
 }
 
 shaz_akal_uak_magi = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	mages_loyalty_modifier = 0.1
 }
 
@@ -4186,7 +4186,7 @@ shaz_herd_free = {
 }
 
 shaz_gelkalis_herdlands_wonder = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 shaz_gelkalis_herdlands_province = {
@@ -4214,11 +4214,11 @@ shaz_for_peace = {
 
 shaz_marble_in_bulwar = {
 	local_production_efficiency = 0.1
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 }
 
 shaz_spread_ideas_province = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 shaz_spread_ideas = {
@@ -4305,7 +4305,7 @@ chaingrasper_upsetting_balance = {
 }
 
 chaingrasper_settling_hold = {
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 	local_build_time = -0.1
 }
 
@@ -4344,7 +4344,7 @@ chaingrasper_surface_raids = {
 }
 
 chaingrasper_influx_of_food = {
-	development_cost = -0.1
+	development_cost = -0.05
 	manpower_recovery_speed = 0.25
 }
 
@@ -4492,7 +4492,7 @@ chaingrasper_artificer_resistance = {
 
 chaingrasper_a_new_capital = {
 	local_build_time = -0.1
-	local_development_cost = -0.25
+	local_development_cost = -0.125
 }
 
 chaingrasper_artificers_curtailed = {
@@ -4596,7 +4596,7 @@ truedagger_blood_games = {
 truedagger_gate = {
 	local_defensiveness = 0.3
 	local_institution_spread = 0.25
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 truedagger_goblin_hegemony = {
 	legitimacy = 0.5
@@ -4674,7 +4674,7 @@ vazhatun_expedition_recruitment = {
 }
 
 vazhatun_recieving_madmen = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 vazhatun_research_stations = {
@@ -4760,7 +4760,7 @@ vazhatun_unknown_enemy = {
 
 vazhatun_interplanetary_inspiration = {
 	build_time = -0.15
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 vazhatun_hostile_work_environment = {
@@ -4991,7 +4991,7 @@ H89_platinum_jewelry = {
 }
 
 H89_dwarven_techniques = {
-	development_cost = -0.025
+	development_cost = -0.0125
 }
 
 H89_dwarven_weapons = {
@@ -5086,7 +5086,7 @@ H84_deadly_glare = {
 }
 
 H84_crown_usurped = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 }
 
@@ -5096,7 +5096,7 @@ H84_thronebroken = {
 }
 
 H84_influx_of_voolkaru = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_monthly_devastation = 0.08
 }
 
@@ -5118,12 +5118,12 @@ H84_govrabliggin = {
 }
 
 H84_shining_citizenry = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_institution_spread = 0.3
 }
 
 H84_flood_of_voolkaru = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 	local_monthly_devastation = 0.16
 }
 
@@ -5159,7 +5159,7 @@ H84_trollforged_alloys = {
 }
 
 H84_urbanized_caverns = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_production_efficiency = 0.1
 	trade_goods_size_modifier = 0.1
 }
@@ -5175,7 +5175,7 @@ H84_heap_of_the_highlords = {
 }
 
 H84_pillaged_platinum = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 	local_build_cost = -0.2
 }
 
@@ -5223,7 +5223,7 @@ H84_dragon_rails = {
 
 H84_the_pile = {
 	local_tax_modifier = 1
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 H84_undisputed_endlessly = {
@@ -5292,11 +5292,11 @@ H84_cunning_candidate_o = {
 }
 
 H84_genius_candidate = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 H84_genius_candidate_o = {
-	development_cost = -0.05
+	development_cost = -0.025
 	global_institution_spread = 0.25
 }
 
@@ -5319,11 +5319,11 @@ H84_mastermind_candidate_o = {
 }
 
 H84_clanfather_candidate = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 H84_clanfather_candidate_o = {
-	development_cost = -0.1
+	development_cost = -0.05
 	monthly_splendor = 2
 }
 
@@ -5469,7 +5469,7 @@ I98_slow_goblinomic_growth = {
 }
 
 I98_lesson_unlearned = {
-	development_cost = -0.15
+	development_cost = -0.075
 	global_trade_goods_size_modifier = 0.15
 	production_efficiency = 0.15
 	inflation_reduction = -0.25
@@ -5502,12 +5502,12 @@ I98_nuke_used = {
 }
 
 I98_catastrophizer_cave = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 I98_greenfolk_of_the_hills = {
 	production_efficiency = 0.15
-	development_cost = -0.15
+	development_cost = -0.075
 }
 
 I98_tidal_pool_experiments = {
@@ -5600,7 +5600,7 @@ I98_confounded_11 = {
 
 I98_stalactite_houses = {
 	allowed_num_of_buildings = 1
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 
 I98_experienced_demolitionists = {
@@ -6143,80 +6143,80 @@ gor_burad_basalt_rage_unleashed_10 = {
 
 # Steam Baron innovations
 gor_burad_irrigated_cave = {
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 	picture = "gor_burad_irrigated_cave"
 }
 
 gor_burad_defensive_1 = {
 	local_defensiveness = 0.1
 	local_hostile_attrition = 1
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	picture = "gor_burad_innovation_defensive"
 }
 gor_burad_defensive_2 = {
 	local_defensiveness = 0.2
 	local_hostile_attrition = 1
 	max_attrition = 1
-	local_development_cost = -0.7
+	local_development_cost = -0.35
 	picture = "gor_burad_innovation_defensive"
 }
 gor_burad_defensive_3 = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
 	max_attrition = 1
-	local_defender_dice_roll_bonus = 1
-	local_development_cost = -0.8
+	local_garrison_size = 0.15
+	local_development_cost = -0.4
 	picture = "gor_burad_innovation_defensive"
 }
 
 gor_burad_military_1 = {
 	local_manpower_modifier = 0.3
 	land_forcelimit	= 0.5
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	picture = "gor_burad_innovation_military"
 }
 gor_burad_military_2 = {
 	local_manpower_modifier = 0.6
 	land_forcelimit	= 1
-	local_development_cost = -0.7
+	local_development_cost = -0.35
 	picture = "gor_burad_innovation_military"
 }
 gor_burad_military_3 = {
 	local_manpower_modifier = 1
 	land_forcelimit	= 1.5
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 	picture = "gor_burad_innovation_military"
 }
 
 gor_burad_production_1 = {
 	trade_value_modifier = 0.2
 	local_production_efficiency = 0.2
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	picture = "gor_burad_innovation_production"
 }
 gor_burad_production_2 = {
 	trade_value_modifier = 0.4
 	local_production_efficiency = 0.4
-	local_development_cost = -0.7
+	local_development_cost = -0.35
 	picture = "gor_burad_innovation_production"
 }
 gor_burad_production_3 = {
 	trade_value_modifier = 0.6
 	local_production_efficiency = 0.6
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 	picture = "gor_burad_innovation_production"
 }
 
 gor_burad_administration_1 = {
 	local_build_cost = -0.1
 	local_build_time = -0.1
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	picture = "gor_burad_innovation_administration"	
 }
 gor_burad_administration_2 = {
 	local_build_cost = -0.15
 	local_build_time = -0.15
-	local_development_cost = -0.7
+	local_development_cost = -0.35
 	allowed_num_of_buildings = 1
 	allowed_num_of_manufactories = 1
 	picture = "gor_burad_innovation_administration"	
@@ -6224,7 +6224,7 @@ gor_burad_administration_2 = {
 gor_burad_administration_3 = {
 	local_build_cost = -0.2
 	local_build_time = -0.2
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 	allowed_num_of_buildings = 1
 	allowed_num_of_manufactories = 1
 	picture = "gor_burad_innovation_administration"	
@@ -6250,7 +6250,7 @@ gor_burad_defensive_hold_3 = {
 	local_defensiveness = 0.3
 	local_hostile_attrition = 1
 	max_attrition = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	picture = "gor_burad_innovation_defensive"
 }
 
@@ -6318,7 +6318,7 @@ gor_burad_military_area_buff = {
 }
 
 gor_burad_production_area_buff = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 gor_burad_administration_area_buff = {
@@ -6338,7 +6338,7 @@ gor_burad_military_hold_area_buff = {
 
 gor_burad_production_hold_area_buff = {
 	local_institution_spread = 0.5
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 gor_burad_administration_hold_area_buff = {
@@ -6372,7 +6372,7 @@ gor_burad_lava_river_3 = {
 
 # Section a
 gor_burad_fed_by_flamefungi = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 
 gor_burad_proto_flamefungi_farm = {
@@ -6382,7 +6382,7 @@ gor_burad_proto_flamefungi_farm = {
 }
 
 gor_burad_molten_core_basalt_building = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 gor_burad_proto_barony_offices = {
@@ -6602,7 +6602,7 @@ gor_vazumbrog_hybrid_bullet = {
 }
 
 gor_vazumbrog_sealed_and_secured = {
-	development_cost = -0.1
+	development_cost = -0.05
 	mercantilism_cost = -0.5
 }
 
@@ -6615,7 +6615,7 @@ gor_vazumbrog_dragonguard = {
 gor_vazumbrog_rapid_hold_expansion = {
 	local_build_cost = -0.5
 	local_build_time = -0.5
-	local_development_cost = -0.5
+	local_development_cost = -0.25
 }
 
 gor_vazumbrog_dragonslayer = {
@@ -6640,14 +6640,14 @@ gor_vazumbrog_worthy_successors = {
 }
 
 gor_vazumbrog_black_damestear_workshop = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	mages_loyalty_modifier = 0.05
 	trade_value_modifier = 0.15
 	picture = "black_damestear"
 }
 
 gor_vazumbrog_halanna_breath_vent = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	trade_goods_size = 3
 	global_missionary_strength = 0.01
 }
@@ -6743,12 +6743,12 @@ gor_vazumbrog_vault_duskgold_cache = {
 	local_tax_modifier = 10 # 1000%	increase
 }
 vault_hearthstone_engine_mod = {
-	local_development_cost = -0.80
+	local_development_cost = -0.40
 	trade_goods_size_modifier = 0.20
 	local_prosperity_growth = 5
 }
 vault_hearthstone_engine_mod_investigate = {
-	local_development_cost = -0.40
+	local_development_cost = -0.20
 	trade_goods_size_modifier = 0.10
 	local_prosperity_growth = 2.5
 }
@@ -6957,21 +6957,21 @@ gor_vazumbrog_army_golem_quality_12 = {
 
 #citadels
 gor_vazumbrog_citadel_bogig_vazumbrog_basic_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_basic_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.75
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_basic_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -6979,15 +6979,15 @@ gor_vazumbrog_citadel_bogig_vazumbrog_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_basic_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_basic_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -6995,7 +6995,7 @@ gor_vazumbrog_citadel_bogig_vazumbrog_basic_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_none = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7003,7 +7003,7 @@ gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_defensiveness = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1.25
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7011,7 +7011,7 @@ gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_attrition = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7020,16 +7020,16 @@ gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_counterattack = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_garrison = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7038,21 +7038,21 @@ gor_vazumbrog_citadel_bogig_vazumbrog_upgraded_garrison = {
 }
 
 gor_vazumbrog_citadel_mushroom_basic_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_basic_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.75
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_basic_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -7060,15 +7060,15 @@ gor_vazumbrog_citadel_mushroom_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_basic_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_basic_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -7076,7 +7076,7 @@ gor_vazumbrog_citadel_mushroom_basic_garrison = {
 	picture = "gor_vazumbrog_citadel"
 }
 gor_vazumbrog_citadel_mushroom_upgraded_none = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7084,7 +7084,7 @@ gor_vazumbrog_citadel_mushroom_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_upgraded_defensiveness = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1.25
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7092,7 +7092,7 @@ gor_vazumbrog_citadel_mushroom_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_upgraded_attrition = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7101,16 +7101,16 @@ gor_vazumbrog_citadel_mushroom_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_upgraded_counterattack = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_mushroom_upgraded_garrison = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7119,21 +7119,21 @@ gor_vazumbrog_citadel_mushroom_upgraded_garrison = {
 }
 
 gor_vazumbrog_citadel_bogig_ozumbrog_basic_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_basic_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.75
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_basic_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -7141,15 +7141,15 @@ gor_vazumbrog_citadel_bogig_ozumbrog_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_basic_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_basic_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -7157,7 +7157,7 @@ gor_vazumbrog_citadel_bogig_ozumbrog_basic_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_none = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7165,7 +7165,7 @@ gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_defensiveness = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1.25
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7173,7 +7173,7 @@ gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_attrition = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7182,16 +7182,16 @@ gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_counterattack = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_garrison = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7200,21 +7200,21 @@ gor_vazumbrog_citadel_bogig_ozumbrog_upgraded_garrison = {
 }
 
 gor_vazumbrog_citadel_forest_basic_none = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_basic_defensiveness = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.55
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_basic_attrition = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -7222,15 +7222,15 @@ gor_vazumbrog_citadel_forest_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_basic_counterattack = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_basic_garrison = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -7238,7 +7238,7 @@ gor_vazumbrog_citadel_forest_basic_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_upgraded_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7246,7 +7246,7 @@ gor_vazumbrog_citadel_forest_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_upgraded_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.85
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7254,7 +7254,7 @@ gor_vazumbrog_citadel_forest_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_upgraded_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7263,16 +7263,16 @@ gor_vazumbrog_citadel_forest_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_upgraded_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_forest_upgraded_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7281,21 +7281,21 @@ gor_vazumbrog_citadel_forest_upgraded_garrison = {
 }
 
 gor_vazumbrog_citadel_desert_basic_none = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_basic_defensiveness = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.55
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_basic_attrition = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -7303,15 +7303,15 @@ gor_vazumbrog_citadel_desert_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_basic_counterattack = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_basic_garrison = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 	local_defensiveness = 0.3
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -7319,7 +7319,7 @@ gor_vazumbrog_citadel_desert_basic_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_upgraded_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7327,7 +7327,7 @@ gor_vazumbrog_citadel_desert_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_upgraded_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.85
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7335,7 +7335,7 @@ gor_vazumbrog_citadel_desert_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_upgraded_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7344,16 +7344,16 @@ gor_vazumbrog_citadel_desert_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_upgraded_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_desert_upgraded_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.6
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7361,21 +7361,21 @@ gor_vazumbrog_citadel_desert_upgraded_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_basic_none = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_basic_defensiveness = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.75
 	local_garrison_size = 0.5
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_basic_attrition = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
 	local_hostile_attrition = 2
@@ -7383,15 +7383,15 @@ gor_vazumbrog_citadel_outer_basic_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_basic_counterattack = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 0.5
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_basic_garrison = {
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	local_defensiveness = 0.5
 	local_garrison_size = 1
 	local_garrison_damage = 0.5
@@ -7399,7 +7399,7 @@ gor_vazumbrog_citadel_outer_basic_garrison = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_upgraded_none = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7407,7 +7407,7 @@ gor_vazumbrog_citadel_outer_upgraded_none = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_upgraded_defensiveness = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1.25
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7415,7 +7415,7 @@ gor_vazumbrog_citadel_outer_upgraded_defensiveness = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_upgraded_attrition = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
@@ -7424,16 +7424,16 @@ gor_vazumbrog_citadel_outer_upgraded_attrition = {
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_upgraded_counterattack = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1
 	local_garrison_damage = 1
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	trade_goods_size = 0.002
 	picture = "obsidian_walls"
 }
 gor_vazumbrog_citadel_outer_upgraded_garrison = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	local_defensiveness = 1
 	local_garrison_size = 1.5
 	local_garrison_damage = 1.5
@@ -7453,7 +7453,7 @@ miremaw_settlements_scouted_mod = {
 	colony_cost_modifier = -0.25
 	colonists = 1
 	may_explore = yes
-	development_cost = -0.25
+	development_cost = -0.125
 }
 
 miremaw_khebur_ktar_mod = {
@@ -7472,7 +7472,7 @@ miremaw_tribal_consolidation_mod = {
 }
 
 miremaw_swamp_stewards = {
-	local_development_cost = -0.15
+	local_development_cost = -0.075
 }
 
 miremaw_swamp_agriculture_mod = {
@@ -7599,7 +7599,7 @@ miremaw_impenetrable_mire = {
 	local_production_efficiency = 0.2
 	local_manpower_modifier = 0.2
 	local_hostile_attrition = 3
-	local_defender_dice_roll_bonus = 1
+	local_garrison_size = 0.15
 	max_attrition = 1
 }
 
@@ -7631,7 +7631,7 @@ miremaw_feasted_on_dwarves = {
 	build_cost = -0.25
 	build_time = -0.25
 	defensiveness = 0.33
-	development_cost = -0.2
+	development_cost = -0.1
 }
 
 miremaw_centralizing_control = {
@@ -7706,7 +7706,7 @@ H76_mending_relations_own = {
 
 H76_extraction_operation = {
 	trade_goods_size = 0.5
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 }
 
 H76_artisan_pioneers = {
@@ -7860,7 +7860,7 @@ H76_direct_rule_from_arg_ordstun = {
 
 H76_lapidary_mining_rights = {
 	min_local_autonomy = 10
-	local_development_cost = -0.025
+	local_development_cost = -0.0125
 }
 
 H76_lapidary_controlled_government = {
@@ -7915,7 +7915,7 @@ skewered_drake_colonial_rush = {
 
 skewered_drake_drakedens_modifier = {
 	trade_goods_size_modifier = 0.25
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	amount_of_hussars = 2
 }
 
@@ -7967,10 +7967,10 @@ skewered_drake_sun_throne = {
 }
 
 skewered_drake_crop_caves = {
-	local_development_cost = -0.2
+	local_development_cost = -0.1
 }
 skewered_drake_crop_other = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 skewered_drake_eating_sunlight = {
@@ -8123,7 +8123,7 @@ H93_legacy_undergrowth = {
 	infantry_shock = 0.15
 }
 undergrowth_green_gate = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_garrison_size = 0.1
 	trade_value_modifier = 0.1
 }
@@ -8149,7 +8149,7 @@ spiderwretch_crawler_goblin_unification = {
 }
 
 spiderwretch_fertile_cave = {
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	supply_limit = 5
 }
 
@@ -8178,12 +8178,12 @@ spiderwretch_human_emulation1 = {
 
 spiderwretch_human_emulation2 = {
 	diplomatic_reputation = 1
-	development_cost = -0.025
+	development_cost = -0.0125
 }
 
 spiderwretch_human_emulation3 = {
 	diplomatic_reputation = 1
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 spiderwretch_ogre_emulation1 = {
@@ -8204,20 +8204,20 @@ spiderwretch_ogre_emulation3 = {
 
 spiderwretch_breeding_facility1 = {
 	cavalry_power = 0.05
-	local_development_cost = -0.6
+	local_development_cost = -0.3
 	cavalry_cost = -0.05
 }
 
 spiderwretch_breeding_facility2 = {
 	cavalry_power = 0.075
-	local_development_cost = -0.45
+	local_development_cost = -0.225
 	cavalry_cost = -0.075
 
 }
 
 spiderwretch_breeding_facility3 = {
 	cavalry_power = 0.10
-	local_development_cost = -0.3
+	local_development_cost = -0.15
 	cavalry_cost = -0.10
 }
 
@@ -8249,7 +8249,7 @@ spiderwretch_caravan_spiders_modifier = {
 }
 
 spiderwretch_silk_cities = {
-	local_development_cost = -0.60
+	local_development_cost = -0.30
 	supply_limit = 6
 	trade_value = 0.01
 }
@@ -8289,18 +8289,18 @@ silk_road_liquid_webs = {
 	local_friendly_movement_speed = 0.25
 	trade_value_modifier = 0.25
 	supply_limit = 10
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 }
 
 silk_road_spiderdens = {
 	local_friendly_movement_speed = 0.25
 	supply_limit = 10
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	trade_value = 0.01
 }
 
 spiderwretch_caravanserais = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_value = 2
 }
 
@@ -8519,7 +8519,7 @@ gronstunad_pure_deposit = {
 	local_gold_depletion_chance_modifier = -0.5
 }
 gronstunad_verdant_cavern = {
-	development_cost = -0.2
+	development_cost = -0.1
 }
 gronstunad_earthwork_tower = {
 	allowed_num_of_buildings = 1
@@ -8530,7 +8530,7 @@ gronstunad_recovering_from_war = {
 }
 gronstunad_reconstruction_efforts = {
 	global_prosperity_growth = 0.25
-	development_cost = -0.15
+	development_cost = -0.075
 }
 gronstunad_amethyst_chase = {
 	movement_speed = 0.15
@@ -8544,7 +8544,7 @@ gronstunad_trading_standard = {
 	trade_efficiency = 0.1
 }
 estate_burghers_improved_supply_routes_modifier = {
-	local_development_cost = -0.4
+	local_development_cost = -0.2
 }
 gronstunad_jade_gems = {
 	trade_value_modifier = 0.66
@@ -8554,7 +8554,7 @@ gronstunad_heavy_industry = {
 	build_cost = -0.1
 }
 gronstunad_connected_trade = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 gronstunad_crown_1 = {
 	diplomatic_upkeep = 2
@@ -8825,7 +8825,7 @@ mb_forward_fortress = {
 }
 
 mb_new_ownership = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	province_trade_power_modifier = 0.5
 }
 
@@ -8890,12 +8890,12 @@ mb_crimson_heights = {
 }
 
 mb_ichortap = {
-	local_development_cost = -0.05
+	local_development_cost = -0.025
 	local_hostile_attrition = 0.5
 }
 
 mb_ichortap2 = {
-	local_development_cost = -0.1
+	local_development_cost = -0.05
 	local_hostile_attrition = 1
 }
 
@@ -8988,10 +8988,10 @@ az_an_vurodrmonir_cooldown = { }
 az_an_vurodrmonir_spell_gravitas_modifier = {
 	can_bypass_forts = yes
 }
-az_an_vurodrmonir_spell_halannas_exhale_modifier_4 = { 	local_production_efficiency = 0.8 	local_development_cost = -0.8  trade_goods_size_modifier = 0.4 }
-az_an_vurodrmonir_spell_halannas_exhale_modifier_3 = { 	local_production_efficiency = 0.6 	local_development_cost = -0.6  trade_goods_size_modifier = 0.3 }
-az_an_vurodrmonir_spell_halannas_exhale_modifier_2 = { 	local_production_efficiency = 0.4 	local_development_cost = -0.4  trade_goods_size_modifier = 0.2 }
-az_an_vurodrmonir_spell_halannas_exhale_modifier_1 = { 	local_production_efficiency = 0.2 	local_development_cost = -0.2  trade_goods_size_modifier = 0.1 }
+az_an_vurodrmonir_spell_halannas_exhale_modifier_4 = { 	local_production_efficiency = 0.8 	local_development_cost = -0.4  trade_goods_size_modifier = 0.4 }
+az_an_vurodrmonir_spell_halannas_exhale_modifier_3 = { 	local_production_efficiency = 0.6 	local_development_cost = -0.3  trade_goods_size_modifier = 0.3 }
+az_an_vurodrmonir_spell_halannas_exhale_modifier_2 = { 	local_production_efficiency = 0.4 	local_development_cost = -0.2  trade_goods_size_modifier = 0.2 }
+az_an_vurodrmonir_spell_halannas_exhale_modifier_1 = { 	local_production_efficiency = 0.2 	local_development_cost = -0.1  trade_goods_size_modifier = 0.1 }
 az_an_vurodrmonir_spell_infinite_visions_effect_mod = { }
 az_an_vurodrmonir_spell_eclipse_of_the_dwarovar_modifier = {
 	global_unrest = 10
@@ -8999,7 +8999,7 @@ az_an_vurodrmonir_spell_eclipse_of_the_dwarovar_modifier = {
 
 # Province modifiers
 az_an_earthseed_focus = {
-	local_development_cost = -0.8
+	local_development_cost = -0.4
 }
 az_an_argrastun_cathedral = {
 	same_religion_advisor_cost = -0.1

@@ -121,7 +121,7 @@ Y72_reforged_crown_2 = {
 }
 
 Y72_reforged_crown_3 = {
-	development_cost = -0.1
+	development_cost = -0.05
 }
 
 Y72_reforged_crown_4 = {
@@ -198,23 +198,23 @@ Y72_spirit_queens_2d = {
 }
 
 Y72_spirit_queens_3a = {
-	development_cost = -0.05
+	development_cost = -0.025
 }
 
 Y72_spirit_queens_3b = {
-	development_cost = -0.05
+	development_cost = -0.025
 	allow_free_estate_privilege_revocation = yes
 }
 
 Y72_spirit_queens_3c = {
 	country_diplomatic_power = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	allow_free_estate_privilege_revocation = yes
 }
 
 Y72_spirit_queens_3d = {
 	country_diplomatic_power = 1
-	development_cost = -0.1
+	development_cost = -0.05
 	allow_free_estate_privilege_revocation = yes
 	centralize_state_cost = -0.75
 }
